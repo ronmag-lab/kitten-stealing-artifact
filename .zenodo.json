@@ -1,0 +1,19 @@
+{
+  "title": "From Pixel Stealing to Kitten Stealing: Recovering Semantics from Cross-Origin Content",
+  "description": "Research artifact for the USENIX Security '27 paper. A compiler represents quantized vision models as native SVG filter graphs executed by the browser, shipped with the datasets, checkpoints, recorded measurements, and a one-command checker (review_results.py) that reproduces every table and figure. CelebA-derived face inputs are withheld under the dataset license.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {"name": "Magen, Ron", "affiliation": "Ben-Gurion University of the Negev"},
+    {"name": "Oren, Yossi", "affiliation": "Ben-Gurion University of the Negev"}
+  ],
+  "keywords": [
+    "side-channel",
+    "same-origin policy",
+    "SVG filters",
+    "pixel stealing",
+    "browser security",
+    "neural network inference"
+  ]
+}
