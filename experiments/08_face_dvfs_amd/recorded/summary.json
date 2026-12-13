@@ -1,0 +1,18 @@
+{
+  "planned": 100,
+  "attempted": 100,
+  "missing": 0,
+  "confusion": {
+    "tp": 38,
+    "tn": 44,
+    "fp": 4,
+    "fn": 12,
+    "unknown_or_failed": 2
+  },
+  "end_to_end_correct": 82,
+  "denominator_attempted": 100,
+  "median_wall_seconds_per_attempt": 69.20092110250698,
+  "complete": true,
+  "attack_valid": 98,
+  "note": "Wall time includes browser navigation, readiness, polarity settling and timing; excludes browser launch and inter-trial gaps. One semantic bit per trial. Unknowns/failures stay in the denominator."
+}

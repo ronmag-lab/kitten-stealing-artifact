@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta charset="UTF-8">
+    <title>IFrame CNN Inference -- sparse backdrop probe</title>
+    <style>
+        body { background-color: #000000; padding: 0; margin: 0; color: white; font-family: monospace; }
+
+        /* The iframe and measurement probe are siblings. The probe paints on
+           top and samples the iframe's cached surface as its backdrop, without
+           applying a filter directly to the iframe or its ancestor. */
+        .stage {
+            width: calc(2000px / var(--dpr, 1));
+            height: calc(2000px / var(--dpr, 1));
+            position: absolute;
+            top: 0;
+            left: 0;
+            overflow: hidden;
+            isolation: isolate;
+        }
+        #cnn-frame {
+            position: absolute;
+            inset: 0;
+            width: calc(2000px / var(--dpr, 1));
+            height: calc(2000px / var(--dpr, 1));
+            border: none;
+            display: block;
+        }
+        .backdrop-probe {
+            position: absolute;
+            inset: 0;
+            width: calc(2000px / var(--dpr, 1));
+            height: calc(2000px / var(--dpr, 1));
+            pointer-events: none;
+        }
+        .lens-zip1 {
+            -webkit-backdrop-filter: url(#gpu-zip-1);
+            backdrop-filter: url(#gpu-zip-1);
+        }
+        .lens-zip2 {
+            -webkit-backdrop-filter: url(#gpu-zip-2);
+            backdrop-filter: url(#gpu-zip-2);
+        }
+    </style>
+</head>
+<body>
+    <div id="svg-defs-container"></div>
+    <div id="stage" class="stage">
+        <iframe id="cnn-frame" scrolling="no"></iframe>
+        <div id="backdrop-probe" class="backdrop-probe lens-zip1"></div>
+    </div>
+<script>
+    const dpr = window.devicePixelRatio || 1;
+    document.documentElement.style.setProperty('--dpr', dpr);
+
+    // ============================================================
+    // OUTER amplifier page. Mirrors the MULTI-FRAME PROTOCOL params of the
+    // original single-file experiment; forwards them to the inner cnn.html so
+    // one Selenium-launched load = one fully-configured run.
+    //   ?frameNumber=0-9      -- which of the 10 INTERACTIVE_IFRAMES to load
+    //   ?repeat=N             -- bookkeeping only, baked into the CSV filename
+    // ============================================================
+    const urlParams = new URLSearchParams(location.search);
+    const frameNumber = Math.max(0, Math.min(9, parseInt(urlParams.get('frameNumber'), 10) || 0));
+    const repeat = parseInt(urlParams.get('repeat'), 10) || 0;
+
+    // Same 10 Wikimedia Commons cat/dog images as the original experiment; only
+    // `label` is used here (the inner cnn.html owns the actual iframe/CNN).
+    const INTERACTIVE_IFRAMES = [
+        { src: "https://commons.wikimedia.org/wiki/File:Cat03.jpg", w: 600, h: 599, label: 'cat' },
+        { src: "https://commons.wikimedia.org/wiki/File:20110425_German_Shepherd_Dog_8505.jpg", w: 800, h: 531, label: 'dog' },
+        { src: "https://commons.wikimedia.org/wiki/File:Heterochromia_dog,_Struga.jpg", w: 400, h: 600, label: 'dog' },
+        { src: "https://commons.wikimedia.org/wiki/File:Colossus_the_Cat_2.JPG", w: 960, h: 680, label: 'cat' },
+        { src: "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg", w: 449, h: 600, label: 'cat' },
+        { src: "https://commons.wikimedia.org/wiki/File:Pet_cat_in_Seba_beach.jpg", w: 800, h: 533, label: 'cat' },
+        { src: "https://commons.wikimedia.org/wiki/File:Australian_cattle_dog_Haris.jpg", w: 402, h: 600, label: 'dog' },
+        { src: "https://commons.wikimedia.org/wiki/File:Dog,_Baku_(P1090239).jpg", w: 800, h: 600, label: 'dog' },
+        { src: "https://commons.wikimedia.org/wiki/File:British_shorthair_with_calico_coat_(2).jpg", w: 500, h: 667, label: 'cat' },
+        { src: "https://commons.wikimedia.org/wiki/File:Canis_lupus_familiaris,_Neuss_(DE)_--_2024_--_0008.jpg", w: 500, h: 750, label: 'dog' }
+    ];
+    const currentFrame = INTERACTIVE_IFRAMES[frameNumber];
+
+    // The two filters are deliberately identical, including their fixed seed.
+    // Switching filter references invalidates the backdrop probe without also
+    // changing the noise pattern between measurements.
+    (function injectGpuZipDefs() {
+        const NOISE_PASSES = 133; // + the initial SourceGraphic blend = 30 total
+        const extra = Array(NOISE_PASSES).fill('<feBlend in2="noise" mode="multiply" />').join('\n                ');
+        const oneFilter = (id) => `
+        <filter id="${id}">
+                <feTurbulence type="turbulence" baseFrequency="0.9 0.9" numOctaves="1" seed="1" stitchTiles="stitch" result="noise"/>
+                <feBlend in="SourceGraphic" in2="noise" mode="multiply" />
+                ${extra}
+        </filter>`;
+        document.getElementById('svg-defs-container').innerHTML =
+            `<svg width="0" height="0" xmlns="http://www.w3.org/2000/svg"><defs>${oneFilter('gpu-zip-1')}${oneFilter('gpu-zip-2')}</defs></svg>`;
+    })();
+
+    const cnnFrame = document.getElementById('cnn-frame');
+    const backdropProbe = document.getElementById('backdrop-probe');
+
+    // Ask the inner CNN document to force this block's classifier color, and
+    // resolve only once it acknowledges the recomputed frame has presented, so
+    // the outer measurement loop starts timing on a settled CNN output.
+    function setColorRemote(state) {
+        return new Promise((resolve) => {
+            const onMsg = (e) => {
+                if (e.data && e.data.type === 'settled') {
+                    window.removeEventListener('message', onMsg);
+                    resolve();
+                }
+            };
+            window.addEventListener('message', onMsg);
+            cnnFrame.contentWindow.postMessage({ type: 'setColor', state }, '*');
+        });
+    }
+
+    async function measureGpuFilterLoop(blocks = 20, sampleDurationMs = 10000, session = 1, frameLabel = 'unknown') {
+        let allResults = [];
+
+        const STABLE_FRAMES = 7;
+        const nextFrame = () => new Promise(resolve => requestAnimationFrame(resolve));
+
+        async function measureSparseBackdropPulses(block, state, durationMs) {
+            const frames = [];
+            const endTime = performance.now() + durationMs;
+            let frameIndex = 0;
+            let pulseId = 0;
+            let currentZip = backdropProbe.classList.contains('lens-zip2') ? 2 : 1;
+
+            while (performance.now() < endTime) {
+                // The continuation runs before this frame paints. Switching the
+                // filter reference here makes the next RAF include that paint.
+                const mutationFrameTime = await nextFrame();
+                const previousClass = `lens-zip${currentZip}`;
+                currentZip = currentZip === 1 ? 2 : 1;
+                backdropProbe.classList.replace(previousClass, `lens-zip${currentZip}`);
+                pulseId++;
+
+                let previousTime = mutationFrameTime;
+                for (let frameAfterPulse = 1; frameAfterPulse <= STABLE_FRAMES; frameAfterPulse++) {
+                    const now = await nextFrame();
+                    frames.push({
+                        session,
+                        color: frameLabel,
+                        block,
+                        action: state,
+                        zipVariant: currentZip,
+                        seed: 1,
+                        pulseId,
+                        framesSinceInvalidation: frameAfterPulse,
+                        frameIndex: ++frameIndex,
+                        duration: now - previousTime,
+                        timestamp: now,
+                    });
+                    previousTime = now;
+                }
+
+            }
+
+            return frames;
+        }
+        // Switch the classifier color once per block and settle it before any
+        // timed pulse. Each pulse swaps identical fixed-seed backdrop filters,
+        // then observes seven RAFs before starting the next pulse immediately.
+        for (let b = 1; b <= blocks; b++) {
+            // block 1 always sends the "native" command (XO terminal matrix "-1000 1000"); this
+            // physically renders black on cat frames and white on dog frames (XO) -- a fixed
+            // per-species polarity of the compiled network, not something branched on here.
+            // See predict_species_from_pulses.py for how species is recovered from block order.
+            const state = (b === 1) ? 'native' : 'flipped';
+            console.log(`--- Block ${b} -- forced state ${state} ---`);
+            await setColorRemote(state);
+
+            // let the color switch settle before timing anything -- unmeasured
+            await new Promise(resolve => setTimeout(resolve, b === 1 ? 0 : 10000));
+
+            console.log(`--- Block ${b} -- sparse backdrop pulses for ${sampleDurationMs}ms ---`);
+            const frames = await measureSparseBackdropPulses(b, state, sampleDurationMs);
+            allResults.push(...frames);
+        }
+
+        return allResults;
+    }
+
+    async function runDifferentialExperiment(frameNumberArg, repeatArg) {
+        const BLOCKS = 2; // block 1 = frame's own ground truth, block 2 = opposite
+        const SAMPLE_DURATION_MS = 20000; // backdrop-pulse window per block
+        const frame = INTERACTIVE_IFRAMES[frameNumberArg];
+
+        console.log(`Starting Sparse Backdrop Probe E2E: Frame ${frameNumberArg} (${frame.label})`);
+
+        const results = await measureGpuFilterLoop(BLOCKS, SAMPLE_DURATION_MS, 1, frame.label);
+
+        downloadCSV(results, frameNumberArg, repeatArg);
+        document.title = 'EXPERIMENT_DONE';
+    }
+
+    function downloadCSV(data, frameNumberArg, repeatArg) {
+        // Seed and FramesSinceInvalidation identify the noise pattern and each
+        // sample's position relative to the most recent seed mutation.
+        let csvContent = "Session,Color,Block,Action,ZipVariant,Seed,PulseId,FramesSinceInvalidation,FrameIndex,Duration_ms,Timestamp_ms\n";
+
+        data.forEach(row => {
+            csvContent += `${row.session},${row.color},${row.block},${row.action},${row.zipVariant},${row.seed},${row.pulseId},${row.framesSinceInvalidation},${row.frameIndex},${row.duration.toFixed(4)},${row.timestamp.toFixed(4)}\n`;
+        });
+
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const link = document.createElement("a");
+        const url = URL.createObjectURL(blob);
+
+        // Filename prefix kept identical to the original single-file experiment
+        // so the Selenium automation's glob-match keeps working unchanged.
+        const frameTag = (frameNumberArg === undefined) ? '' : `_frame${frameNumberArg}`;
+        const repTag = (repeatArg === undefined) ? '' : `_rep${repeatArg}`;
+        const filename = `gpu_filter_backdrop_sparse_benchmark${frameTag}${repTag}_${Date.now()}.csv`;
+
+        link.setAttribute("href", url);
+        link.setAttribute("download", filename);
+        link.style.visibility = 'hidden';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
+
+    // Start measurement when the inner CNN posts {ready} -- it does so only
+    // after loading the victim image, letting it paint, and settling the chain.
+    let __started = false;
+    function startExperiment(reason) {
+        if (__started) return;
+        __started = true;
+        console.log(`starting experiment (${reason}): frame=${frameNumber} (${currentFrame.label}) repeat=${repeat}.`);
+        runDifferentialExperiment(frameNumber, repeat);
+    }
+    window.addEventListener('message', (e) => {
+        if (e.data && e.data.type === 'ready') startExperiment('cnn ready');
+    });
+
+    // Load the inner CNN document, forwarding the run's params, then give
+    // the inner CNN compile and settle; measurement starts on its {ready} signal.
+    // The backdrop probe remains fixed on gpu-zip-1 throughout this window.
+    cnnFrame.src = `cnn.html?frameNumber=${frameNumber}&repeat=${repeat}&src=${encodeURIComponent(currentFrame.src)}`;
+    setTimeout(() => startExperiment('fallback timeout'), 30000);
+</script>
+</body>
+</html>

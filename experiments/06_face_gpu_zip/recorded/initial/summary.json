@@ -1,0 +1,34 @@
+{
+  "planned": 100,
+  "attempted": 48,
+  "missing": 52,
+  "complete": false,
+  "valid_timing_trials": 47,
+  "failed": 1,
+  "unknown": 0,
+  "side_channel_correct": 47,
+  "side_channel_denominator": 48,
+  "int8_agreement": 47,
+  "historical_agreement": 46,
+  "ground_truth_correct": 41,
+  "confusion": {
+    "tp": 22,
+    "tn": 19,
+    "fp": 1,
+    "fn": 5,
+    "unknown_or_failed": 1
+  },
+  "csv_decoder_disagreements": [],
+  "failed_indices": [
+    47
+  ],
+  "incorrect_side_channel_indices": [
+    47
+  ],
+  "oracle_population": 100,
+  "oracle_int8_agreement": 100,
+  "oracle_historical_agreement": 98,
+  "oracle_ground_truth_correct": 88,
+  "median_wall_seconds_per_attempt": 61.95984539350138,
+  "note": "Fixed frozen timing rule. Unknowns and failures remain in denominator. Wall time includes navigation/settling/measurement; excludes browser launch and inter-trial gaps. Fullscreen smoke case0 is retained as the first population trial; only cases1..99 follow."
+}

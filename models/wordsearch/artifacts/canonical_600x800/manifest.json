@@ -1,0 +1,26 @@
+{
+  "dataset": "canonical-oliver-twist-mini-pages-v1",
+  "source_url": "https://raw.githubusercontent.com/GITenberg/Oliver-Twist_730/master/730.txt",
+  "source_sha256": "439543573a12e30e9bc1472ca8d2754a0bc20d06cc529a0f3efb148816792a0d",
+  "source_boundary": "CHAPTER I through the final book paragraph; Gutenberg footer excluded",
+  "width": 600,
+  "height": 800,
+  "device_scale_factor": 1,
+  "font_family": "Times New Roman",
+  "font_size_px": 16,
+  "line_height_px": 24,
+  "page_padding_px": {
+    "left": 24,
+    "right": 24,
+    "top": 16,
+    "bottom": 16
+  },
+  "font_file": "times.ttf",
+  "font_sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5",
+  "browser_version": "151.0.7922.170",
+  "ground_truth_method": "rendered DOM span rectangles",
+  "n_pages": 329,
+  "n_word_occurrences": 159007,
+  "pilot_max_pages": null,
+  "font_source": "Windows Times New Roman regular; identity frozen by SHA-256"
+}

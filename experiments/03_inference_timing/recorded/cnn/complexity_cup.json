@@ -1,0 +1,50 @@
+[
+  {
+    "label": "cup_xo_rebuilt",
+    "artifact": "..\\_OBJECT-DETECTION\\cup_svg_output\\val_svg_batch\\_xo_cup.html",
+    "svg_nodes": 4658,
+    "svg_payload_kib": 912.2,
+    "n_primitives": 4210,
+    "primitives_by_type": {
+      "feBlend": 913,
+      "feColorMatrix": 1279,
+      "feComponentTransfer": 1,
+      "feComposite": 160,
+      "feConvolveMatrix": 534,
+      "feDisplacementMap": 112,
+      "feFlood": 2,
+      "feImage": 3,
+      "feMerge": 8,
+      "feOffset": 1197,
+      "feTile": 1
+    },
+    "pixels_processed": 271080192,
+    "pixels_processed_mpx": 271.08,
+    "pixels_declared": 20690817,
+    "pixels_declared_mpx": 20.69,
+    "raster_area": 482368,
+    "primitives_defaulting_to_filter_region": 318,
+    "primitives_declaring_subregion": 3892,
+    "nodes_by_tag": {
+      "defs": 1,
+      "feBlend": 913,
+      "feColorMatrix": 1279,
+      "feComponentTransfer": 1,
+      "feComposite": 160,
+      "feConvolveMatrix": 534,
+      "feDisplacementMap": 112,
+      "feFlood": 2,
+      "feFuncB": 1,
+      "feFuncG": 1,
+      "feFuncR": 1,
+      "feImage": 3,
+      "feMerge": 8,
+      "feMergeNode": 436,
+      "feOffset": 1197,
+      "feTile": 1,
+      "filter": 7,
+      "svg": 1
+    },
+    "page_kib": 920.0
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "label": "catsdogs_xo_rebuilt",
+    "artifact": "..\\val_svg_batch\\_xo_catsdogs.html",
+    "svg_nodes": 4666,
+    "svg_payload_kib": 908.5,
+    "n_primitives": 4218,
+    "primitives_by_type": {
+      "feBlend": 913,
+      "feColorMatrix": 1279,
+      "feComponentTransfer": 1,
+      "feComposite": 164,
+      "feConvolveMatrix": 534,
+      "feDisplacementMap": 112,
+      "feFlood": 2,
+      "feImage": 3,
+      "feMerge": 8,
+      "feOffset": 1201,
+      "feTile": 1
+    },
+    "pixels_processed": 120812288,
+    "pixels_processed_mpx": 120.81,
+    "pixels_declared": 9506113,
+    "pixels_declared_mpx": 9.51,
+    "raster_area": 236608,
+    "primitives_defaulting_to_filter_region": 318,
+    "primitives_declaring_subregion": 3900,
+    "nodes_by_tag": {
+      "defs": 1,
+      "feBlend": 913,
+      "feColorMatrix": 1279,
+      "feComponentTransfer": 1,
+      "feComposite": 164,
+      "feConvolveMatrix": 534,
+      "feDisplacementMap": 112,
+      "feFlood": 2,
+      "feFuncB": 1,
+      "feFuncG": 1,
+      "feFuncR": 1,
+      "feImage": 3,
+      "feMerge": 8,
+      "feMergeNode": 436,
+      "feOffset": 1201,
+      "feTile": 1,
+      "filter": 7,
+      "svg": 1
+    },
+    "page_kib": 916.3
+  }
+]

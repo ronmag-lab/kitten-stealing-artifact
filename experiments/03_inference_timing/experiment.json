@@ -1,0 +1,33 @@
+{
+  "id": "03_inference_timing",
+  "title": "Same-origin / cross-origin inference and graph complexity",
+  "paper": "tab:inference-time-complexity",
+  "inputs": "All four official models, source manifests, timing traces and complexity records.",
+  "environment": "Real headed Chrome. CNN same-origin timing adapts to the browser's device pixel ratio and records it. No added rendering flags.",
+  "expected": "Recompute medians, IQRs and graph counts. Word Search 349.9 ms is XO RAF. This is not E2E leakage latency.",
+  "replay_kind": "tables",
+  "replay_scripts": [
+    "cnn/compute_table4.py",
+    "wordsearch/compute_wordsearch_timing.py"
+  ],
+  "live": {
+    "same-origin": {
+      "command": [
+        "{python}",
+        "experiments/03_inference_timing/measure.py",
+        "same-origin"
+      ],
+      "cwd": ".",
+      "writes": false
+    },
+    "cross-origin": {
+      "command": [
+        "{python}",
+        "experiments/03_inference_timing/measure.py",
+        "cross-origin"
+      ],
+      "cwd": ".",
+      "writes": false
+    }
+  }
+}

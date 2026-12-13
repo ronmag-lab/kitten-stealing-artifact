@@ -1,0 +1,61 @@
+SOURCE_VIEW 0 original_page_id 0 actual_scroll_y 2943 native_dpr 1.25
+INTER_VIEW_PAUSE 0 120 seconds
+TIMING 0 WRONG
+SOURCE_VIEW 1 original_page_id 1 actual_scroll_y 3690 native_dpr 1.25
+INTER_VIEW_PAUSE 1 120 seconds
+TIMING 1 CORRECT
+SOURCE_VIEW 2 original_page_id 13 actual_scroll_y 12720 native_dpr 1.25
+INTER_VIEW_PAUSE 2 120 seconds
+TIMING 2 CORRECT
+SOURCE_VIEW 3 original_page_id 17 actual_scroll_y 15886 native_dpr 1.25
+INTER_VIEW_PAUSE 3 120 seconds
+TIMING 3 CORRECT
+SOURCE_VIEW 4 original_page_id 22 actual_scroll_y 19857 native_dpr 1.25
+INTER_VIEW_PAUSE 4 120 seconds
+TIMING 4 WRONG
+SOURCE_VIEW 5 original_page_id 24 actual_scroll_y 21496 native_dpr 1.25
+INTER_VIEW_PAUSE 5 120 seconds
+TIMING 5 CORRECT
+SOURCE_VIEW 6 original_page_id 26 actual_scroll_y 23036 native_dpr 1.25
+INTER_VIEW_PAUSE 6 120 seconds
+TIMING 6 WRONG
+SOURCE_VIEW 7 original_page_id 28 actual_scroll_y 24587 native_dpr 1.25
+INTER_VIEW_PAUSE 7 120 seconds
+TIMING 7 CORRECT
+SOURCE_VIEW 8 original_page_id 31 actual_scroll_y 26676 native_dpr 1.25
+INTER_VIEW_PAUSE 8 120 seconds
+TIMING 8 CORRECT
+SOURCE_VIEW 9 original_page_id 38 actual_scroll_y 32338 native_dpr 1.25
+INTER_VIEW_PAUSE 9 120 seconds
+TIMING 9 CORRECT
+SOURCE_VIEW 10 original_page_id 40 actual_scroll_y 33944 native_dpr 1.25
+INTER_VIEW_PAUSE 10 120 seconds
+TIMING 10 CORRECT
+SOURCE_VIEW 11 original_page_id 41 actual_scroll_y 34630 native_dpr 1.25
+INTER_VIEW_PAUSE 11 120 seconds
+TIMING 11 CORRECT
+SOURCE_VIEW 12 original_page_id 45 actual_scroll_y 37517 native_dpr 1.25
+INTER_VIEW_PAUSE 12 120 seconds
+TIMING 12 CORRECT
+SOURCE_VIEW 13 original_page_id 49 actual_scroll_y 40666 native_dpr 1.25
+INTER_VIEW_PAUSE 13 120 seconds
+TIMING 13 CORRECT
+SOURCE_VIEW 14 original_page_id 52 actual_scroll_y 43136 native_dpr 1.25
+INTER_VIEW_PAUSE 14 120 seconds
+TIMING 14 CORRECT
+SOURCE_VIEW 15 original_page_id 53 actual_scroll_y 43860 native_dpr 1.25
+INTER_VIEW_PAUSE 15 120 seconds
+TIMING 15 WRONG
+SOURCE_VIEW 16 original_page_id 58 actual_scroll_y 48397 native_dpr 1.25
+INTER_VIEW_PAUSE 16 120 seconds
+TIMING 16 CORRECT
+SOURCE_VIEW 17 original_page_id 61 actual_scroll_y 50610 native_dpr 1.25
+INTER_VIEW_PAUSE 17 120 seconds
+TIMING 17 CORRECT
+SOURCE_VIEW 18 original_page_id 64 actual_scroll_y 52834 native_dpr 1.25
+INTER_VIEW_PAUSE 18 120 seconds
+TIMING 18 WRONG
+SOURCE_VIEW 19 original_page_id 78 actual_scroll_y 63940 native_dpr 1.25
+INTER_VIEW_PAUSE 19 120 seconds
+TIMING 19 CORRECT
+SOURCE_VIEW 20 original_page_id 80 actual_scroll_y 65480 native_dpr 1.25

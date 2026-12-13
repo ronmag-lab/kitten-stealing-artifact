@@ -1,0 +1,643 @@
+{
+  "protocol": "per-word fixed threshold from font-only 3px synthetic calibration; frozen before letter-adaptive deployment",
+  "seed": 2702,
+  "thresholds": {
+    "designation": 0.9678311347961426,
+    "document": 0.9699093699455261,
+    "shrouds": 0.9701799154281616,
+    "winked": 0.9534146785736084,
+    "cabriolet": 0.9497576951980591,
+    "acquisition": 0.9690424203872681,
+    "disputed": 0.9591501355171204,
+    "lessen": 0.9398277997970581,
+    "eyelids": 0.9554028511047363,
+    "journeyed": 0.9629244208335876,
+    "obscured": 0.9624284505844116,
+    "infallibly": 0.9590314626693726,
+    "wittles": 0.9614441990852356,
+    "strikes": 0.9493923783302307,
+    "entire": 0.9646413922309875,
+    "affliction": 0.9425545930862427,
+    "jewellery": 0.9261395931243896,
+    "pencil": 0.925046980381012,
+    "confront": 0.9641549587249756,
+    "childish": 0.9632885456085205,
+    "colours": 0.9528940320014954,
+    "cribbage": 0.9607630372047424,
+    "galloping": 0.942173957824707,
+    "bushes": 0.9610501527786255,
+    "burglary": 0.9577654600143433,
+    "grains": 0.9652363657951355,
+    "requesting": 0.9610471725463867,
+    "brightening": 0.9675407409667969,
+    "tardiness": 0.9610955119132996,
+    "observant": 0.9568741321563721,
+    "downwards": 0.9526054859161377,
+    "implanted": 0.9488555192947388,
+    "slumbered": 0.9479377865791321,
+    "engage": 0.9617692828178406,
+    "discernible": 0.9702110886573792,
+    "crones": 0.9304927587509155,
+    "tumbler": 0.9651098251342773,
+    "cravat": 0.9468815922737122,
+    "retirement": 0.9706073999404907,
+    "despatch": 0.9457027912139893,
+    "undergoing": 0.9663464426994324,
+    "compact": 0.9610828161239624,
+    "accommodate": 0.9602652192115784,
+    "spouse": 0.9664013385772705,
+    "senior": 0.9422030448913574,
+    "juvenile": 0.9515739679336548,
+    "sallied": 0.963522732257843,
+    "achieve": 0.9579660892486572,
+    "circuit": 0.9632343053817749,
+    "advise": 0.9697519540786743,
+    "flourishing": 0.961208164691925,
+    "fortunately": 0.946342945098877,
+    "negative": 0.9636156558990479,
+    "refuge": 0.9579702615737915,
+    "wrists": 0.9528992176055908,
+    "blight": 0.9672090411186218,
+    "newspapers": 0.9515212774276733,
+    "afresh": 0.9709293842315674,
+    "acquire": 0.9287941455841064,
+    "elevating": 0.9402415156364441,
+    "aggravated": 0.9634914994239807,
+    "mentioning": 0.9679499864578247,
+    "infancy": 0.9616625905036926,
+    "shining": 0.9634233713150024,
+    "stoutly": 0.9206612706184387,
+    "inflict": 0.9487302303314209,
+    "gratify": 0.9596753120422363,
+    "ecstasy": 0.9375773072242737,
+    "admire": 0.9605623483657837,
+    "mollified": 0.9610658884048462,
+    "subtle": 0.9681409597396851,
+    "shouldered": 0.9531066417694092,
+    "shoots": 0.9689279794692993,
+    "follows": 0.961118757724762,
+    "encourage": 0.9332377910614014,
+    "suited": 0.9517696499824524,
+    "vented": 0.9582693576812744,
+    "annoyance": 0.9320647120475769,
+    "wealthy": 0.9263545870780945,
+    "palace": 0.9668976068496704,
+    "poorer": 0.9618799090385437,
+    "kindled": 0.9644447565078735,
+    "irritable": 0.9431072473526001,
+    "perversity": 0.9589236974716187,
+    "pleasures": 0.9674975872039795,
+    "unmitigated": 0.9660968780517578,
+    "needle": 0.9449602961540222,
+    "resounded": 0.9640249013900757,
+    "nudging": 0.9658888578414917,
+    "chattered": 0.95320725440979,
+    "attaching": 0.9485980272293091,
+    "movement": 0.9626854062080383,
+    "compound": 0.939583420753479,
+    "comical": 0.9655902981758118,
+    "vessel": 0.9476657509803772,
+    "impostor": 0.9524699449539185,
+    "complacent": 0.9498907327651978,
+    "attain": 0.9636176824569702,
+    "daughters": 0.9344770908355713,
+    "shadows": 0.9632706642150879,
+    "sunken": 0.9692738056182861,
+    "loudly": 0.9521284103393555,
+    "labyrinth": 0.9609885215759277,
+    "tenements": 0.954378604888916,
+    "recalled": 0.9593749046325684,
+    "minority": 0.959955096244812,
+    "hesitates": 0.9384171962738037,
+    "panels": 0.960582971572876,
+    "cowering": 0.9632886648178101,
+    "meditated": 0.9632739424705505,
+    "carcase": 0.9434393048286438,
+    "scratching": 0.9668794870376587,
+    "vengeance": 0.9441774487495422,
+    "consort": 0.9605266451835632,
+    "discharge": 0.9599533081054688,
+    "acting": 0.962507426738739,
+    "conductors": 0.9558864831924438,
+    "regulation": 0.9626966118812561,
+    "oppose": 0.9591068625450134,
+    "universal": 0.9631047248840332,
+    "faster": 0.9486910700798035,
+    "snared": 0.970237135887146,
+    "awkwardness": 0.9624207615852356,
+    "saving": 0.9631019830703735,
+    "suppressing": 0.9317388534545898,
+    "judged": 0.9590752124786377,
+    "everywhere": 0.9423094391822815
+  },
+  "details": {
+    "designation": {
+      "threshold": 0.9678311347961426,
+      "synthetic_negative_max": 0.9678310751914978
+    },
+    "document": {
+      "threshold": 0.9699093699455261,
+      "synthetic_negative_max": 0.9699093103408813
+    },
+    "shrouds": {
+      "threshold": 0.9701799154281616,
+      "synthetic_negative_max": 0.9701798558235168
+    },
+    "winked": {
+      "threshold": 0.9534146785736084,
+      "synthetic_negative_max": 0.9534146189689636
+    },
+    "cabriolet": {
+      "threshold": 0.9497576951980591,
+      "synthetic_negative_max": 0.9497576355934143
+    },
+    "acquisition": {
+      "threshold": 0.9690424203872681,
+      "synthetic_negative_max": 0.9690423607826233
+    },
+    "disputed": {
+      "threshold": 0.9591501355171204,
+      "synthetic_negative_max": 0.9591500759124756
+    },
+    "lessen": {
+      "threshold": 0.9398277997970581,
+      "synthetic_negative_max": 0.9398277401924133
+    },
+    "eyelids": {
+      "threshold": 0.9554028511047363,
+      "synthetic_negative_max": 0.9554027915000916
+    },
+    "journeyed": {
+      "threshold": 0.9629244208335876,
+      "synthetic_negative_max": 0.9629243612289429
+    },
+    "obscured": {
+      "threshold": 0.9624284505844116,
+      "synthetic_negative_max": 0.9624283909797668
+    },
+    "infallibly": {
+      "threshold": 0.9590314626693726,
+      "synthetic_negative_max": 0.9590314030647278
+    },
+    "wittles": {
+      "threshold": 0.9614441990852356,
+      "synthetic_negative_max": 0.9614441394805908
+    },
+    "strikes": {
+      "threshold": 0.9493923783302307,
+      "synthetic_negative_max": 0.9493923187255859
+    },
+    "entire": {
+      "threshold": 0.9646413922309875,
+      "synthetic_negative_max": 0.9646413326263428
+    },
+    "affliction": {
+      "threshold": 0.9425545930862427,
+      "synthetic_negative_max": 0.9425545334815979
+    },
+    "jewellery": {
+      "threshold": 0.9261395931243896,
+      "synthetic_negative_max": 0.9261395335197449
+    },
+    "pencil": {
+      "threshold": 0.925046980381012,
+      "synthetic_negative_max": 0.9250469207763672
+    },
+    "confront": {
+      "threshold": 0.9641549587249756,
+      "synthetic_negative_max": 0.9641548991203308
+    },
+    "childish": {
+      "threshold": 0.9632885456085205,
+      "synthetic_negative_max": 0.9632884860038757
+    },
+    "colours": {
+      "threshold": 0.9528940320014954,
+      "synthetic_negative_max": 0.9528939723968506
+    },
+    "cribbage": {
+      "threshold": 0.9607630372047424,
+      "synthetic_negative_max": 0.9607629776000977
+    },
+    "galloping": {
+      "threshold": 0.942173957824707,
+      "synthetic_negative_max": 0.9421738982200623
+    },
+    "bushes": {
+      "threshold": 0.9610501527786255,
+      "synthetic_negative_max": 0.9610500931739807
+    },
+    "burglary": {
+      "threshold": 0.9577654600143433,
+      "synthetic_negative_max": 0.9577654004096985
+    },
+    "grains": {
+      "threshold": 0.9652363657951355,
+      "synthetic_negative_max": 0.9652363061904907
+    },
+    "requesting": {
+      "threshold": 0.9610471725463867,
+      "synthetic_negative_max": 0.9610471129417419
+    },
+    "brightening": {
+      "threshold": 0.9675407409667969,
+      "synthetic_negative_max": 0.9675406813621521
+    },
+    "tardiness": {
+      "threshold": 0.9610955119132996,
+      "synthetic_negative_max": 0.9610954523086548
+    },
+    "observant": {
+      "threshold": 0.9568741321563721,
+      "synthetic_negative_max": 0.9568740725517273
+    },
+    "downwards": {
+      "threshold": 0.9526054859161377,
+      "synthetic_negative_max": 0.9526054263114929
+    },
+    "implanted": {
+      "threshold": 0.9488555192947388,
+      "synthetic_negative_max": 0.948855459690094
+    },
+    "slumbered": {
+      "threshold": 0.9479377865791321,
+      "synthetic_negative_max": 0.9479377269744873
+    },
+    "engage": {
+      "threshold": 0.9617692828178406,
+      "synthetic_negative_max": 0.9617692232131958
+    },
+    "discernible": {
+      "threshold": 0.9702110886573792,
+      "synthetic_negative_max": 0.9702110290527344
+    },
+    "crones": {
+      "threshold": 0.9304927587509155,
+      "synthetic_negative_max": 0.9304926991462708
+    },
+    "tumbler": {
+      "threshold": 0.9651098251342773,
+      "synthetic_negative_max": 0.9651097655296326
+    },
+    "cravat": {
+      "threshold": 0.9468815922737122,
+      "synthetic_negative_max": 0.9468815326690674
+    },
+    "retirement": {
+      "threshold": 0.9706073999404907,
+      "synthetic_negative_max": 0.970607340335846
+    },
+    "despatch": {
+      "threshold": 0.9457027912139893,
+      "synthetic_negative_max": 0.9457027316093445
+    },
+    "undergoing": {
+      "threshold": 0.9663464426994324,
+      "synthetic_negative_max": 0.9663463830947876
+    },
+    "compact": {
+      "threshold": 0.9610828161239624,
+      "synthetic_negative_max": 0.9610827565193176
+    },
+    "accommodate": {
+      "threshold": 0.9602652192115784,
+      "synthetic_negative_max": 0.9602651596069336
+    },
+    "spouse": {
+      "threshold": 0.9664013385772705,
+      "synthetic_negative_max": 0.9664012789726257
+    },
+    "senior": {
+      "threshold": 0.9422030448913574,
+      "synthetic_negative_max": 0.9422029852867126
+    },
+    "juvenile": {
+      "threshold": 0.9515739679336548,
+      "synthetic_negative_max": 0.95157390832901
+    },
+    "sallied": {
+      "threshold": 0.963522732257843,
+      "synthetic_negative_max": 0.9635226726531982
+    },
+    "achieve": {
+      "threshold": 0.9579660892486572,
+      "synthetic_negative_max": 0.9579660296440125
+    },
+    "circuit": {
+      "threshold": 0.9632343053817749,
+      "synthetic_negative_max": 0.9632342457771301
+    },
+    "advise": {
+      "threshold": 0.9697519540786743,
+      "synthetic_negative_max": 0.9697518944740295
+    },
+    "flourishing": {
+      "threshold": 0.961208164691925,
+      "synthetic_negative_max": 0.9612081050872803
+    },
+    "fortunately": {
+      "threshold": 0.946342945098877,
+      "synthetic_negative_max": 0.9463428854942322
+    },
+    "negative": {
+      "threshold": 0.9636156558990479,
+      "synthetic_negative_max": 0.9636155962944031
+    },
+    "refuge": {
+      "threshold": 0.9579702615737915,
+      "synthetic_negative_max": 0.9579702019691467
+    },
+    "wrists": {
+      "threshold": 0.9528992176055908,
+      "synthetic_negative_max": 0.952899158000946
+    },
+    "blight": {
+      "threshold": 0.9672090411186218,
+      "synthetic_negative_max": 0.967208981513977
+    },
+    "newspapers": {
+      "threshold": 0.9515212774276733,
+      "synthetic_negative_max": 0.9515212178230286
+    },
+    "afresh": {
+      "threshold": 0.9709293842315674,
+      "synthetic_negative_max": 0.9709293246269226
+    },
+    "acquire": {
+      "threshold": 0.9287941455841064,
+      "synthetic_negative_max": 0.9287940859794617
+    },
+    "elevating": {
+      "threshold": 0.9402415156364441,
+      "synthetic_negative_max": 0.9402414560317993
+    },
+    "aggravated": {
+      "threshold": 0.9634914994239807,
+      "synthetic_negative_max": 0.9634914398193359
+    },
+    "mentioning": {
+      "threshold": 0.9679499864578247,
+      "synthetic_negative_max": 0.9679499268531799
+    },
+    "infancy": {
+      "threshold": 0.9616625905036926,
+      "synthetic_negative_max": 0.9616625308990479
+    },
+    "shining": {
+      "threshold": 0.9634233713150024,
+      "synthetic_negative_max": 0.9634233117103577
+    },
+    "stoutly": {
+      "threshold": 0.9206612706184387,
+      "synthetic_negative_max": 0.920661211013794
+    },
+    "inflict": {
+      "threshold": 0.9487302303314209,
+      "synthetic_negative_max": 0.9487301707267761
+    },
+    "gratify": {
+      "threshold": 0.9596753120422363,
+      "synthetic_negative_max": 0.9596752524375916
+    },
+    "ecstasy": {
+      "threshold": 0.9375773072242737,
+      "synthetic_negative_max": 0.9375772476196289
+    },
+    "admire": {
+      "threshold": 0.9605623483657837,
+      "synthetic_negative_max": 0.9605622887611389
+    },
+    "mollified": {
+      "threshold": 0.9610658884048462,
+      "synthetic_negative_max": 0.9610658288002014
+    },
+    "subtle": {
+      "threshold": 0.9681409597396851,
+      "synthetic_negative_max": 0.9681409001350403
+    },
+    "shouldered": {
+      "threshold": 0.9531066417694092,
+      "synthetic_negative_max": 0.9531065821647644
+    },
+    "shoots": {
+      "threshold": 0.9689279794692993,
+      "synthetic_negative_max": 0.9689279198646545
+    },
+    "follows": {
+      "threshold": 0.961118757724762,
+      "synthetic_negative_max": 0.9611186981201172
+    },
+    "encourage": {
+      "threshold": 0.9332377910614014,
+      "synthetic_negative_max": 0.9332377314567566
+    },
+    "suited": {
+      "threshold": 0.9517696499824524,
+      "synthetic_negative_max": 0.9517695903778076
+    },
+    "vented": {
+      "threshold": 0.9582693576812744,
+      "synthetic_negative_max": 0.9582692980766296
+    },
+    "annoyance": {
+      "threshold": 0.9320647120475769,
+      "synthetic_negative_max": 0.9320646524429321
+    },
+    "wealthy": {
+      "threshold": 0.9263545870780945,
+      "synthetic_negative_max": 0.9263545274734497
+    },
+    "palace": {
+      "threshold": 0.9668976068496704,
+      "synthetic_negative_max": 0.9668975472450256
+    },
+    "poorer": {
+      "threshold": 0.9618799090385437,
+      "synthetic_negative_max": 0.9618798494338989
+    },
+    "kindled": {
+      "threshold": 0.9644447565078735,
+      "synthetic_negative_max": 0.9644446969032288
+    },
+    "irritable": {
+      "threshold": 0.9431072473526001,
+      "synthetic_negative_max": 0.9431071877479553
+    },
+    "perversity": {
+      "threshold": 0.9589236974716187,
+      "synthetic_negative_max": 0.9589236378669739
+    },
+    "pleasures": {
+      "threshold": 0.9674975872039795,
+      "synthetic_negative_max": 0.9674975275993347
+    },
+    "unmitigated": {
+      "threshold": 0.9660968780517578,
+      "synthetic_negative_max": 0.966096818447113
+    },
+    "needle": {
+      "threshold": 0.9449602961540222,
+      "synthetic_negative_max": 0.9449602365493774
+    },
+    "resounded": {
+      "threshold": 0.9640249013900757,
+      "synthetic_negative_max": 0.9640248417854309
+    },
+    "nudging": {
+      "threshold": 0.9658888578414917,
+      "synthetic_negative_max": 0.9658887982368469
+    },
+    "chattered": {
+      "threshold": 0.95320725440979,
+      "synthetic_negative_max": 0.9532071948051453
+    },
+    "attaching": {
+      "threshold": 0.9485980272293091,
+      "synthetic_negative_max": 0.9485979676246643
+    },
+    "movement": {
+      "threshold": 0.9626854062080383,
+      "synthetic_negative_max": 0.9626853466033936
+    },
+    "compound": {
+      "threshold": 0.939583420753479,
+      "synthetic_negative_max": 0.9395833611488342
+    },
+    "comical": {
+      "threshold": 0.9655902981758118,
+      "synthetic_negative_max": 0.965590238571167
+    },
+    "vessel": {
+      "threshold": 0.9476657509803772,
+      "synthetic_negative_max": 0.9476656913757324
+    },
+    "impostor": {
+      "threshold": 0.9524699449539185,
+      "synthetic_negative_max": 0.9524698853492737
+    },
+    "complacent": {
+      "threshold": 0.9498907327651978,
+      "synthetic_negative_max": 0.949890673160553
+    },
+    "attain": {
+      "threshold": 0.9636176824569702,
+      "synthetic_negative_max": 0.9636176228523254
+    },
+    "daughters": {
+      "threshold": 0.9344770908355713,
+      "synthetic_negative_max": 0.9344770312309265
+    },
+    "shadows": {
+      "threshold": 0.9632706642150879,
+      "synthetic_negative_max": 0.9632706046104431
+    },
+    "sunken": {
+      "threshold": 0.9692738056182861,
+      "synthetic_negative_max": 0.9692737460136414
+    },
+    "loudly": {
+      "threshold": 0.9521284103393555,
+      "synthetic_negative_max": 0.9521283507347107
+    },
+    "labyrinth": {
+      "threshold": 0.9609885215759277,
+      "synthetic_negative_max": 0.960988461971283
+    },
+    "tenements": {
+      "threshold": 0.954378604888916,
+      "synthetic_negative_max": 0.9543785452842712
+    },
+    "recalled": {
+      "threshold": 0.9593749046325684,
+      "synthetic_negative_max": 0.9593748450279236
+    },
+    "minority": {
+      "threshold": 0.959955096244812,
+      "synthetic_negative_max": 0.9599550366401672
+    },
+    "hesitates": {
+      "threshold": 0.9384171962738037,
+      "synthetic_negative_max": 0.9384171366691589
+    },
+    "panels": {
+      "threshold": 0.960582971572876,
+      "synthetic_negative_max": 0.9605829119682312
+    },
+    "cowering": {
+      "threshold": 0.9632886648178101,
+      "synthetic_negative_max": 0.9632886052131653
+    },
+    "meditated": {
+      "threshold": 0.9632739424705505,
+      "synthetic_negative_max": 0.9632738828659058
+    },
+    "carcase": {
+      "threshold": 0.9434393048286438,
+      "synthetic_negative_max": 0.943439245223999
+    },
+    "scratching": {
+      "threshold": 0.9668794870376587,
+      "synthetic_negative_max": 0.9668794274330139
+    },
+    "vengeance": {
+      "threshold": 0.9441774487495422,
+      "synthetic_negative_max": 0.9441773891448975
+    },
+    "consort": {
+      "threshold": 0.9605266451835632,
+      "synthetic_negative_max": 0.9605265855789185
+    },
+    "discharge": {
+      "threshold": 0.9599533081054688,
+      "synthetic_negative_max": 0.959953248500824
+    },
+    "acting": {
+      "threshold": 0.962507426738739,
+      "synthetic_negative_max": 0.9625073671340942
+    },
+    "conductors": {
+      "threshold": 0.9558864831924438,
+      "synthetic_negative_max": 0.9558864235877991
+    },
+    "regulation": {
+      "threshold": 0.9626966118812561,
+      "synthetic_negative_max": 0.9626965522766113
+    },
+    "oppose": {
+      "threshold": 0.9591068625450134,
+      "synthetic_negative_max": 0.9591068029403687
+    },
+    "universal": {
+      "threshold": 0.9631047248840332,
+      "synthetic_negative_max": 0.9631046652793884
+    },
+    "faster": {
+      "threshold": 0.9486910700798035,
+      "synthetic_negative_max": 0.9486910104751587
+    },
+    "snared": {
+      "threshold": 0.970237135887146,
+      "synthetic_negative_max": 0.9702370762825012
+    },
+    "awkwardness": {
+      "threshold": 0.9624207615852356,
+      "synthetic_negative_max": 0.9624207019805908
+    },
+    "saving": {
+      "threshold": 0.9631019830703735,
+      "synthetic_negative_max": 0.9631019234657288
+    },
+    "suppressing": {
+      "threshold": 0.9317388534545898,
+      "synthetic_negative_max": 0.9317387938499451
+    },
+    "judged": {
+      "threshold": 0.9590752124786377,
+      "synthetic_negative_max": 0.9590751528739929
+    },
+    "everywhere": {
+      "threshold": 0.9423094391822815,
+      "synthetic_negative_max": 0.9423093795776367
+    }
+  }
+}

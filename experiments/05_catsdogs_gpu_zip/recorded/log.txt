@@ -1,0 +1,877 @@
+Batch complete: 3 done, 0 failed.
+Downloaded CSVs are in: /home/gm/Downloads/pixel-stealing-cnn-main/paper_experiments/e2e_151/downloads
+(.venv) gm@gm-IdeaPad-Flex-5-14ALC7:~/Downloads/pixel-stealing-cnn-main$ python paper_experiments/e2e_151/run_multi_frame_experiment.py
+Serving /home/gm/Downloads/pixel-stealing-cnn-main at http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html
+REMINDER: run headed (not headless), keep the Chrome window focused/foregrounded,
+disable sleep/screen-lock, and verify chrome://gpu shows hardware acceleration.
+Total combinations this run: 100
+[2026-08-13T16:24:14] Launching frame=2 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=3
+127.0.0.1 - - [13/Aug/2026 16:24:15] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:24:15] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:24:16] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:24:16] "GET /favicon.ico HTTP/1.1" 404 -
+  WARNING: CSV arrived without in-page summary
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep3_1786626806983.csv
+[2026-08-13T16:24:59] Launching frame=0 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=8
+127.0.0.1 - - [13/Aug/2026 16:25:00] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:25:00] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:25:02] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:25:02] "GET /favicon.ico HTTP/1.1" 404 -
+  WARNING: CSV arrived without in-page summary
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep8_1786627192526.csv
+^CTraceback (most recent call last):
+  File "/home/gm/Downloads/pixel-stealing-cnn-main/paper_experiments/e2e_151/run_multi_frame_experiment.py", line 241, in <module>
+    main()
+    ~~~~^^
+  File "/home/gm/Downloads/pixel-stealing-cnn-main/paper_experiments/e2e_151/run_multi_frame_experiment.py", line 232, in main
+    time.sleep(GAP_BETWEEN_RUNS_S)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+(.venv) gm@gm-IdeaPad-Flex-5-14ALC7:~/Downloads/pixel-stealing-cnn-main$ python paper_experiments/e2e_151/run_multi_frame_experiment.py
+Serving /home/gm/Downloads/pixel-stealing-cnn-main at http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html
+REMINDER: run headed (not headless), keep the Chrome window focused/foregrounded,
+disable sleep/screen-lock, and verify chrome://gpu shows hardware acceleration.
+Total combinations this run: 100
+Skipping frame2_rep3 (already done: gpu_filter_backdrop_sparse_benchmark_frame2_rep3_1786626806983.csv)
+Skipping frame0_rep8 (already done: gpu_filter_backdrop_sparse_benchmark_frame0_rep8_1786627192526.csv)
+[2026-08-13T16:27:20] Launching frame=1 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=1
+127.0.0.1 - - [13/Aug/2026 16:27:21] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:27:21] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:27:23] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:27:23] "GET /favicon.ico HTTP/1.1" 404 -
+  WARNING: CSV arrived without in-page summary
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep1_1786627288819.csv
+^CTraceback (most recent call last):
+  File "/home/gm/Downloads/pixel-stealing-cnn-main/paper_experiments/e2e_151/run_multi_frame_experiment.py", line 241, in <module>
+    main()
+    ~~~~^^
+  File "/home/gm/Downloads/pixel-stealing-cnn-main/paper_experiments/e2e_151/run_multi_frame_experiment.py", line 232, in main
+    time.sleep(GAP_BETWEEN_RUNS_S)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+(.venv) gm@gm-IdeaPad-Flex-5-14ALC7:~/Downloads/pixel-stealing-cnn-main$ python paper_experiments/e2e_151/run_multi_frame_experiment.py --limit 3
+Serving /home/gm/Downloads/pixel-stealing-cnn-main at http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html
+REMINDER: run headed (not headless), keep the Chrome window focused/foregrounded,
+disable sleep/screen-lock, and verify chrome://gpu shows hardware acceleration.
+Total combinations this run: 3
+Skipping frame2_rep3 (already done: gpu_filter_backdrop_sparse_benchmark_frame2_rep3_1786626806983.csv)
+Skipping frame0_rep8 (already done: gpu_filter_backdrop_sparse_benchmark_frame0_rep8_1786627192526.csv)
+Skipping frame1_rep1 (already done: gpu_filter_backdrop_sparse_benchmark_frame1_rep1_1786627288819.csv)
+
+Batch complete: 3 done, 0 failed.
+Downloaded CSVs are in: /home/gm/Downloads/pixel-stealing-cnn-main/paper_experiments/e2e_151/downloads
+(.venv) gm@gm-IdeaPad-Flex-5-14ALC7:~/Downloads/pixel-stealing-cnn-main$ python paper_experiments/e2e_151/run_multi_frame_experiment.py --limit 100
+Serving /home/gm/Downloads/pixel-stealing-cnn-main at http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html
+REMINDER: run headed (not headless), keep the Chrome window focused/foregrounded,
+disable sleep/screen-lock, and verify chrome://gpu shows hardware acceleration.
+Total combinations this run: 100
+[2026-08-13T16:29:25] Launching frame=2 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=3
+127.0.0.1 - - [13/Aug/2026 16:29:26] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:29:26] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:29:28] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:29:28] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=400.500 flipped_med=367.200
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep3_1786627828520.csv
+[2026-08-13T16:31:04] Launching frame=0 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=8
+127.0.0.1 - - [13/Aug/2026 16:31:05] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:31:05] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:31:07] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:31:07] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.200 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep8_1786627927332.csv
+[2026-08-13T16:32:43] Launching frame=1 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=1
+127.0.0.1 - - [13/Aug/2026 16:32:43] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:32:43] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:32:47] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:32:47] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.900 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep1_1786628027163.csv
+[2026-08-13T16:34:23] Launching frame=0 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=7
+127.0.0.1 - - [13/Aug/2026 16:34:23] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:34:23] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:34:25] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:34:25] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.700 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep7_1786628125925.csv
+[2026-08-13T16:36:01] Launching frame=4 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=8
+127.0.0.1 - - [13/Aug/2026 16:36:02] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:36:02] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:36:04] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:36:04] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.700 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep8_1786628225205.csv
+[2026-08-13T16:37:40] Launching frame=1 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=3
+127.0.0.1 - - [13/Aug/2026 16:37:41] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:37:41] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:37:43] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:37:43] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.750 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep3_1786628324068.csv
+[2026-08-13T16:39:19] Launching frame=0 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=1
+127.0.0.1 - - [13/Aug/2026 16:39:20] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:39:20] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:39:22] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:39:22] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=400.500 flipped_med=400.500
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep1_1786628423014.csv
+[2026-08-13T16:40:58] Launching frame=9 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=1
+127.0.0.1 - - [13/Aug/2026 16:40:59] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:40:59] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:41:01] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:41:01] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep1_1786628521810.csv
+[2026-08-13T16:42:37] Launching frame=9 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=4
+127.0.0.1 - - [13/Aug/2026 16:42:38] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:42:38] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:42:40] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:42:40] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.900 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep4_1786628620755.csv
+[2026-08-13T16:44:16] Launching frame=5 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=4
+127.0.0.1 - - [13/Aug/2026 16:44:17] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:44:17] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:44:21] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:44:21] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.100 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep4_1786628721403.csv
+[2026-08-13T16:45:57] Launching frame=1 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=6
+127.0.0.1 - - [13/Aug/2026 16:45:57] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:45:57] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:45:59] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:45:59] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep6_1786628820449.csv
+[2026-08-13T16:47:36] Launching frame=6 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=3
+127.0.0.1 - - [13/Aug/2026 16:47:36] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:47:36] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:47:38] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:47:38] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep3_1786628919032.csv
+[2026-08-13T16:49:14] Launching frame=5 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=2
+127.0.0.1 - - [13/Aug/2026 16:49:15] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:49:15] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:49:17] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:49:17] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=369.900 flipped_med=375.500
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep2_1786629017274.csv
+[2026-08-13T16:50:50] Launching frame=4 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=1
+127.0.0.1 - - [13/Aug/2026 16:50:51] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:50:51] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:50:53] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:50:53] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.700 flipped_med=383.900
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep1_1786629113501.csv
+[2026-08-13T16:52:29] Launching frame=8 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=0
+127.0.0.1 - - [13/Aug/2026 16:52:30] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:52:30] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:52:31] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:52:31] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.750 flipped_med=400.400
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep0_1786629211747.csv
+[2026-08-13T16:54:07] Launching frame=0 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=2
+127.0.0.1 - - [13/Aug/2026 16:54:08] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:54:08] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:54:10] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:54:10] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.200 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep2_1786629311443.csv
+[2026-08-13T16:55:47] Launching frame=4 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=7
+127.0.0.1 - - [13/Aug/2026 16:55:47] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:55:47] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:55:51] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:55:51] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.200 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep7_1786629411340.csv
+[2026-08-13T16:57:27] Launching frame=8 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=7
+127.0.0.1 - - [13/Aug/2026 16:57:28] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:57:28] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:57:30] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:57:30] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=400.400
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep7_1786629510453.csv
+[2026-08-13T16:59:06] Launching frame=7 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=8
+127.0.0.1 - - [13/Aug/2026 16:59:06] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:59:06] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 16:59:09] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 16:59:09] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep8_1786629608783.csv
+[2026-08-13T17:00:42] Launching frame=6 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=6
+127.0.0.1 - - [13/Aug/2026 17:00:43] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:00:43] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:00:45] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:00:45] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep6_1786629705276.csv
+[2026-08-13T17:02:21] Launching frame=1 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=9
+127.0.0.1 - - [13/Aug/2026 17:02:21] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:02:21] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:02:24] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:02:24] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.150
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep9_1786629804639.csv
+[2026-08-13T17:04:00] Launching frame=0 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=6
+127.0.0.1 - - [13/Aug/2026 17:04:01] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:04:01] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:04:03] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:04:03] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=cat success=False native_med=383.800 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep6_1786629903369.csv
+[2026-08-13T17:05:39] Launching frame=2 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=4
+127.0.0.1 - - [13/Aug/2026 17:05:40] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:05:40] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:05:41] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:05:41] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=400.200 flipped_med=383.700
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep4_1786630002065.csv
+[2026-08-13T17:07:17] Launching frame=1 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=0
+127.0.0.1 - - [13/Aug/2026 17:07:18] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:07:18] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:07:21] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:07:21] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep0_1786630101461.csv
+[2026-08-13T17:08:57] Launching frame=5 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=9
+127.0.0.1 - - [13/Aug/2026 17:08:57] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:08:57] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:08:59] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:08:59] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.700 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep9_1786630200040.csv
+[2026-08-13T17:10:35] Launching frame=3 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=0
+127.0.0.1 - - [13/Aug/2026 17:10:36] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:10:36] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:10:38] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:10:38] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.100 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep0_1786630298352.csv
+[2026-08-13T17:12:14] Launching frame=2 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=2
+127.0.0.1 - - [13/Aug/2026 17:12:14] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:12:15] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:12:16] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:12:16] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.900 flipped_med=383.750
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep2_1786630397098.csv
+[2026-08-13T17:13:53] Launching frame=2 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=9
+127.0.0.1 - - [13/Aug/2026 17:13:56] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:13:56] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:14:00] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:14:00] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=391.950 flipped_med=383.700
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep9_1786630501165.csv
+[2026-08-13T17:15:36] Launching frame=8 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=3
+127.0.0.1 - - [13/Aug/2026 17:15:37] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:15:37] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:15:39] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:15:39] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.700 flipped_med=400.500
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep3_1786630599677.csv
+[2026-08-13T17:17:15] Launching frame=3 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=7
+127.0.0.1 - - [13/Aug/2026 17:17:16] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:17:16] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:17:17] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:17:17] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.100 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep7_1786630698059.csv
+[2026-08-13T17:18:54] Launching frame=9 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=3
+127.0.0.1 - - [13/Aug/2026 17:18:54] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:18:54] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:18:57] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:18:57] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep3_1786630797186.csv
+[2026-08-13T17:20:33] Launching frame=8 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=1
+127.0.0.1 - - [13/Aug/2026 17:20:33] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:20:33] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:20:35] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:20:35] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.700 flipped_med=400.400
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep1_1786630896182.csv
+[2026-08-13T17:22:12] Launching frame=4 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=3
+127.0.0.1 - - [13/Aug/2026 17:22:12] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:22:12] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:22:14] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:22:14] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=400.500
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep3_1786630995195.csv
+[2026-08-13T17:23:50] Launching frame=9 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=9
+127.0.0.1 - - [13/Aug/2026 17:23:51] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:23:51] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:23:54] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:23:54] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep9_1786631094675.csv
+[2026-08-13T17:25:30] Launching frame=8 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=6
+127.0.0.1 - - [13/Aug/2026 17:25:30] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:25:30] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:25:32] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:25:32] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=400.400
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep6_1786631193173.csv
+[2026-08-13T17:27:08] Launching frame=2 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=8
+127.0.0.1 - - [13/Aug/2026 17:27:09] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:27:09] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:27:11] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:27:11] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=385.300 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep8_1786631291883.csv
+[2026-08-13T17:28:47] Launching frame=3 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=4
+127.0.0.1 - - [13/Aug/2026 17:28:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:28:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:28:50] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:28:50] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.100 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep4_1786631390279.csv
+[2026-08-13T17:30:26] Launching frame=8 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=8
+127.0.0.1 - - [13/Aug/2026 17:30:27] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:30:27] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:30:28] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:30:28] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.750 flipped_med=400.400
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep8_1786631489258.csv
+[2026-08-13T17:32:04] Launching frame=4 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=4
+127.0.0.1 - - [13/Aug/2026 17:32:05] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:32:05] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:32:07] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:32:07] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=400.500
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep4_1786631587787.csv
+[2026-08-13T17:33:43] Launching frame=1 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=4
+127.0.0.1 - - [13/Aug/2026 17:33:44] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:33:44] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:33:46] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:33:46] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep4_1786631686850.csv
+[2026-08-13T17:35:22] Launching frame=8 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=4
+127.0.0.1 - - [13/Aug/2026 17:35:23] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:35:23] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:35:25] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:35:25] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=400.500
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep4_1786631786113.csv
+[2026-08-13T17:37:01] Launching frame=7 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=0
+127.0.0.1 - - [13/Aug/2026 17:37:02] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:37:02] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:37:04] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:37:04] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep0_1786631885309.csv
+[2026-08-13T17:38:40] Launching frame=0 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=4
+127.0.0.1 - - [13/Aug/2026 17:38:41] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:38:41] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:38:44] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:38:44] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.400 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep4_1786631984573.csv
+[2026-08-13T17:40:20] Launching frame=2 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=0
+127.0.0.1 - - [13/Aug/2026 17:40:21] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:40:21] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:40:22] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:40:22] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=383.700
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep0_1786632082769.csv
+[2026-08-13T17:41:58] Launching frame=1 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=5
+127.0.0.1 - - [13/Aug/2026 17:41:59] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:41:59] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:42:02] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:42:02] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep5_1786632182599.csv
+[2026-08-13T17:43:38] Launching frame=2 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=1
+127.0.0.1 - - [13/Aug/2026 17:43:39] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:43:39] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:43:41] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:43:41] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=400.400 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep1_1786632281630.csv
+[2026-08-13T17:45:17] Launching frame=3 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=1
+127.0.0.1 - - [13/Aug/2026 17:45:17] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:45:17] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:45:20] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:45:20] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.200 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep1_1786632380710.csv
+[2026-08-13T17:46:56] Launching frame=7 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=6
+127.0.0.1 - - [13/Aug/2026 17:46:57] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:46:57] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:46:59] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:46:59] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=400.400 flipped_med=367.200
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep6_1786632480240.csv
+[2026-08-13T17:48:35] Launching frame=5 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=7
+127.0.0.1 - - [13/Aug/2026 17:48:36] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:48:36] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:48:39] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:48:39] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.200 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep7_1786632579290.csv
+[2026-08-13T17:50:15] Launching frame=6 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=7
+127.0.0.1 - - [13/Aug/2026 17:50:15] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:50:15] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:50:17] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:50:17] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep7_1786632677850.csv
+[2026-08-13T17:51:53] Launching frame=7 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=3
+127.0.0.1 - - [13/Aug/2026 17:51:54] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:51:54] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:51:56] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:51:56] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.200
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep3_1786632777197.csv
+[2026-08-13T17:53:33] Launching frame=5 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=0
+127.0.0.1 - - [13/Aug/2026 17:53:33] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:53:33] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:53:35] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:53:35] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.100 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep0_1786632875226.csv
+[2026-08-13T17:55:08] Launching frame=6 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=9
+127.0.0.1 - - [13/Aug/2026 17:55:09] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:55:09] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:55:11] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:55:11] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.900 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep9_1786632971871.csv
+[2026-08-13T17:56:47] Launching frame=2 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=5
+127.0.0.1 - - [13/Aug/2026 17:56:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:56:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:56:51] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:56:51] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.900 flipped_med=367.200
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep5_1786633071418.csv
+[2026-08-13T17:58:24] Launching frame=9 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=8
+127.0.0.1 - - [13/Aug/2026 17:58:25] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:58:25] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:58:31] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 17:58:31] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.900 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep8_1786633172016.csv
+[2026-08-13T18:00:08] Launching frame=4 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=6
+127.0.0.1 - - [13/Aug/2026 18:00:08] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:00:08] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:00:11] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:00:11] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.700 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep6_1786633271363.csv
+[2026-08-13T18:01:47] Launching frame=9 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=6
+127.0.0.1 - - [13/Aug/2026 18:01:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:01:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:01:50] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:01:50] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=385.250 flipped_med=367.200
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep6_1786633370727.csv
+[2026-08-13T18:03:26] Launching frame=0 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=0
+127.0.0.1 - - [13/Aug/2026 18:03:27] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:03:27] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:03:28] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:03:28] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.700 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep0_1786633468773.csv
+[2026-08-13T18:05:02] Launching frame=7 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=2
+127.0.0.1 - - [13/Aug/2026 18:05:02] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:05:02] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:05:04] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:05:04] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.200
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep2_1786633564800.csv
+[2026-08-13T18:06:40] Launching frame=3 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=5
+127.0.0.1 - - [13/Aug/2026 18:06:41] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:06:41] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:06:43] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:06:43] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.100 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep5_1786633663831.csv
+[2026-08-13T18:08:19] Launching frame=5 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=8
+127.0.0.1 - - [13/Aug/2026 18:08:20] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:08:20] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:08:22] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:08:22] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.150 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep8_1786633762094.csv
+[2026-08-13T18:09:55] Launching frame=9 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=2
+127.0.0.1 - - [13/Aug/2026 18:09:55] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:09:55] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:09:58] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:09:58] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.900 flipped_med=367.200
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep2_1786633858788.csv
+[2026-08-13T18:11:34] Launching frame=0 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=3
+127.0.0.1 - - [13/Aug/2026 18:11:35] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:11:35] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:11:36] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:11:36] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=cat success=False native_med=383.800 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep3_1786633957085.csv
+[2026-08-13T18:13:12] Launching frame=9 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=5
+127.0.0.1 - - [13/Aug/2026 18:13:13] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:13:13] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:13:16] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:13:16] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep5_1786634056131.csv
+[2026-08-13T18:14:52] Launching frame=5 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=6
+127.0.0.1 - - [13/Aug/2026 18:14:58] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:14:58] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:15:00] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:15:00] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.100 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep6_1786634160499.csv
+[2026-08-13T18:16:36] Launching frame=9 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=0
+127.0.0.1 - - [13/Aug/2026 18:16:36] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:16:36] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:16:39] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:16:39] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep0_1786634259479.csv
+[2026-08-13T18:18:15] Launching frame=2 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=6
+127.0.0.1 - - [13/Aug/2026 18:18:16] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:18:16] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:18:17] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:18:17] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=400.400 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep6_1786634358059.csv
+[2026-08-13T18:19:53] Launching frame=4 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=0
+127.0.0.1 - - [13/Aug/2026 18:19:54] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:19:54] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:19:57] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:19:57] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=400.400
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep0_1786634456905.csv
+[2026-08-13T18:21:30] Launching frame=5 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=5
+127.0.0.1 - - [13/Aug/2026 18:21:31] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:21:31] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:21:32] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:21:32] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.200 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep5_1786634553016.csv
+[2026-08-13T18:23:09] Launching frame=8 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=9
+127.0.0.1 - - [13/Aug/2026 18:23:09] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:23:09] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:23:11] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:23:11] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=392.300
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep9_1786634651779.csv
+[2026-08-13T18:24:47] Launching frame=7 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=5
+127.0.0.1 - - [13/Aug/2026 18:24:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:24:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:24:50] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:24:50] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.200
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep5_1786634750776.csv
+[2026-08-13T18:26:26] Launching frame=7 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=1
+127.0.0.1 - - [13/Aug/2026 18:26:27] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:26:27] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:26:29] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:26:29] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep1_1786634849439.csv
+[2026-08-13T18:28:05] Launching frame=6 repeat=0
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=0
+127.0.0.1 - - [13/Aug/2026 18:28:06] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=0 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:28:06] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=0&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:28:07] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:28:07] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep0_1786634948403.csv
+[2026-08-13T18:29:43] Launching frame=4 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=2
+127.0.0.1 - - [13/Aug/2026 18:29:44] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:29:44] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:29:46] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:29:46] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.700 flipped_med=383.900
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep2_1786635046599.csv
+[2026-08-13T18:31:22] Launching frame=0 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=9
+127.0.0.1 - - [13/Aug/2026 18:31:23] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:31:23] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:31:25] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:31:25] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep9_1786635145395.csv
+[2026-08-13T18:33:01] Launching frame=8 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=2
+127.0.0.1 - - [13/Aug/2026 18:33:01] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:33:02] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:33:04] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:33:04] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=383.900
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep2_1786635244142.csv
+[2026-08-13T18:34:40] Launching frame=3 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=9
+127.0.0.1 - - [13/Aug/2026 18:34:40] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:34:40] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:34:42] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:34:42] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=383.900
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep9_1786635342471.csv
+[2026-08-13T18:36:15] Launching frame=1 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=8
+127.0.0.1 - - [13/Aug/2026 18:36:16] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:36:16] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:36:18] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:36:18] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep8_1786635439316.csv
+[2026-08-13T18:37:54] Launching frame=7 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=7
+127.0.0.1 - - [13/Aug/2026 18:37:55] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:37:55] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:37:57] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:37:57] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep7_1786635537395.csv
+[2026-08-13T18:39:33] Launching frame=6 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=8
+127.0.0.1 - - [13/Aug/2026 18:39:34] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:39:34] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:39:36] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:39:36] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep8_1786635636459.csv
+[2026-08-13T18:41:12] Launching frame=3 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=2
+127.0.0.1 - - [13/Aug/2026 18:41:13] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:41:13] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:41:15] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:41:15] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.100 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep2_1786635735572.csv
+[2026-08-13T18:42:51] Launching frame=7 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=9
+127.0.0.1 - - [13/Aug/2026 18:42:51] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:42:51] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:42:53] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:42:53] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep9_1786635833889.csv
+[2026-08-13T18:44:29] Launching frame=1 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=2
+127.0.0.1 - - [13/Aug/2026 18:44:30] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:44:30] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:44:33] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:44:33] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.900 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep2_1786635933316.csv
+[2026-08-13T18:46:09] Launching frame=8 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=5
+127.0.0.1 - - [13/Aug/2026 18:46:10] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=8&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:46:10] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=8&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABritish_shorthair_with_calico_coat_(2).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:46:12] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:46:12] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame8_rep5_1786636032062.csv
+[2026-08-13T18:47:48] Launching frame=3 repeat=6
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=6
+127.0.0.1 - - [13/Aug/2026 18:47:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=6 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:47:48] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=6&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:47:50] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:47:50] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.200 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep6_1786636130875.csv
+[2026-08-13T18:49:26] Launching frame=1 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=7
+127.0.0.1 - - [13/Aug/2026 18:49:27] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=1&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:49:27] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=1&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3A20110425_German_Shepherd_Dog_8505.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:49:31] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:49:31] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame1_rep7_1786636231206.csv
+[2026-08-13T18:51:07] Launching frame=6 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=4
+127.0.0.1 - - [13/Aug/2026 18:51:07] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:51:07] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:51:10] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:51:10] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep4_1786636330120.csv
+[2026-08-13T18:52:46] Launching frame=2 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=7
+127.0.0.1 - - [13/Aug/2026 18:52:46] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=2&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:52:46] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=2&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AHeterochromia_dog%2C_Struga.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:52:49] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:52:49] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=dog success=False native_med=383.800 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame2_rep7_1786636429250.csv
+[2026-08-13T18:54:25] Launching frame=7 repeat=4
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=4
+127.0.0.1 - - [13/Aug/2026 18:54:25] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=7&repeat=4 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:54:25] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=7&repeat=4&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ADog%2C_Baku_(P1090239).jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:54:28] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:54:28] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.900 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame7_rep4_1786636529247.csv
+[2026-08-13T18:56:04] Launching frame=4 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=5
+127.0.0.1 - - [13/Aug/2026 18:56:05] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:56:05] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:56:07] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:56:07] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=392.200
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep5_1786636627393.csv
+[2026-08-13T18:57:40] Launching frame=6 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=1
+127.0.0.1 - - [13/Aug/2026 18:57:41] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:57:41] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:57:43] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:57:43] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep1_1786636723588.csv
+[2026-08-13T18:59:19] Launching frame=3 repeat=8
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=8
+127.0.0.1 - - [13/Aug/2026 18:59:20] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=8 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:59:20] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=8&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 18:59:22] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 18:59:22] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.200 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep8_1786636822334.csv
+[2026-08-13T19:00:58] Launching frame=5 repeat=1
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=1
+127.0.0.1 - - [13/Aug/2026 19:00:58] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=1 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:00:58] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=1&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:01:00] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 19:01:00] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.250 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep1_1786636921181.csv
+[2026-08-13T19:02:36] Launching frame=6 repeat=2
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=2
+127.0.0.1 - - [13/Aug/2026 19:02:37] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=2 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:02:37] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=2&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:02:41] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 19:02:41] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep2_1786637021812.csv
+[2026-08-13T19:04:17] Launching frame=6 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=5
+127.0.0.1 - - [13/Aug/2026 19:04:18] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=6&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:04:18] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=6&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AAustralian_cattle_dog_Haris.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:04:22] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 19:04:22] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame6_rep5_1786637123111.csv
+[2026-08-13T19:05:58] Launching frame=3 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=3
+127.0.0.1 - - [13/Aug/2026 19:05:59] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=3&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:05:59] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=3&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AColossus_the_Cat_2.JPG HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:06:01] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 19:06:01] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.200 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame3_rep3_1786637221724.csv
+[2026-08-13T19:07:34] Launching frame=0 repeat=5
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=5
+127.0.0.1 - - [13/Aug/2026 19:07:35] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=0&repeat=5 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:07:35] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=0&repeat=5&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:07:37] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 19:07:37] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.550 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame0_rep5_1786637317535.csv
+[2026-08-13T19:09:10] Launching frame=5 repeat=3
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=3
+127.0.0.1 - - [13/Aug/2026 19:09:11] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=5&repeat=3 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:09:11] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=5&repeat=3&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3APet_cat_in_Seba_beach.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:09:13] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 19:09:13] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=367.150 flipped_med=383.800
+  Done: gpu_filter_backdrop_sparse_benchmark_frame5_rep3_1786637413429.csv
+[2026-08-13T19:10:49] Launching frame=9 repeat=7
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=7
+127.0.0.1 - - [13/Aug/2026 19:10:50] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=9&repeat=7 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:10:50] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=9&repeat=7&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACanis_lupus_familiaris%2C_Neuss_(DE)_--_2024_--_0008.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:10:51] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 19:10:51] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=dog expected=dog success=True native_med=383.800 flipped_med=367.100
+  Done: gpu_filter_backdrop_sparse_benchmark_frame9_rep7_1786637511959.csv
+[2026-08-13T19:12:25] Launching frame=4 repeat=9
+  URL: http://127.0.0.1:8743/OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=9
+127.0.0.1 - - [13/Aug/2026 19:12:25] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/index.html?frameNumber=4&repeat=9 HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:12:25] "GET /OFFICIAL%20E2E/CatsDogs_Chrome151_E2E/cnn.html?frameNumber=4&repeat=9&src=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ACat_November_2010-1a.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 19:12:27] code 404, message File not found
+127.0.0.1 - - [13/Aug/2026 19:12:27] "GET /favicon.ico HTTP/1.1" 404 -
+  Result: predicted=cat expected=cat success=True native_med=383.800 flipped_med=383.900
+  Done: gpu_filter_backdrop_sparse_benchmark_frame4_rep9_1786637607770.csv
+
+Batch complete: 100 done, 0 failed.
+Downloaded CSVs are in: /home/gm/Downloads/pixel-stealing-cnn-main/paper_experiments/e2e_151/downloads
+(.venv) gm@gm-IdeaPad-Flex-5-14ALC7:~/Downloads/pixel-stealing-cnn-main$ AA
+

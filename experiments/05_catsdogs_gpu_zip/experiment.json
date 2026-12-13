@@ -1,0 +1,36 @@
+{
+  "id": "05_catsdogs_gpu_zip",
+  "title": "Cats/Dogs end-to-end with GPU.zip",
+  "paper": "paper original E2E experiment",
+  "inputs": "Released per-case outcomes and timing records.",
+  "environment": "Python 3.11 standard library.",
+  "expected": "97/100 saved decisions; official 68 s report and log-derived timing boundaries are documented separately.",
+  "replay_kind": "recorded-trials",
+  "replay_scripts": [],
+  "live": {
+    "attack": {
+      "command": [
+        "{python}",
+        "experiments/_shared/e2e_151/run_multi_frame_experiment.py",
+        "--site",
+        "live",
+        "--limit",
+        "100"
+      ],
+      "cwd": ".",
+      "writes": true
+    },
+    "replica": {
+      "command": [
+        "{python}",
+        "experiments/_shared/e2e_151/run_multi_frame_experiment.py",
+        "--site",
+        "replica",
+        "--limit",
+        "100"
+      ],
+      "cwd": ".",
+      "writes": true
+    }
+  }
+}

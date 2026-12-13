@@ -1,0 +1,34 @@
+study,source,source_outcome,target,target_outcome,count
+2h2b_amd,fp32_dec,correct,int8_dec,correct,87
+2h2b_amd,fp32_dec,correct,int8_dec,wrong,6
+2h2b_amd,fp32_dec,wrong,int8_dec,correct,1
+2h2b_amd,fp32_dec,wrong,int8_dec,wrong,6
+2h2b_amd,int8_dec,correct,filter_dec,unobserved,88
+2h2b_amd,int8_dec,wrong,filter_dec,unobserved,12
+2h2b_amd,filter_dec,unobserved,recovered_dec,correct,82
+2h2b_amd,filter_dec,unobserved,recovered_dec,unknown,2
+2h2b_amd,filter_dec,unobserved,recovered_dec,wrong,16
+2h2b_intel,fp32_dec,correct,int8_dec,correct,87
+2h2b_intel,fp32_dec,correct,int8_dec,wrong,6
+2h2b_intel,fp32_dec,wrong,int8_dec,correct,1
+2h2b_intel,fp32_dec,wrong,int8_dec,wrong,6
+2h2b_intel,int8_dec,correct,filter_dec,unobserved,88
+2h2b_intel,int8_dec,wrong,filter_dec,unobserved,12
+2h2b_intel,filter_dec,unobserved,recovered_dec,correct,86
+2h2b_intel,filter_dec,unobserved,recovered_dec,unknown,2
+2h2b_intel,filter_dec,unobserved,recovered_dec,wrong,12
+gpu_face_linux,fp32_dec,correct,int8_dec,correct,87
+gpu_face_linux,fp32_dec,correct,int8_dec,wrong,6
+gpu_face_linux,fp32_dec,wrong,int8_dec,correct,1
+gpu_face_linux,fp32_dec,wrong,int8_dec,wrong,6
+gpu_face_linux,int8_dec,correct,filter_dec,correct,88
+gpu_face_linux,int8_dec,wrong,filter_dec,wrong,12
+gpu_face_linux,filter_dec,correct,recovered_dec,correct,88
+gpu_face_linux,filter_dec,wrong,recovered_dec,wrong,12
+gpu_text_linux,fp32_dec,not applicable,int8_dec,not applicable,100
+gpu_text_linux,int8_dec,not applicable,filter_dec,correct,74
+gpu_text_linux,int8_dec,not applicable,filter_dec,wrong,26
+gpu_text_linux,filter_dec,correct,recovered_dec,correct,72
+gpu_text_linux,filter_dec,correct,recovered_dec,unknown,2
+gpu_text_linux,filter_dec,wrong,recovered_dec,unknown,1
+gpu_text_linux,filter_dec,wrong,recovered_dec,wrong,25

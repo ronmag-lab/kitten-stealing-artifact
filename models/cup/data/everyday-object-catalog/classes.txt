@@ -1,0 +1,10 @@
+wrist_watch
+backpack
+earphones
+sneakers
+water_bottle
+cup
+suitcase
+wallet
+pen
+comb

@@ -1,0 +1,6443 @@
+{
+  "experiment": "fixed-codebook127-canonical-v1",
+  "dataset": "canonical-oliver-twist-mini-pages-v1",
+  "dataset_source_sha256": "439543573a12e30e9bc1472ca8d2754a0bc20d06cc529a0f3efb148816792a0d",
+  "seed": 20260822,
+  "selection": "127 font-calibrated count-2 words whose two-page occurrence sets are pairwise disjoint",
+  "codebook": [
+    {
+      "word": "designation",
+      "code": 1,
+      "pages": [
+        210,
+        294
+      ]
+    },
+    {
+      "word": "document",
+      "code": 2,
+      "pages": [
+        12,
+        298
+      ]
+    },
+    {
+      "word": "shrouds",
+      "code": 3,
+      "pages": [
+        195,
+        275
+      ]
+    },
+    {
+      "word": "winked",
+      "code": 4,
+      "pages": [
+        9,
+        72
+      ]
+    },
+    {
+      "word": "cabriolet",
+      "code": 5,
+      "pages": [
+        117,
+        148
+      ]
+    },
+    {
+      "word": "acquisition",
+      "code": 6,
+      "pages": [
+        269,
+        296
+      ]
+    },
+    {
+      "word": "disputed",
+      "code": 7,
+      "pages": [
+        18,
+        98
+      ]
+    },
+    {
+      "word": "lessen",
+      "code": 8,
+      "pages": [
+        194,
+        205
+      ]
+    },
+    {
+      "word": "eyelids",
+      "code": 9,
+      "pages": [
+        43,
+        53
+      ]
+    },
+    {
+      "word": "journeyed",
+      "code": 10,
+      "pages": [
+        181,
+        309
+      ]
+    },
+    {
+      "word": "obscured",
+      "code": 11,
+      "pages": [
+        45,
+        308
+      ]
+    },
+    {
+      "word": "infallibly",
+      "code": 12,
+      "pages": [
+        226,
+        243
+      ]
+    },
+    {
+      "word": "wittles",
+      "code": 13,
+      "pages": [
+        104,
+        262
+      ]
+    },
+    {
+      "word": "strikes",
+      "code": 14,
+      "pages": [
+        213,
+        242
+      ]
+    },
+    {
+      "word": "entire",
+      "code": 15,
+      "pages": [
+        80,
+        131
+      ]
+    },
+    {
+      "word": "affliction",
+      "code": 16,
+      "pages": [
+        77,
+        238
+      ]
+    },
+    {
+      "word": "jewellery",
+      "code": 17,
+      "pages": [
+        47,
+        73
+      ]
+    },
+    {
+      "word": "pencil",
+      "code": 18,
+      "pages": [
+        135,
+        319
+      ]
+    },
+    {
+      "word": "confront",
+      "code": 19,
+      "pages": [
+        229,
+        268
+      ]
+    },
+    {
+      "word": "childish",
+      "code": 20,
+      "pages": [
+        6,
+        15
+      ]
+    },
+    {
+      "word": "colours",
+      "code": 21,
+      "pages": [
+        67,
+        201
+      ]
+    },
+    {
+      "word": "cribbage",
+      "code": 22,
+      "pages": [
+        74,
+        231
+      ]
+    },
+    {
+      "word": "galloping",
+      "code": 23,
+      "pages": [
+        193,
+        196
+      ]
+    },
+    {
+      "word": "bushes",
+      "code": 24,
+      "pages": [
+        162,
+        175
+      ]
+    },
+    {
+      "word": "burglary",
+      "code": 25,
+      "pages": [
+        163,
+        182
+      ]
+    },
+    {
+      "word": "grains",
+      "code": 26,
+      "pages": [
+        137,
+        282
+      ]
+    },
+    {
+      "word": "requesting",
+      "code": 27,
+      "pages": [
+        111,
+        140
+      ]
+    },
+    {
+      "word": "brightening",
+      "code": 28,
+      "pages": [
+        177,
+        183
+      ]
+    },
+    {
+      "word": "tardiness",
+      "code": 29,
+      "pages": [
+        125,
+        251
+      ]
+    },
+    {
+      "word": "observant",
+      "code": 30,
+      "pages": [
+        84,
+        95
+      ]
+    },
+    {
+      "word": "downwards",
+      "code": 31,
+      "pages": [
+        19,
+        302
+      ]
+    },
+    {
+      "word": "implanted",
+      "code": 32,
+      "pages": [
+        3,
+        54
+      ]
+    },
+    {
+      "word": "slumbered",
+      "code": 33,
+      "pages": [
+        171,
+        311
+      ]
+    },
+    {
+      "word": "engage",
+      "code": 34,
+      "pages": [
+        128,
+        291
+      ]
+    },
+    {
+      "word": "discernible",
+      "code": 35,
+      "pages": [
+        82,
+        161
+      ]
+    },
+    {
+      "word": "crones",
+      "code": 36,
+      "pages": [
+        138,
+        139
+      ]
+    },
+    {
+      "word": "tumbler",
+      "code": 37,
+      "pages": [
+        46,
+        217
+      ]
+    },
+    {
+      "word": "cravat",
+      "code": 38,
+      "pages": [
+        29,
+        259
+      ]
+    },
+    {
+      "word": "retirement",
+      "code": 39,
+      "pages": [
+        141,
+        209
+      ]
+    },
+    {
+      "word": "despatch",
+      "code": 40,
+      "pages": [
+        166,
+        244
+      ]
+    },
+    {
+      "word": "undergoing",
+      "code": 41,
+      "pages": [
+        174,
+        325
+      ]
+    },
+    {
+      "word": "compact",
+      "code": 42,
+      "pages": [
+        113,
+        258
+      ]
+    },
+    {
+      "word": "accommodate",
+      "code": 43,
+      "pages": [
+        123,
+        202
+      ]
+    },
+    {
+      "word": "spouse",
+      "code": 44,
+      "pages": [
+        223,
+        314
+      ]
+    },
+    {
+      "word": "senior",
+      "code": 45,
+      "pages": [
+        51,
+        180
+      ]
+    },
+    {
+      "word": "juvenile",
+      "code": 46,
+      "pages": [
+        2,
+        42
+      ]
+    },
+    {
+      "word": "sallied",
+      "code": 47,
+      "pages": [
+        52,
+        299
+      ]
+    },
+    {
+      "word": "achieve",
+      "code": 48,
+      "pages": [
+        55,
+        208
+      ]
+    },
+    {
+      "word": "circuit",
+      "code": 49,
+      "pages": [
+        168,
+        204
+      ]
+    },
+    {
+      "word": "advise",
+      "code": 50,
+      "pages": [
+        100,
+        241
+      ]
+    },
+    {
+      "word": "flourishing",
+      "code": 51,
+      "pages": [
+        133,
+        189
+      ]
+    },
+    {
+      "word": "fortunately",
+      "code": 52,
+      "pages": [
+        7,
+        165
+      ]
+    },
+    {
+      "word": "negative",
+      "code": 53,
+      "pages": [
+        22,
+        322
+      ]
+    },
+    {
+      "word": "refuge",
+      "code": 54,
+      "pages": [
+        266,
+        301
+      ]
+    },
+    {
+      "word": "wrists",
+      "code": 55,
+      "pages": [
+        34,
+        93
+      ]
+    },
+    {
+      "word": "blight",
+      "code": 56,
+      "pages": [
+        44,
+        207
+      ]
+    },
+    {
+      "word": "newspapers",
+      "code": 57,
+      "pages": [
+        132,
+        154
+      ]
+    },
+    {
+      "word": "afresh",
+      "code": 58,
+      "pages": [
+        70,
+        219
+      ]
+    },
+    {
+      "word": "acquire",
+      "code": 59,
+      "pages": [
+        31,
+        270
+      ]
+    },
+    {
+      "word": "elevating",
+      "code": 60,
+      "pages": [
+        109,
+        145
+      ]
+    },
+    {
+      "word": "aggravated",
+      "code": 61,
+      "pages": [
+        120,
+        224
+      ]
+    },
+    {
+      "word": "mentioning",
+      "code": 62,
+      "pages": [
+        0,
+        5
+      ]
+    },
+    {
+      "word": "infancy",
+      "code": 63,
+      "pages": [
+        58,
+        136
+      ]
+    },
+    {
+      "word": "shining",
+      "code": 64,
+      "pages": [
+        157,
+        211
+      ]
+    },
+    {
+      "word": "stoutly",
+      "code": 65,
+      "pages": [
+        65,
+        68
+      ]
+    },
+    {
+      "word": "inflict",
+      "code": 66,
+      "pages": [
+        71,
+        317
+      ]
+    },
+    {
+      "word": "gratify",
+      "code": 67,
+      "pages": [
+        240,
+        255
+      ]
+    },
+    {
+      "word": "ecstasy",
+      "code": 68,
+      "pages": [
+        257,
+        306
+      ]
+    },
+    {
+      "word": "admire",
+      "code": 69,
+      "pages": [
+        134,
+        289
+      ]
+    },
+    {
+      "word": "mollified",
+      "code": 70,
+      "pages": [
+        4,
+        103
+      ]
+    },
+    {
+      "word": "subtle",
+      "code": 71,
+      "pages": [
+        234,
+        254
+      ]
+    },
+    {
+      "word": "shouldered",
+      "code": 72,
+      "pages": [
+        23,
+        30
+      ]
+    },
+    {
+      "word": "shoots",
+      "code": 73,
+      "pages": [
+        176,
+        179
+      ]
+    },
+    {
+      "word": "follows",
+      "code": 74,
+      "pages": [
+        170,
+        225
+      ]
+    },
+    {
+      "word": "encourage",
+      "code": 75,
+      "pages": [
+        158,
+        178
+      ]
+    },
+    {
+      "word": "suited",
+      "code": 76,
+      "pages": [
+        115,
+        316
+      ]
+    },
+    {
+      "word": "vented",
+      "code": 77,
+      "pages": [
+        91,
+        280
+      ]
+    },
+    {
+      "word": "annoyance",
+      "code": 78,
+      "pages": [
+        32,
+        57
+      ]
+    },
+    {
+      "word": "wealthy",
+      "code": 79,
+      "pages": [
+        62,
+        236
+      ]
+    },
+    {
+      "word": "palace",
+      "code": 80,
+      "pages": [
+        274,
+        310
+      ]
+    },
+    {
+      "word": "poorer",
+      "code": 81,
+      "pages": [
+        8,
+        59
+      ]
+    },
+    {
+      "word": "kindled",
+      "code": 82,
+      "pages": [
+        281,
+        285
+      ]
+    },
+    {
+      "word": "irritable",
+      "code": 83,
+      "pages": [
+        78,
+        184
+      ]
+    },
+    {
+      "word": "perversity",
+      "code": 84,
+      "pages": [
+        286,
+        288
+      ]
+    },
+    {
+      "word": "pleasures",
+      "code": 85,
+      "pages": [
+        105,
+        187
+      ]
+    },
+    {
+      "word": "unmitigated",
+      "code": 86,
+      "pages": [
+        164,
+        245
+      ]
+    },
+    {
+      "word": "needle",
+      "code": 87,
+      "pages": [
+        49,
+        61
+      ]
+    },
+    {
+      "word": "resounded",
+      "code": 88,
+      "pages": [
+        121,
+        159
+      ]
+    },
+    {
+      "word": "nudging",
+      "code": 89,
+      "pages": [
+        253,
+        265
+      ]
+    },
+    {
+      "word": "chattered",
+      "code": 90,
+      "pages": [
+        33,
+        160
+      ]
+    },
+    {
+      "word": "attaching",
+      "code": 91,
+      "pages": [
+        10,
+        20
+      ]
+    },
+    {
+      "word": "movement",
+      "code": 92,
+      "pages": [
+        273,
+        304
+      ]
+    },
+    {
+      "word": "compound",
+      "code": 93,
+      "pages": [
+        16,
+        150
+      ]
+    },
+    {
+      "word": "comical",
+      "code": 94,
+      "pages": [
+        60,
+        260
+      ]
+    },
+    {
+      "word": "vessel",
+      "code": 95,
+      "pages": [
+        17,
+        235
+      ]
+    },
+    {
+      "word": "impostor",
+      "code": 96,
+      "pages": [
+        186,
+        237
+      ]
+    },
+    {
+      "word": "complacent",
+      "code": 97,
+      "pages": [
+        96,
+        143
+      ]
+    },
+    {
+      "word": "attain",
+      "code": 98,
+      "pages": [
+        248,
+        277
+      ]
+    },
+    {
+      "word": "daughters",
+      "code": 99,
+      "pages": [
+        295,
+        315
+      ]
+    },
+    {
+      "word": "shadows",
+      "code": 100,
+      "pages": [
+        38,
+        102
+      ]
+    },
+    {
+      "word": "sunken",
+      "code": 101,
+      "pages": [
+        97,
+        303
+      ]
+    },
+    {
+      "word": "loudly",
+      "code": 102,
+      "pages": [
+        35,
+        203
+      ]
+    },
+    {
+      "word": "labyrinth",
+      "code": 103,
+      "pages": [
+        86,
+        272
+      ]
+    },
+    {
+      "word": "tenements",
+      "code": 104,
+      "pages": [
+        27,
+        220
+      ]
+    },
+    {
+      "word": "recalled",
+      "code": 105,
+      "pages": [
+        197,
+        318
+      ]
+    },
+    {
+      "word": "minority",
+      "code": 106,
+      "pages": [
+        249,
+        312
+      ]
+    },
+    {
+      "word": "hesitates",
+      "code": 107,
+      "pages": [
+        279,
+        292
+      ]
+    },
+    {
+      "word": "panels",
+      "code": 108,
+      "pages": [
+        110,
+        305
+      ]
+    },
+    {
+      "word": "cowering",
+      "code": 109,
+      "pages": [
+        149,
+        215
+      ]
+    },
+    {
+      "word": "meditated",
+      "code": 110,
+      "pages": [
+        40,
+        142
+      ]
+    },
+    {
+      "word": "carcase",
+      "code": 111,
+      "pages": [
+        108,
+        118
+      ]
+    },
+    {
+      "word": "scratching",
+      "code": 112,
+      "pages": [
+        214,
+        283
+      ]
+    },
+    {
+      "word": "vengeance",
+      "code": 113,
+      "pages": [
+        172,
+        276
+      ]
+    },
+    {
+      "word": "consort",
+      "code": 114,
+      "pages": [
+        212,
+        313
+      ]
+    },
+    {
+      "word": "discharge",
+      "code": 115,
+      "pages": [
+        81,
+        327
+      ]
+    },
+    {
+      "word": "acting",
+      "code": 116,
+      "pages": [
+        92,
+        185
+      ]
+    },
+    {
+      "word": "conductors",
+      "code": 117,
+      "pages": [
+        87,
+        320
+      ]
+    },
+    {
+      "word": "regulation",
+      "code": 118,
+      "pages": [
+        63,
+        106
+      ]
+    },
+    {
+      "word": "oppose",
+      "code": 119,
+      "pages": [
+        79,
+        199
+      ]
+    },
+    {
+      "word": "universal",
+      "code": 120,
+      "pages": [
+        66,
+        307
+      ]
+    },
+    {
+      "word": "faster",
+      "code": 121,
+      "pages": [
+        144,
+        324
+      ]
+    },
+    {
+      "word": "snared",
+      "code": 122,
+      "pages": [
+        297,
+        323
+      ]
+    },
+    {
+      "word": "awkwardness",
+      "code": 123,
+      "pages": [
+        216,
+        228
+      ]
+    },
+    {
+      "word": "saving",
+      "code": 124,
+      "pages": [
+        13,
+        21
+      ]
+    },
+    {
+      "word": "suppressing",
+      "code": 125,
+      "pages": [
+        191,
+        284
+      ]
+    },
+    {
+      "word": "judged",
+      "code": 126,
+      "pages": [
+        36,
+        252
+      ]
+    },
+    {
+      "word": "everywhere",
+      "code": 127,
+      "pages": [
+        264,
+        290
+      ]
+    }
+  ],
+  "bit_groups": [
+    [
+      "designation",
+      "shrouds",
+      "cabriolet",
+      "disputed",
+      "eyelids",
+      "obscured",
+      "wittles",
+      "entire",
+      "jewellery",
+      "confront",
+      "colours",
+      "galloping",
+      "burglary",
+      "requesting",
+      "tardiness",
+      "downwards",
+      "slumbered",
+      "discernible",
+      "tumbler",
+      "retirement",
+      "undergoing",
+      "accommodate",
+      "senior",
+      "sallied",
+      "circuit",
+      "flourishing",
+      "negative",
+      "wrists",
+      "newspapers",
+      "acquire",
+      "aggravated",
+      "infancy",
+      "stoutly",
+      "gratify",
+      "admire",
+      "subtle",
+      "shoots",
+      "encourage",
+      "vented",
+      "wealthy",
+      "poorer",
+      "irritable",
+      "pleasures",
+      "needle",
+      "nudging",
+      "attaching",
+      "compound",
+      "vessel",
+      "complacent",
+      "daughters",
+      "sunken",
+      "labyrinth",
+      "recalled",
+      "hesitates",
+      "cowering",
+      "carcase",
+      "vengeance",
+      "discharge",
+      "conductors",
+      "oppose",
+      "faster",
+      "awkwardness",
+      "suppressing",
+      "everywhere"
+    ],
+    [
+      "document",
+      "shrouds",
+      "acquisition",
+      "disputed",
+      "journeyed",
+      "obscured",
+      "strikes",
+      "entire",
+      "pencil",
+      "confront",
+      "cribbage",
+      "galloping",
+      "grains",
+      "requesting",
+      "observant",
+      "downwards",
+      "engage",
+      "discernible",
+      "cravat",
+      "retirement",
+      "compact",
+      "accommodate",
+      "juvenile",
+      "sallied",
+      "advise",
+      "flourishing",
+      "refuge",
+      "wrists",
+      "afresh",
+      "acquire",
+      "mentioning",
+      "infancy",
+      "inflict",
+      "gratify",
+      "mollified",
+      "subtle",
+      "follows",
+      "encourage",
+      "annoyance",
+      "wealthy",
+      "kindled",
+      "irritable",
+      "unmitigated",
+      "needle",
+      "chattered",
+      "attaching",
+      "comical",
+      "vessel",
+      "attain",
+      "daughters",
+      "loudly",
+      "labyrinth",
+      "minority",
+      "hesitates",
+      "meditated",
+      "carcase",
+      "consort",
+      "discharge",
+      "regulation",
+      "oppose",
+      "snared",
+      "awkwardness",
+      "judged",
+      "everywhere"
+    ],
+    [
+      "winked",
+      "cabriolet",
+      "acquisition",
+      "disputed",
+      "infallibly",
+      "wittles",
+      "strikes",
+      "entire",
+      "childish",
+      "colours",
+      "cribbage",
+      "galloping",
+      "brightening",
+      "tardiness",
+      "observant",
+      "downwards",
+      "crones",
+      "tumbler",
+      "cravat",
+      "retirement",
+      "spouse",
+      "senior",
+      "juvenile",
+      "sallied",
+      "fortunately",
+      "negative",
+      "refuge",
+      "wrists",
+      "elevating",
+      "aggravated",
+      "mentioning",
+      "infancy",
+      "ecstasy",
+      "admire",
+      "mollified",
+      "subtle",
+      "suited",
+      "vented",
+      "annoyance",
+      "wealthy",
+      "perversity",
+      "pleasures",
+      "unmitigated",
+      "needle",
+      "movement",
+      "compound",
+      "comical",
+      "vessel",
+      "shadows",
+      "sunken",
+      "loudly",
+      "labyrinth",
+      "panels",
+      "cowering",
+      "meditated",
+      "carcase",
+      "acting",
+      "conductors",
+      "regulation",
+      "oppose",
+      "saving",
+      "suppressing",
+      "judged",
+      "everywhere"
+    ],
+    [
+      "lessen",
+      "eyelids",
+      "journeyed",
+      "obscured",
+      "infallibly",
+      "wittles",
+      "strikes",
+      "entire",
+      "bushes",
+      "burglary",
+      "grains",
+      "requesting",
+      "brightening",
+      "tardiness",
+      "observant",
+      "downwards",
+      "despatch",
+      "undergoing",
+      "compact",
+      "accommodate",
+      "spouse",
+      "senior",
+      "juvenile",
+      "sallied",
+      "blight",
+      "newspapers",
+      "afresh",
+      "acquire",
+      "elevating",
+      "aggravated",
+      "mentioning",
+      "infancy",
+      "shouldered",
+      "shoots",
+      "follows",
+      "encourage",
+      "suited",
+      "vented",
+      "annoyance",
+      "wealthy",
+      "resounded",
+      "nudging",
+      "chattered",
+      "attaching",
+      "movement",
+      "compound",
+      "comical",
+      "vessel",
+      "tenements",
+      "recalled",
+      "minority",
+      "hesitates",
+      "panels",
+      "cowering",
+      "meditated",
+      "carcase",
+      "universal",
+      "faster",
+      "snared",
+      "awkwardness",
+      "saving",
+      "suppressing",
+      "judged",
+      "everywhere"
+    ],
+    [
+      "affliction",
+      "jewellery",
+      "pencil",
+      "confront",
+      "childish",
+      "colours",
+      "cribbage",
+      "galloping",
+      "bushes",
+      "burglary",
+      "grains",
+      "requesting",
+      "brightening",
+      "tardiness",
+      "observant",
+      "downwards",
+      "achieve",
+      "circuit",
+      "advise",
+      "flourishing",
+      "fortunately",
+      "negative",
+      "refuge",
+      "wrists",
+      "blight",
+      "newspapers",
+      "afresh",
+      "acquire",
+      "elevating",
+      "aggravated",
+      "mentioning",
+      "infancy",
+      "palace",
+      "poorer",
+      "kindled",
+      "irritable",
+      "perversity",
+      "pleasures",
+      "unmitigated",
+      "needle",
+      "resounded",
+      "nudging",
+      "chattered",
+      "attaching",
+      "movement",
+      "compound",
+      "comical",
+      "vessel",
+      "scratching",
+      "vengeance",
+      "consort",
+      "discharge",
+      "acting",
+      "conductors",
+      "regulation",
+      "oppose",
+      "universal",
+      "faster",
+      "snared",
+      "awkwardness",
+      "saving",
+      "suppressing",
+      "judged",
+      "everywhere"
+    ],
+    [
+      "implanted",
+      "slumbered",
+      "engage",
+      "discernible",
+      "crones",
+      "tumbler",
+      "cravat",
+      "retirement",
+      "despatch",
+      "undergoing",
+      "compact",
+      "accommodate",
+      "spouse",
+      "senior",
+      "juvenile",
+      "sallied",
+      "achieve",
+      "circuit",
+      "advise",
+      "flourishing",
+      "fortunately",
+      "negative",
+      "refuge",
+      "wrists",
+      "blight",
+      "newspapers",
+      "afresh",
+      "acquire",
+      "elevating",
+      "aggravated",
+      "mentioning",
+      "infancy",
+      "impostor",
+      "complacent",
+      "attain",
+      "daughters",
+      "shadows",
+      "sunken",
+      "loudly",
+      "labyrinth",
+      "tenements",
+      "recalled",
+      "minority",
+      "hesitates",
+      "panels",
+      "cowering",
+      "meditated",
+      "carcase",
+      "scratching",
+      "vengeance",
+      "consort",
+      "discharge",
+      "acting",
+      "conductors",
+      "regulation",
+      "oppose",
+      "universal",
+      "faster",
+      "snared",
+      "awkwardness",
+      "saving",
+      "suppressing",
+      "judged",
+      "everywhere"
+    ],
+    [
+      "shining",
+      "stoutly",
+      "inflict",
+      "gratify",
+      "ecstasy",
+      "admire",
+      "mollified",
+      "subtle",
+      "shouldered",
+      "shoots",
+      "follows",
+      "encourage",
+      "suited",
+      "vented",
+      "annoyance",
+      "wealthy",
+      "palace",
+      "poorer",
+      "kindled",
+      "irritable",
+      "perversity",
+      "pleasures",
+      "unmitigated",
+      "needle",
+      "resounded",
+      "nudging",
+      "chattered",
+      "attaching",
+      "movement",
+      "compound",
+      "comical",
+      "vessel",
+      "impostor",
+      "complacent",
+      "attain",
+      "daughters",
+      "shadows",
+      "sunken",
+      "loudly",
+      "labyrinth",
+      "tenements",
+      "recalled",
+      "minority",
+      "hesitates",
+      "panels",
+      "cowering",
+      "meditated",
+      "carcase",
+      "scratching",
+      "vengeance",
+      "consort",
+      "discharge",
+      "acting",
+      "conductors",
+      "regulation",
+      "oppose",
+      "universal",
+      "faster",
+      "snared",
+      "awkwardness",
+      "saving",
+      "suppressing",
+      "judged",
+      "everywhere"
+    ]
+  ],
+  "pages": [
+    {
+      "page_id": 0,
+      "image": "pages/page_0000.png",
+      "expected_word": "mentioning",
+      "expected_code": 62,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 1,
+      "image": "pages/page_0001.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 2,
+      "image": "pages/page_0002.png",
+      "expected_word": "juvenile",
+      "expected_code": 46,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 3,
+      "image": "pages/page_0003.png",
+      "expected_word": "implanted",
+      "expected_code": 32,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 4,
+      "image": "pages/page_0004.png",
+      "expected_word": "mollified",
+      "expected_code": 70,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 5,
+      "image": "pages/page_0005.png",
+      "expected_word": "mentioning",
+      "expected_code": 62,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 6,
+      "image": "pages/page_0006.png",
+      "expected_word": "childish",
+      "expected_code": 20,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 7,
+      "image": "pages/page_0007.png",
+      "expected_word": "fortunately",
+      "expected_code": 52,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 8,
+      "image": "pages/page_0008.png",
+      "expected_word": "poorer",
+      "expected_code": 81,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 9,
+      "image": "pages/page_0009.png",
+      "expected_word": "winked",
+      "expected_code": 4,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 10,
+      "image": "pages/page_0010.png",
+      "expected_word": "attaching",
+      "expected_code": 91,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 11,
+      "image": "pages/page_0011.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 12,
+      "image": "pages/page_0012.png",
+      "expected_word": "document",
+      "expected_code": 2,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 13,
+      "image": "pages/page_0013.png",
+      "expected_word": "saving",
+      "expected_code": 124,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 14,
+      "image": "pages/page_0014.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 15,
+      "image": "pages/page_0015.png",
+      "expected_word": "childish",
+      "expected_code": 20,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 16,
+      "image": "pages/page_0016.png",
+      "expected_word": "compound",
+      "expected_code": 93,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 17,
+      "image": "pages/page_0017.png",
+      "expected_word": "vessel",
+      "expected_code": 95,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 18,
+      "image": "pages/page_0018.png",
+      "expected_word": "disputed",
+      "expected_code": 7,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 19,
+      "image": "pages/page_0019.png",
+      "expected_word": "downwards",
+      "expected_code": 31,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 20,
+      "image": "pages/page_0020.png",
+      "expected_word": "attaching",
+      "expected_code": 91,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 21,
+      "image": "pages/page_0021.png",
+      "expected_word": "saving",
+      "expected_code": 124,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 22,
+      "image": "pages/page_0022.png",
+      "expected_word": "negative",
+      "expected_code": 53,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 23,
+      "image": "pages/page_0023.png",
+      "expected_word": "shouldered",
+      "expected_code": 72,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 24,
+      "image": "pages/page_0024.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 25,
+      "image": "pages/page_0025.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 26,
+      "image": "pages/page_0026.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 27,
+      "image": "pages/page_0027.png",
+      "expected_word": "tenements",
+      "expected_code": 104,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 28,
+      "image": "pages/page_0028.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 29,
+      "image": "pages/page_0029.png",
+      "expected_word": "cravat",
+      "expected_code": 38,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 30,
+      "image": "pages/page_0030.png",
+      "expected_word": "shouldered",
+      "expected_code": 72,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 31,
+      "image": "pages/page_0031.png",
+      "expected_word": "acquire",
+      "expected_code": 59,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 32,
+      "image": "pages/page_0032.png",
+      "expected_word": "annoyance",
+      "expected_code": 78,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 33,
+      "image": "pages/page_0033.png",
+      "expected_word": "chattered",
+      "expected_code": 90,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 34,
+      "image": "pages/page_0034.png",
+      "expected_word": "wrists",
+      "expected_code": 55,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 35,
+      "image": "pages/page_0035.png",
+      "expected_word": "loudly",
+      "expected_code": 102,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 36,
+      "image": "pages/page_0036.png",
+      "expected_word": "judged",
+      "expected_code": 126,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 37,
+      "image": "pages/page_0037.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 38,
+      "image": "pages/page_0038.png",
+      "expected_word": "shadows",
+      "expected_code": 100,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 39,
+      "image": "pages/page_0039.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 40,
+      "image": "pages/page_0040.png",
+      "expected_word": "meditated",
+      "expected_code": 110,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 41,
+      "image": "pages/page_0041.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 42,
+      "image": "pages/page_0042.png",
+      "expected_word": "juvenile",
+      "expected_code": 46,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 43,
+      "image": "pages/page_0043.png",
+      "expected_word": "eyelids",
+      "expected_code": 9,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 44,
+      "image": "pages/page_0044.png",
+      "expected_word": "blight",
+      "expected_code": 56,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 45,
+      "image": "pages/page_0045.png",
+      "expected_word": "obscured",
+      "expected_code": 11,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 46,
+      "image": "pages/page_0046.png",
+      "expected_word": "tumbler",
+      "expected_code": 37,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 47,
+      "image": "pages/page_0047.png",
+      "expected_word": "jewellery",
+      "expected_code": 17,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 48,
+      "image": "pages/page_0048.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 49,
+      "image": "pages/page_0049.png",
+      "expected_word": "needle",
+      "expected_code": 87,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 50,
+      "image": "pages/page_0050.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 51,
+      "image": "pages/page_0051.png",
+      "expected_word": "senior",
+      "expected_code": 45,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 52,
+      "image": "pages/page_0052.png",
+      "expected_word": "sallied",
+      "expected_code": 47,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 53,
+      "image": "pages/page_0053.png",
+      "expected_word": "eyelids",
+      "expected_code": 9,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 54,
+      "image": "pages/page_0054.png",
+      "expected_word": "implanted",
+      "expected_code": 32,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 55,
+      "image": "pages/page_0055.png",
+      "expected_word": "achieve",
+      "expected_code": 48,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 56,
+      "image": "pages/page_0056.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 57,
+      "image": "pages/page_0057.png",
+      "expected_word": "annoyance",
+      "expected_code": 78,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 58,
+      "image": "pages/page_0058.png",
+      "expected_word": "infancy",
+      "expected_code": 63,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 59,
+      "image": "pages/page_0059.png",
+      "expected_word": "poorer",
+      "expected_code": 81,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 60,
+      "image": "pages/page_0060.png",
+      "expected_word": "comical",
+      "expected_code": 94,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 61,
+      "image": "pages/page_0061.png",
+      "expected_word": "needle",
+      "expected_code": 87,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 62,
+      "image": "pages/page_0062.png",
+      "expected_word": "wealthy",
+      "expected_code": 79,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 63,
+      "image": "pages/page_0063.png",
+      "expected_word": "regulation",
+      "expected_code": 118,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 64,
+      "image": "pages/page_0064.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 65,
+      "image": "pages/page_0065.png",
+      "expected_word": "stoutly",
+      "expected_code": 65,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 66,
+      "image": "pages/page_0066.png",
+      "expected_word": "universal",
+      "expected_code": 120,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 67,
+      "image": "pages/page_0067.png",
+      "expected_word": "colours",
+      "expected_code": 21,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 68,
+      "image": "pages/page_0068.png",
+      "expected_word": "stoutly",
+      "expected_code": 65,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 69,
+      "image": "pages/page_0069.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 70,
+      "image": "pages/page_0070.png",
+      "expected_word": "afresh",
+      "expected_code": 58,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 71,
+      "image": "pages/page_0071.png",
+      "expected_word": "inflict",
+      "expected_code": 66,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 72,
+      "image": "pages/page_0072.png",
+      "expected_word": "winked",
+      "expected_code": 4,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 73,
+      "image": "pages/page_0073.png",
+      "expected_word": "jewellery",
+      "expected_code": 17,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 74,
+      "image": "pages/page_0074.png",
+      "expected_word": "cribbage",
+      "expected_code": 22,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 75,
+      "image": "pages/page_0075.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 76,
+      "image": "pages/page_0076.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 77,
+      "image": "pages/page_0077.png",
+      "expected_word": "affliction",
+      "expected_code": 16,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 78,
+      "image": "pages/page_0078.png",
+      "expected_word": "irritable",
+      "expected_code": 83,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 79,
+      "image": "pages/page_0079.png",
+      "expected_word": "oppose",
+      "expected_code": 119,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 80,
+      "image": "pages/page_0080.png",
+      "expected_word": "entire",
+      "expected_code": 15,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 81,
+      "image": "pages/page_0081.png",
+      "expected_word": "discharge",
+      "expected_code": 115,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 82,
+      "image": "pages/page_0082.png",
+      "expected_word": "discernible",
+      "expected_code": 35,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 83,
+      "image": "pages/page_0083.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 84,
+      "image": "pages/page_0084.png",
+      "expected_word": "observant",
+      "expected_code": 30,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 85,
+      "image": "pages/page_0085.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 86,
+      "image": "pages/page_0086.png",
+      "expected_word": "labyrinth",
+      "expected_code": 103,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 87,
+      "image": "pages/page_0087.png",
+      "expected_word": "conductors",
+      "expected_code": 117,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 88,
+      "image": "pages/page_0088.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 89,
+      "image": "pages/page_0089.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 90,
+      "image": "pages/page_0090.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 91,
+      "image": "pages/page_0091.png",
+      "expected_word": "vented",
+      "expected_code": 77,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 92,
+      "image": "pages/page_0092.png",
+      "expected_word": "acting",
+      "expected_code": 116,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 93,
+      "image": "pages/page_0093.png",
+      "expected_word": "wrists",
+      "expected_code": 55,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 94,
+      "image": "pages/page_0094.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 95,
+      "image": "pages/page_0095.png",
+      "expected_word": "observant",
+      "expected_code": 30,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 96,
+      "image": "pages/page_0096.png",
+      "expected_word": "complacent",
+      "expected_code": 97,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 97,
+      "image": "pages/page_0097.png",
+      "expected_word": "sunken",
+      "expected_code": 101,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 98,
+      "image": "pages/page_0098.png",
+      "expected_word": "disputed",
+      "expected_code": 7,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 99,
+      "image": "pages/page_0099.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 100,
+      "image": "pages/page_0100.png",
+      "expected_word": "advise",
+      "expected_code": 50,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 101,
+      "image": "pages/page_0101.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 102,
+      "image": "pages/page_0102.png",
+      "expected_word": "shadows",
+      "expected_code": 100,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 103,
+      "image": "pages/page_0103.png",
+      "expected_word": "mollified",
+      "expected_code": 70,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 104,
+      "image": "pages/page_0104.png",
+      "expected_word": "wittles",
+      "expected_code": 13,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 105,
+      "image": "pages/page_0105.png",
+      "expected_word": "pleasures",
+      "expected_code": 85,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 106,
+      "image": "pages/page_0106.png",
+      "expected_word": "regulation",
+      "expected_code": 118,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 107,
+      "image": "pages/page_0107.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 108,
+      "image": "pages/page_0108.png",
+      "expected_word": "carcase",
+      "expected_code": 111,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 109,
+      "image": "pages/page_0109.png",
+      "expected_word": "elevating",
+      "expected_code": 60,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 110,
+      "image": "pages/page_0110.png",
+      "expected_word": "panels",
+      "expected_code": 108,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 111,
+      "image": "pages/page_0111.png",
+      "expected_word": "requesting",
+      "expected_code": 27,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 112,
+      "image": "pages/page_0112.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 113,
+      "image": "pages/page_0113.png",
+      "expected_word": "compact",
+      "expected_code": 42,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 114,
+      "image": "pages/page_0114.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 115,
+      "image": "pages/page_0115.png",
+      "expected_word": "suited",
+      "expected_code": 76,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 116,
+      "image": "pages/page_0116.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 117,
+      "image": "pages/page_0117.png",
+      "expected_word": "cabriolet",
+      "expected_code": 5,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 118,
+      "image": "pages/page_0118.png",
+      "expected_word": "carcase",
+      "expected_code": 111,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 119,
+      "image": "pages/page_0119.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 120,
+      "image": "pages/page_0120.png",
+      "expected_word": "aggravated",
+      "expected_code": 61,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 121,
+      "image": "pages/page_0121.png",
+      "expected_word": "resounded",
+      "expected_code": 88,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 122,
+      "image": "pages/page_0122.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 123,
+      "image": "pages/page_0123.png",
+      "expected_word": "accommodate",
+      "expected_code": 43,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 124,
+      "image": "pages/page_0124.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 125,
+      "image": "pages/page_0125.png",
+      "expected_word": "tardiness",
+      "expected_code": 29,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 126,
+      "image": "pages/page_0126.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 127,
+      "image": "pages/page_0127.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 128,
+      "image": "pages/page_0128.png",
+      "expected_word": "engage",
+      "expected_code": 34,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 129,
+      "image": "pages/page_0129.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 130,
+      "image": "pages/page_0130.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 131,
+      "image": "pages/page_0131.png",
+      "expected_word": "entire",
+      "expected_code": 15,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 132,
+      "image": "pages/page_0132.png",
+      "expected_word": "newspapers",
+      "expected_code": 57,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 133,
+      "image": "pages/page_0133.png",
+      "expected_word": "flourishing",
+      "expected_code": 51,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 134,
+      "image": "pages/page_0134.png",
+      "expected_word": "admire",
+      "expected_code": 69,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 135,
+      "image": "pages/page_0135.png",
+      "expected_word": "pencil",
+      "expected_code": 18,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 136,
+      "image": "pages/page_0136.png",
+      "expected_word": "infancy",
+      "expected_code": 63,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 137,
+      "image": "pages/page_0137.png",
+      "expected_word": "grains",
+      "expected_code": 26,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 138,
+      "image": "pages/page_0138.png",
+      "expected_word": "crones",
+      "expected_code": 36,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 139,
+      "image": "pages/page_0139.png",
+      "expected_word": "crones",
+      "expected_code": 36,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 140,
+      "image": "pages/page_0140.png",
+      "expected_word": "requesting",
+      "expected_code": 27,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 141,
+      "image": "pages/page_0141.png",
+      "expected_word": "retirement",
+      "expected_code": 39,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 142,
+      "image": "pages/page_0142.png",
+      "expected_word": "meditated",
+      "expected_code": 110,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 143,
+      "image": "pages/page_0143.png",
+      "expected_word": "complacent",
+      "expected_code": 97,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 144,
+      "image": "pages/page_0144.png",
+      "expected_word": "faster",
+      "expected_code": 121,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 145,
+      "image": "pages/page_0145.png",
+      "expected_word": "elevating",
+      "expected_code": 60,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 146,
+      "image": "pages/page_0146.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 147,
+      "image": "pages/page_0147.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 148,
+      "image": "pages/page_0148.png",
+      "expected_word": "cabriolet",
+      "expected_code": 5,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 149,
+      "image": "pages/page_0149.png",
+      "expected_word": "cowering",
+      "expected_code": 109,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 150,
+      "image": "pages/page_0150.png",
+      "expected_word": "compound",
+      "expected_code": 93,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 151,
+      "image": "pages/page_0151.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 152,
+      "image": "pages/page_0152.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 153,
+      "image": "pages/page_0153.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 154,
+      "image": "pages/page_0154.png",
+      "expected_word": "newspapers",
+      "expected_code": 57,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 155,
+      "image": "pages/page_0155.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 156,
+      "image": "pages/page_0156.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 157,
+      "image": "pages/page_0157.png",
+      "expected_word": "shining",
+      "expected_code": 64,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 158,
+      "image": "pages/page_0158.png",
+      "expected_word": "encourage",
+      "expected_code": 75,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 159,
+      "image": "pages/page_0159.png",
+      "expected_word": "resounded",
+      "expected_code": 88,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 160,
+      "image": "pages/page_0160.png",
+      "expected_word": "chattered",
+      "expected_code": 90,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 161,
+      "image": "pages/page_0161.png",
+      "expected_word": "discernible",
+      "expected_code": 35,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 162,
+      "image": "pages/page_0162.png",
+      "expected_word": "bushes",
+      "expected_code": 24,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 163,
+      "image": "pages/page_0163.png",
+      "expected_word": "burglary",
+      "expected_code": 25,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 164,
+      "image": "pages/page_0164.png",
+      "expected_word": "unmitigated",
+      "expected_code": 86,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 165,
+      "image": "pages/page_0165.png",
+      "expected_word": "fortunately",
+      "expected_code": 52,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 166,
+      "image": "pages/page_0166.png",
+      "expected_word": "despatch",
+      "expected_code": 40,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 167,
+      "image": "pages/page_0167.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 168,
+      "image": "pages/page_0168.png",
+      "expected_word": "circuit",
+      "expected_code": 49,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 169,
+      "image": "pages/page_0169.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 170,
+      "image": "pages/page_0170.png",
+      "expected_word": "follows",
+      "expected_code": 74,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 171,
+      "image": "pages/page_0171.png",
+      "expected_word": "slumbered",
+      "expected_code": 33,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 172,
+      "image": "pages/page_0172.png",
+      "expected_word": "vengeance",
+      "expected_code": 113,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 173,
+      "image": "pages/page_0173.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 174,
+      "image": "pages/page_0174.png",
+      "expected_word": "undergoing",
+      "expected_code": 41,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 175,
+      "image": "pages/page_0175.png",
+      "expected_word": "bushes",
+      "expected_code": 24,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 176,
+      "image": "pages/page_0176.png",
+      "expected_word": "shoots",
+      "expected_code": 73,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 177,
+      "image": "pages/page_0177.png",
+      "expected_word": "brightening",
+      "expected_code": 28,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 178,
+      "image": "pages/page_0178.png",
+      "expected_word": "encourage",
+      "expected_code": 75,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 179,
+      "image": "pages/page_0179.png",
+      "expected_word": "shoots",
+      "expected_code": 73,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 180,
+      "image": "pages/page_0180.png",
+      "expected_word": "senior",
+      "expected_code": 45,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 181,
+      "image": "pages/page_0181.png",
+      "expected_word": "journeyed",
+      "expected_code": 10,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 182,
+      "image": "pages/page_0182.png",
+      "expected_word": "burglary",
+      "expected_code": 25,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 183,
+      "image": "pages/page_0183.png",
+      "expected_word": "brightening",
+      "expected_code": 28,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 184,
+      "image": "pages/page_0184.png",
+      "expected_word": "irritable",
+      "expected_code": 83,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 185,
+      "image": "pages/page_0185.png",
+      "expected_word": "acting",
+      "expected_code": 116,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 186,
+      "image": "pages/page_0186.png",
+      "expected_word": "impostor",
+      "expected_code": 96,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 187,
+      "image": "pages/page_0187.png",
+      "expected_word": "pleasures",
+      "expected_code": 85,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 188,
+      "image": "pages/page_0188.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 189,
+      "image": "pages/page_0189.png",
+      "expected_word": "flourishing",
+      "expected_code": 51,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 190,
+      "image": "pages/page_0190.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 191,
+      "image": "pages/page_0191.png",
+      "expected_word": "suppressing",
+      "expected_code": 125,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 192,
+      "image": "pages/page_0192.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 193,
+      "image": "pages/page_0193.png",
+      "expected_word": "galloping",
+      "expected_code": 23,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 194,
+      "image": "pages/page_0194.png",
+      "expected_word": "lessen",
+      "expected_code": 8,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 195,
+      "image": "pages/page_0195.png",
+      "expected_word": "shrouds",
+      "expected_code": 3,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 196,
+      "image": "pages/page_0196.png",
+      "expected_word": "galloping",
+      "expected_code": 23,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 197,
+      "image": "pages/page_0197.png",
+      "expected_word": "recalled",
+      "expected_code": 105,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 198,
+      "image": "pages/page_0198.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 199,
+      "image": "pages/page_0199.png",
+      "expected_word": "oppose",
+      "expected_code": 119,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 200,
+      "image": "pages/page_0200.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 201,
+      "image": "pages/page_0201.png",
+      "expected_word": "colours",
+      "expected_code": 21,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 202,
+      "image": "pages/page_0202.png",
+      "expected_word": "accommodate",
+      "expected_code": 43,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 203,
+      "image": "pages/page_0203.png",
+      "expected_word": "loudly",
+      "expected_code": 102,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 204,
+      "image": "pages/page_0204.png",
+      "expected_word": "circuit",
+      "expected_code": 49,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 205,
+      "image": "pages/page_0205.png",
+      "expected_word": "lessen",
+      "expected_code": 8,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 206,
+      "image": "pages/page_0206.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 207,
+      "image": "pages/page_0207.png",
+      "expected_word": "blight",
+      "expected_code": 56,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 208,
+      "image": "pages/page_0208.png",
+      "expected_word": "achieve",
+      "expected_code": 48,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 209,
+      "image": "pages/page_0209.png",
+      "expected_word": "retirement",
+      "expected_code": 39,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 210,
+      "image": "pages/page_0210.png",
+      "expected_word": "designation",
+      "expected_code": 1,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 211,
+      "image": "pages/page_0211.png",
+      "expected_word": "shining",
+      "expected_code": 64,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 212,
+      "image": "pages/page_0212.png",
+      "expected_word": "consort",
+      "expected_code": 114,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 213,
+      "image": "pages/page_0213.png",
+      "expected_word": "strikes",
+      "expected_code": 14,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 214,
+      "image": "pages/page_0214.png",
+      "expected_word": "scratching",
+      "expected_code": 112,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 215,
+      "image": "pages/page_0215.png",
+      "expected_word": "cowering",
+      "expected_code": 109,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 216,
+      "image": "pages/page_0216.png",
+      "expected_word": "awkwardness",
+      "expected_code": 123,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 217,
+      "image": "pages/page_0217.png",
+      "expected_word": "tumbler",
+      "expected_code": 37,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 218,
+      "image": "pages/page_0218.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 219,
+      "image": "pages/page_0219.png",
+      "expected_word": "afresh",
+      "expected_code": 58,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 220,
+      "image": "pages/page_0220.png",
+      "expected_word": "tenements",
+      "expected_code": 104,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 221,
+      "image": "pages/page_0221.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 222,
+      "image": "pages/page_0222.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 223,
+      "image": "pages/page_0223.png",
+      "expected_word": "spouse",
+      "expected_code": 44,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 224,
+      "image": "pages/page_0224.png",
+      "expected_word": "aggravated",
+      "expected_code": 61,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 225,
+      "image": "pages/page_0225.png",
+      "expected_word": "follows",
+      "expected_code": 74,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 226,
+      "image": "pages/page_0226.png",
+      "expected_word": "infallibly",
+      "expected_code": 12,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 227,
+      "image": "pages/page_0227.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 228,
+      "image": "pages/page_0228.png",
+      "expected_word": "awkwardness",
+      "expected_code": 123,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 229,
+      "image": "pages/page_0229.png",
+      "expected_word": "confront",
+      "expected_code": 19,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 230,
+      "image": "pages/page_0230.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 231,
+      "image": "pages/page_0231.png",
+      "expected_word": "cribbage",
+      "expected_code": 22,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 232,
+      "image": "pages/page_0232.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 233,
+      "image": "pages/page_0233.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 234,
+      "image": "pages/page_0234.png",
+      "expected_word": "subtle",
+      "expected_code": 71,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 235,
+      "image": "pages/page_0235.png",
+      "expected_word": "vessel",
+      "expected_code": 95,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 236,
+      "image": "pages/page_0236.png",
+      "expected_word": "wealthy",
+      "expected_code": 79,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 237,
+      "image": "pages/page_0237.png",
+      "expected_word": "impostor",
+      "expected_code": 96,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 238,
+      "image": "pages/page_0238.png",
+      "expected_word": "affliction",
+      "expected_code": 16,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 239,
+      "image": "pages/page_0239.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 240,
+      "image": "pages/page_0240.png",
+      "expected_word": "gratify",
+      "expected_code": 67,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 241,
+      "image": "pages/page_0241.png",
+      "expected_word": "advise",
+      "expected_code": 50,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 242,
+      "image": "pages/page_0242.png",
+      "expected_word": "strikes",
+      "expected_code": 14,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 243,
+      "image": "pages/page_0243.png",
+      "expected_word": "infallibly",
+      "expected_code": 12,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 244,
+      "image": "pages/page_0244.png",
+      "expected_word": "despatch",
+      "expected_code": 40,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 245,
+      "image": "pages/page_0245.png",
+      "expected_word": "unmitigated",
+      "expected_code": 86,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 246,
+      "image": "pages/page_0246.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 247,
+      "image": "pages/page_0247.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 248,
+      "image": "pages/page_0248.png",
+      "expected_word": "attain",
+      "expected_code": 98,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 249,
+      "image": "pages/page_0249.png",
+      "expected_word": "minority",
+      "expected_code": 106,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 250,
+      "image": "pages/page_0250.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 251,
+      "image": "pages/page_0251.png",
+      "expected_word": "tardiness",
+      "expected_code": 29,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 252,
+      "image": "pages/page_0252.png",
+      "expected_word": "judged",
+      "expected_code": 126,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 253,
+      "image": "pages/page_0253.png",
+      "expected_word": "nudging",
+      "expected_code": 89,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 254,
+      "image": "pages/page_0254.png",
+      "expected_word": "subtle",
+      "expected_code": 71,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 255,
+      "image": "pages/page_0255.png",
+      "expected_word": "gratify",
+      "expected_code": 67,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 256,
+      "image": "pages/page_0256.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 257,
+      "image": "pages/page_0257.png",
+      "expected_word": "ecstasy",
+      "expected_code": 68,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 258,
+      "image": "pages/page_0258.png",
+      "expected_word": "compact",
+      "expected_code": 42,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 259,
+      "image": "pages/page_0259.png",
+      "expected_word": "cravat",
+      "expected_code": 38,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 260,
+      "image": "pages/page_0260.png",
+      "expected_word": "comical",
+      "expected_code": 94,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 261,
+      "image": "pages/page_0261.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 262,
+      "image": "pages/page_0262.png",
+      "expected_word": "wittles",
+      "expected_code": 13,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 263,
+      "image": "pages/page_0263.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 264,
+      "image": "pages/page_0264.png",
+      "expected_word": "everywhere",
+      "expected_code": 127,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 265,
+      "image": "pages/page_0265.png",
+      "expected_word": "nudging",
+      "expected_code": 89,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 266,
+      "image": "pages/page_0266.png",
+      "expected_word": "refuge",
+      "expected_code": 54,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 267,
+      "image": "pages/page_0267.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 268,
+      "image": "pages/page_0268.png",
+      "expected_word": "confront",
+      "expected_code": 19,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 269,
+      "image": "pages/page_0269.png",
+      "expected_word": "acquisition",
+      "expected_code": 6,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 270,
+      "image": "pages/page_0270.png",
+      "expected_word": "acquire",
+      "expected_code": 59,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 271,
+      "image": "pages/page_0271.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 272,
+      "image": "pages/page_0272.png",
+      "expected_word": "labyrinth",
+      "expected_code": 103,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 273,
+      "image": "pages/page_0273.png",
+      "expected_word": "movement",
+      "expected_code": 92,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 274,
+      "image": "pages/page_0274.png",
+      "expected_word": "palace",
+      "expected_code": 80,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 275,
+      "image": "pages/page_0275.png",
+      "expected_word": "shrouds",
+      "expected_code": 3,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 276,
+      "image": "pages/page_0276.png",
+      "expected_word": "vengeance",
+      "expected_code": 113,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 277,
+      "image": "pages/page_0277.png",
+      "expected_word": "attain",
+      "expected_code": 98,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 278,
+      "image": "pages/page_0278.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 279,
+      "image": "pages/page_0279.png",
+      "expected_word": "hesitates",
+      "expected_code": 107,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 280,
+      "image": "pages/page_0280.png",
+      "expected_word": "vented",
+      "expected_code": 77,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 281,
+      "image": "pages/page_0281.png",
+      "expected_word": "kindled",
+      "expected_code": 82,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 282,
+      "image": "pages/page_0282.png",
+      "expected_word": "grains",
+      "expected_code": 26,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 283,
+      "image": "pages/page_0283.png",
+      "expected_word": "scratching",
+      "expected_code": 112,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 284,
+      "image": "pages/page_0284.png",
+      "expected_word": "suppressing",
+      "expected_code": 125,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 285,
+      "image": "pages/page_0285.png",
+      "expected_word": "kindled",
+      "expected_code": 82,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 286,
+      "image": "pages/page_0286.png",
+      "expected_word": "perversity",
+      "expected_code": 84,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 287,
+      "image": "pages/page_0287.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 288,
+      "image": "pages/page_0288.png",
+      "expected_word": "perversity",
+      "expected_code": 84,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 289,
+      "image": "pages/page_0289.png",
+      "expected_word": "admire",
+      "expected_code": 69,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 290,
+      "image": "pages/page_0290.png",
+      "expected_word": "everywhere",
+      "expected_code": 127,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 291,
+      "image": "pages/page_0291.png",
+      "expected_word": "engage",
+      "expected_code": 34,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 292,
+      "image": "pages/page_0292.png",
+      "expected_word": "hesitates",
+      "expected_code": 107,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 293,
+      "image": "pages/page_0293.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 294,
+      "image": "pages/page_0294.png",
+      "expected_word": "designation",
+      "expected_code": 1,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 295,
+      "image": "pages/page_0295.png",
+      "expected_word": "daughters",
+      "expected_code": 99,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 296,
+      "image": "pages/page_0296.png",
+      "expected_word": "acquisition",
+      "expected_code": 6,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 297,
+      "image": "pages/page_0297.png",
+      "expected_word": "snared",
+      "expected_code": 122,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 298,
+      "image": "pages/page_0298.png",
+      "expected_word": "document",
+      "expected_code": 2,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 299,
+      "image": "pages/page_0299.png",
+      "expected_word": "sallied",
+      "expected_code": 47,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 300,
+      "image": "pages/page_0300.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 301,
+      "image": "pages/page_0301.png",
+      "expected_word": "refuge",
+      "expected_code": 54,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 302,
+      "image": "pages/page_0302.png",
+      "expected_word": "downwards",
+      "expected_code": 31,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 303,
+      "image": "pages/page_0303.png",
+      "expected_word": "sunken",
+      "expected_code": 101,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 304,
+      "image": "pages/page_0304.png",
+      "expected_word": "movement",
+      "expected_code": 92,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 305,
+      "image": "pages/page_0305.png",
+      "expected_word": "panels",
+      "expected_code": 108,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 306,
+      "image": "pages/page_0306.png",
+      "expected_word": "ecstasy",
+      "expected_code": 68,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 307,
+      "image": "pages/page_0307.png",
+      "expected_word": "universal",
+      "expected_code": 120,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 308,
+      "image": "pages/page_0308.png",
+      "expected_word": "obscured",
+      "expected_code": 11,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 309,
+      "image": "pages/page_0309.png",
+      "expected_word": "journeyed",
+      "expected_code": 10,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 310,
+      "image": "pages/page_0310.png",
+      "expected_word": "palace",
+      "expected_code": 80,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 311,
+      "image": "pages/page_0311.png",
+      "expected_word": "slumbered",
+      "expected_code": 33,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 312,
+      "image": "pages/page_0312.png",
+      "expected_word": "minority",
+      "expected_code": 106,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 313,
+      "image": "pages/page_0313.png",
+      "expected_word": "consort",
+      "expected_code": 114,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 314,
+      "image": "pages/page_0314.png",
+      "expected_word": "spouse",
+      "expected_code": 44,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 315,
+      "image": "pages/page_0315.png",
+      "expected_word": "daughters",
+      "expected_code": 99,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 316,
+      "image": "pages/page_0316.png",
+      "expected_word": "suited",
+      "expected_code": 76,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 317,
+      "image": "pages/page_0317.png",
+      "expected_word": "inflict",
+      "expected_code": 66,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "page_id": 318,
+      "image": "pages/page_0318.png",
+      "expected_word": "recalled",
+      "expected_code": 105,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 319,
+      "image": "pages/page_0319.png",
+      "expected_word": "pencil",
+      "expected_code": 18,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 320,
+      "image": "pages/page_0320.png",
+      "expected_word": "conductors",
+      "expected_code": 117,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 321,
+      "image": "pages/page_0321.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 322,
+      "image": "pages/page_0322.png",
+      "expected_word": "negative",
+      "expected_code": 53,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 323,
+      "image": "pages/page_0323.png",
+      "expected_word": "snared",
+      "expected_code": 122,
+      "expected_bits_lsb_first": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 324,
+      "image": "pages/page_0324.png",
+      "expected_word": "faster",
+      "expected_code": 121,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 325,
+      "image": "pages/page_0325.png",
+      "expected_word": "undergoing",
+      "expected_code": 41,
+      "expected_bits_lsb_first": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "page_id": 326,
+      "image": "pages/page_0326.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "page_id": 327,
+      "image": "pages/page_0327.png",
+      "expected_word": "discharge",
+      "expected_code": 115,
+      "expected_bits_lsb_first": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page_id": 328,
+      "image": "pages/page_0328.png",
+      "expected_word": null,
+      "expected_code": 0,
+      "expected_bits_lsb_first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "n_words": 127,
+  "n_bits": 7,
+  "words_per_bit": [
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "positive_pages": 254,
+  "none_pages": 75,
+  "ambiguous_pages": 0,
+  "candidate_matching_size": 153,
+  "threshold_source": "frozen per-word font-only synthetic calibration",
+  "document_calibration": false
+}

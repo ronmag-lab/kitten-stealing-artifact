@@ -1,0 +1,7 @@
+{
+  "label_source": "Manual: fill in positions and labels for the locally rendered font",
+  "viewport": [600, 800],
+  "cases": [
+    {"index": 0, "scroll_y": 0, "expected_code": null, "eligible": true}
+  ]
+}

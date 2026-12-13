@@ -1,0 +1,20 @@
+{
+  "id": "07_wordsearch_gpu_zip",
+  "title": "Dense text end-to-end with GPU.zip on AMD/Linux",
+  "paper": "Author Response: additional scenario",
+  "inputs": "Released per-case outcomes and timing records.",
+  "environment": "Python 3.11 standard library.",
+  "expected": "72/100 E2E versus 74/100 filter diagnostics; 286 s for all seven bits. Historical 350ms inference is a separate reference.",
+  "replay_kind": "recorded-trials",
+  "replay_scripts": [],
+  "live": {
+    "attack": {
+      "command": [
+        "{python}",
+        "experiments/_shared/wordsearch/public_text.py"
+      ],
+      "cwd": ".",
+      "writes": true
+    }
+  }
+}

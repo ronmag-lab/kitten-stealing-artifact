@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Frame router</title>
+</head>
+<body>
+<script>
+// Static frame router for the CatsDogs Chrome 151 replica victim snapshots.
+// The attacker page loads this cross-origin as  <origin>/?frameNumber=N  ; we
+// read frameNumber (0..9, default 0) and redirect to the matching saved
+// Wikimedia Commons snapshot. Any extra query params (cnn.html appends
+// &t=<epoch> for cache-busting) are ignored. iframes need no CORS, so serving
+// this folder with any plain static server is enough -- replica_server.py is
+// no longer required on the reviewer path.
+//
+// Filenames use fullwidth colon U+FF1A and spaces; encodeURI() handles both.
+var FILES = [
+    "File：Cat03.jpg - Wikimedia Commons (8_14_2026 5：54：04 PM).html",                              // 0 cat
+    "File：Kızıl's dog Beyaz–IMG 5539 01.jpg - Wikimedia Commons (8_14_2026 5：54：58 PM).html", // 1 dog
+    "File：Heterochromia dog, Struga.jpg - Wikimedia Commons (8_14_2026 5：55：10 PM).html",          // 2 dog
+    "File：Colossus the Cat 2.JPG - Wikimedia Commons (8_14_2026 5：55：43 PM).html",                 // 3 cat
+    "File：Cat November 2010-1a.jpg - Wikimedia Commons (8_14_2026 5：55：54 PM).html",               // 4 cat
+    "File：Felis silvestris catus lying on rice straw.jpg - Wikimedia Commons (8_14_2026 5：56：36 PM).html", // 5 cat
+    "File：Dog at Nørre Vorupør Strand.jpg - Wikimedia Commons (8_14_2026 5：57：40 PM).html", // 6 dog
+    "File：Dog, Baku (P1090239).jpg - Wikimedia Commons (8_14_2026 5：57：50 PM).html",               // 7 dog
+    "File：British shorthair with calico coat (2).jpg - Wikimedia Commons (8_14_2026 5：58：03 PM).html", // 8 cat
+    "File：Canis lupus familiaris, Neuss (DE) -- 2024 -- 0008.jpg - Wikimedia Commons (8_16_2026 12：55：05 PM).html"     // 9 dog
+];
+var n = parseInt(new URLSearchParams(location.search).get('frameNumber'), 10);
+if (!(n >= 0 && n <= 9)) n = 0;
+location.replace(encodeURI(FILES[n]));
+</script>
+</body>
+</html>

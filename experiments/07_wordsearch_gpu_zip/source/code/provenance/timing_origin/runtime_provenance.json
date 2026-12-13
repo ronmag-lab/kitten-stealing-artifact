@@ -1,0 +1,43 @@
+{
+  "candidate": "/home/gm/Desktop/WordSearch127LiveReplica/runs/linux_repair_v1/results/face_mechanism_optimization/snapshot_full_source_v3",
+  "change": "Results panel inserted after acquisition; detector, timing loop, decoder and sampling settings unchanged.",
+  "source_build_hashes": {
+    "assets/codebook.json": "3868b2cf79f26ad9268e3bd0c782118f748a9f4aaeef5043454312a6ff3ebcba",
+    "assets/gutenberg_original.html": "80e1d0fbbd09206050a0dce00d8646a0b0dec2b2c578f51a490e7182d5a047b8",
+    "assets/pixel-words.js": "fb1beb936393cef638348739ac47a81c2db5795842a3bdfac8ca3e7e11716710",
+    "assets/profile-selection.js": "8300e4883d9887fa94d0c97a622e57707df5ec12ef90858691cca55d2449d82d",
+    "assets/pulse-decoder.js": "ad65ce7d65ee13de504b7a2427da593116d3ac52d25832e3beae1616d04534e9",
+    "assets/source_provenance.json": "241f2c60eef8f1b5042fbf8987509382a40d62b4507897ef97363337ca0a26ba",
+    "assets/timing_shell.html": "e7706f8520a02e92d8bea70c29786d4b5cc8c681034cc4574f0ee19534908e9d",
+    "attacker/cnn-liberation.html": "b6fd627ba58e65c86fc23bd71b470947f3d0b543117ed7c6c59f1c8c21ba1012",
+    "attacker/cnn-times.html": "468b4d66d794ba618995f11d762eb4a01e7187fd42f8f16402be7a118085e1c6",
+    "attacker/codebook.json": "bb3f8344c20f71270f903328291d80e16e0bb648dc804b3b8e1773b4c2bed5ba",
+    "attacker/config.json": "59e12d8541986e806d119115d9ab074abe6262ad21b3a6b3d06d4045c64a1bcb",
+    "attacker/control-source.html": "e90eee450768d1bd5f65dabaa85522825ad744344e30f3359c7f46fc671ef57d",
+    "attacker/control.html": "626046f04f4d8702ca912ff858c46e352a64cad94d40d113273d34814bae45b5",
+    "attacker/index.html": "9a8abcac662f7f1a9eebeb2a356ce6d2fa00ad34ecf0e43c23735dc80caa8f62",
+    "attacker/profile-selection.js": "8300e4883d9887fa94d0c97a622e57707df5ec12ef90858691cca55d2449d82d",
+    "attacker/pulse-decoder.js": "ad65ce7d65ee13de504b7a2427da593116d3ac52d25832e3beae1616d04534e9",
+    "model/liberation/environment.json": "2e058fe3e98432a0e948b486b1208059c099319b0a01e1c03d9bc613ccb5d884",
+    "model/liberation/profile.json": "11d0b6d3a2ce73c050bdc737de198535a7df7d475ce3e28761ef28c05438d50d",
+    "model/liberation/specs.json": "b42dd1278ff19e1b6fec69e47428724f8af267a4cd9bb1b11e476ebdd0084008",
+    "model/liberation/thresholds.json": "deecf7c239bed5c262fcba88134b5aba32cb6698c24c6ca24992197cec333ed7",
+    "model/runtime.json": "f868ae0e9db70d4beda14c1a3864ab3dd0a2001ae42233f8677fe7a859e7867d",
+    "model/times/environment.json": "e6626cc5055f063f79cc38f43733f373c1f8751006f4e63642d4bb802348b7a9",
+    "model/times/profile.json": "e132ecf63dde0d15a9ef01dfe7a708cfa87a8ae6fd28cd6d901b49fbafdf146e",
+    "model/times/specs.json": "d14bdaa3843903e75d698af2c941badc8d65e0dae3fe9d465997f0b2f1406dfc",
+    "model/times/thresholds.json": "f067e3d7e89a4e947537f7612e60039c2bbac4d02f009e496cf3c46391b2541e",
+    "model/views_reference.json": "98d31efafbebb939f0fb2ffc9a79f0b2041643ad4fbe66e283a0f92146d0286f"
+  },
+  "hosted_hashes": {
+    "pulse-decoder.js": "ad65ce7d65ee13de504b7a2427da593116d3ac52d25832e3beae1616d04534e9",
+    "index.html": "36ffee6c6262a3341a18c78ad6e6ce44056ccc115e2f95dc585060a422a9e2ee",
+    "control.html": "626046f04f4d8702ca912ff858c46e352a64cad94d40d113273d34814bae45b5",
+    "profile-selection.js": "8300e4883d9887fa94d0c97a622e57707df5ec12ef90858691cca55d2449d82d",
+    "control-source.html": "e90eee450768d1bd5f65dabaa85522825ad744344e30f3359c7f46fc671ef57d",
+    "cnn-times.html": "468b4d66d794ba618995f11d762eb4a01e7187fd42f8f16402be7a118085e1c6",
+    "codebook.json": "bb3f8344c20f71270f903328291d80e16e0bb648dc804b3b8e1773b4c2bed5ba",
+    "cnn-liberation.html": "b6fd627ba58e65c86fc23bd71b470947f3d0b543117ed7c6c59f1c8c21ba1012",
+    "config.json": "59e12d8541986e806d119115d9ab074abe6262ad21b3a6b3d06d4045c64a1bcb"
+  }
+}

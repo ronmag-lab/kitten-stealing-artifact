@@ -1,0 +1,12 @@
+<!doctype html><style>
+html,body{margin:0;width:100%;height:100%}</style><script>
+const native=Number(new URL(location.href).searchParams.get('native'));
+const paint=b=>document.documentElement.style.backgroundColor=b?'white':'black';
+document.addEventListener('DOMContentLoaded',()=>document.body.remove());paint(native);
+addEventListener('message',e=>{
+ if(e.source!==parent||e.origin!==location.origin)return;
+ if(e.data.type==='selectBit'){paint(native);requestAnimationFrame(()=>requestAnimationFrame(()=>parent.postMessage({type:'bit-selected',bit:e.data.bit},location.origin)))}
+ if(e.data.type==='setColor'){paint(e.data.state==='native'?native:1-native);requestAnimationFrame(()=>requestAnimationFrame(()=>parent.postMessage({type:'settled'},location.origin)))}
+});
+requestAnimationFrame(()=>requestAnimationFrame(()=>parent.postMessage({type:'ready'},location.origin)));
+</script>

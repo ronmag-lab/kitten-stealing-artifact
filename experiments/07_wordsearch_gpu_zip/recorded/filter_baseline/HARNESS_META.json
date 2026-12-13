@@ -1,0 +1,6 @@
+{
+  "script_sha256": "f6ce5350c9fb78809cb2bbd506391f1134732b6fe3928c30df738b4ae45d34c4",
+  "initial_settle_ms": 500,
+  "complementary_settle_ms": 1000,
+  "mode": "Exact compiled seven-stripe filter readout; never calls startExperiment"
+}

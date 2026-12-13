@@ -1,0 +1,11 @@
+{
+  "status": "GLOBAL FONT-CALIBRATED; LIVE SITE UNVALIDATED",
+  "font_profile": {
+    "family": "Times New Roman",
+    "sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5",
+    "font_size_px": 16
+  },
+  "all127classes_regenerated": true,
+  "inputs_sha256": "ca26da49eb4ef1421f6192668cecd5fc438c820344271332a6735f99085674d1",
+  "calibration_sha256": "045fd1bbc2f2dca7e5a647c97375b200721883fd532b93b1c3f82b9d20b940e5"
+}

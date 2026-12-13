@@ -1,0 +1,11 @@
+{
+  "id": "08_face_dvfs_amd",
+  "title": "Face end-to-end with DVFS / 2H2B on AMD/Linux",
+  "paper": "Author Response: additional technique",
+  "inputs": "Released per-case outcomes and timing records.",
+  "environment": "Python 3.11 standard library.",
+  "expected": "82/100 correct end-to-end, median 69.2 s. Table 5(b) uses the shared Face SVG reference.",
+  "replay_kind": "recorded-trials",
+  "replay_scripts": [],
+  "live": {}
+}

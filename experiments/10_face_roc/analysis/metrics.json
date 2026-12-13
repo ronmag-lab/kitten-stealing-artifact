@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "population": "100 enrolled identities, 1,000 genuine + 99,000 impostor pairs",
+  "scope": "Descriptive empirical ROC on the saved evaluation population; not independently calibrated held-out deployment thresholds",
+  "threshold_policy": "Same pooled impostor rank as compute_table3.py, decision score >= threshold; ties may exceed nominal FPR",
+  "conservative_policy": "Maximum observed ROC TPR with achieved FPR <= target; no interpolation",
+  "input_sha256": {
+    "face_fp32_int8_evaluation_100000_pairs.csv": "172b90ee09520bc7a1fa6e2dbaad53fa85e56d42abc4de3df54331e51a7fb145",
+    "face_svg_evaluation_100000_pairs.csv": "32a05c95b6bf768d828d7fe88d7a0a736814117126219dfcc3904baeb7151f1c"
+  },
+  "arms": {
+    "FP32": {
+      "auc": 0.9788232929286869,
+      "genuine": 1000,
+      "impostor": 99000,
+      "operating_points": [
+        {
+          "target_fpr": 0.1,
+          "threshold": -1.2014864504866918,
+          "achieved_fpr": 0.1,
+          "tpr": 0.941,
+          "conservative_roc_tpr": 0.941
+        },
+        {
+          "target_fpr": 0.01,
+          "threshold": -1.0447756268716784,
+          "achieved_fpr": 0.01,
+          "tpr": 0.721,
+          "conservative_roc_tpr": 0.721
+        },
+        {
+          "target_fpr": 0.001,
+          "threshold": -0.9313281565861599,
+          "achieved_fpr": 0.001,
+          "tpr": 0.501,
+          "conservative_roc_tpr": 0.502
+        }
+      ]
+    },
+    "INT8": {
+      "auc": 0.9575772626259833,
+      "genuine": 1000,
+      "impostor": 99000,
+      "operating_points": [
+        {
+          "target_fpr": 0.1,
+          "threshold": 0.07716933128765334,
+          "achieved_fpr": 0.1,
+          "tpr": 0.872,
+          "conservative_roc_tpr": 0.872
+        },
+        {
+          "target_fpr": 0.01,
+          "threshold": 0.1451736075980368,
+          "achieved_fpr": 0.01,
+          "tpr": 0.55,
+          "conservative_roc_tpr": 0.55
+        },
+        {
+          "target_fpr": 0.001,
+          "threshold": 0.1974376526802425,
+          "achieved_fpr": 0.001,
+          "tpr": 0.251,
+          "conservative_roc_tpr": 0.251
+        }
+      ]
+    },
+    "SVG": {
+      "auc": 0.9575260858585847,
+      "genuine": 1000,
+      "impostor": 99000,
+      "operating_points": [
+        {
+          "target_fpr": 0.1,
+          "threshold": 0.07723052278454998,
+          "achieved_fpr": 0.10005050505050506,
+          "tpr": 0.871,
+          "conservative_roc_tpr": 0.871
+        },
+        {
+          "target_fpr": 0.01,
+          "threshold": 0.14559856461061307,
+          "achieved_fpr": 0.01,
+          "tpr": 0.553,
+          "conservative_roc_tpr": 0.553
+        },
+        {
+          "target_fpr": 0.001,
+          "threshold": 0.1965937721470112,
+          "achieved_fpr": 0.001,
+          "tpr": 0.264,
+          "conservative_roc_tpr": 0.264
+        }
+      ]
+    }
+  }
+}

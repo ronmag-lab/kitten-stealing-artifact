@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Same-Origin Inference</title>
+<style>
+:root{--bg:#0f1115;--fg:#e8eaed;--dim:#9aa0a6;--card:#1a1d23;--line:#2a2e37;--accent:#6ea8fe}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:40px 20px}
+main{width:100%;max-width:960px}
+.back{color:var(--dim);text-decoration:none;font-size:13px}
+.back:hover{color:var(--accent)}
+h1{font-size:26px;font-weight:600;margin:12px 0 8px}
+p.lead{color:var(--dim);margin:0 0 32px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+a.card{display:block;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+a.card .tag{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+a.card h2{font-size:17px;font-weight:600;margin:10px 0 6px}
+a.card p{margin:0;color:var(--dim);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../../">&larr; Overview</a>
+<h1>Same-Origin Inference</h1>
+<p class="lead">The attacker page owns the pixels, so the compiled filter graph is rasterized to a canvas and read back directly. Each demo runs ten inputs and reports a verdict per input against ground truth.</p>
+<div class="grid">
+<a class="card" href="catsdogs/">
+<div class="tag">Binary classifier</div>
+<h2>Cats vs Dogs</h2>
+<p>10 photographs, one decision pixel per image.</p>
+</a>
+<a class="card" href="cup/">
+<div class="tag">Object presence</div>
+<h2>Cup Detection</h2>
+<p>10 photographs, two class logit tiles per image.</p>
+</a>
+<a class="card" href="face/">
+<div class="tag">Verification</div>
+<h2>Face Verification</h2>
+<p>10 reference and probe pairs, embedding read from a pooled grid.</p>
+</a>
+<a class="card" href="text/">
+<div class="tag">Text</div>
+<h2>Word Identification</h2>
+<p>A scrolling document and eight word detectors reporting one bit each.</p>
+</a>
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,1152 @@
+{
+  "rule": "Only synthetic-failing heads retrained; passing heads retain exact prior kernels and thresholds; failures retained",
+  "user_direction": "Do not treat original margin block as automatic stop; assess detector quality",
+  "corpus_index_sha256": "c9639a63e7a004d16cf678dee03d4a88600101c19ddb56238c8c1167d6105778",
+  "selections": {
+    "designation": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/designation",
+      "original_margin": 0.05874764919281006,
+      "selected_margin": 0.05874764919281006,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "80b6a8efd1fdba87542f7ead6d30938b60c43033ddb0458489caa152804fd678",
+      "summary_sha256": "5139d37dd9d3498f2d4df92d37485785ea88478f6f99ec9333c331e7e6eaa59f"
+    },
+    "document": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/document",
+      "original_margin": 0.08296233415603638,
+      "selected_margin": 0.08296233415603638,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "5e09e9e0ef7473072e49b911b6c4759ff42c14592087c4733e63dec2b570f18a",
+      "summary_sha256": "cee8ef25a8fab9ad149e92e32688764962c1ed679103a8f1aa255571cc85ac6d"
+    },
+    "shrouds": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/shrouds",
+      "original_margin": 0.0390811562538147,
+      "selected_margin": 0.0390811562538147,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "4139c9bd8514777977405ccb84c03f2449e547a285ab83cc042c69a1af9412db",
+      "summary_sha256": "b201fa711808c967cbf2bc75463a65d4ae00ea232a58e3df2bf652eea826b366"
+    },
+    "winked": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/winked",
+      "original_margin": 0.06343787908554077,
+      "selected_margin": 0.06343787908554077,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "4265bf4755ac84843a01c33ddeb5d1a4cd9c37dae11aee982045c9251085ea5a",
+      "summary_sha256": "012dde0f0f49444cb3a6892bb0bcf2ad0c4abfc15c570fab74bf67be11596abd"
+    },
+    "cabriolet": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/cabriolet",
+      "original_margin": 0.0559917688369751,
+      "selected_margin": 0.0559917688369751,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "f575a64d4e9eca433f45720a1fefc9ed1da23e51f8b0d2c10134d89bdc86bd58",
+      "summary_sha256": "e67062a597b351e87cec534d6c6e84a569b1657113da5bca978d2dadc2659715"
+    },
+    "acquisition": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/acquisition",
+      "original_margin": 0.009803950786590576,
+      "selected_margin": 0.009803950786590576,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "a53c4aa48d6e9c443781b8a7246540c29de704052c1946e602e22d405ed4fb04",
+      "summary_sha256": "fb084502de57ce98ad314b438de4c392808aa0b82534858c8de12de90d92873c"
+    },
+    "disputed": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/disputed",
+      "original_margin": 0.06078261137008667,
+      "selected_margin": 0.06078261137008667,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "0683e4f8872d8ef37496682057a71c9a00ea95f0bd126237fe9e44a33702095e",
+      "summary_sha256": "c75749774362cb54688044d80f40e7aaf472766fa474758405fcf19c12ce08b2"
+    },
+    "lessen": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/lessen",
+      "original_margin": 0.06650525331497192,
+      "selected_margin": 0.06650525331497192,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "33109a90e841e75f60f58f9524a76192a503ea6ec3eb93d04c68579dbc1c892b",
+      "summary_sha256": "f0fb47096af2237ab2853d177dad64af8895fe08c822f7f2cacb5ace2e371adb"
+    },
+    "eyelids": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/eyelids",
+      "original_margin": 0.05102473497390747,
+      "selected_margin": 0.05102473497390747,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "172efcef9b47e3ed0e6c6a52789e8bb78cfba291c4d5f87dab1b46293d68c344",
+      "summary_sha256": "05863771711345b224e44e00fb50c9a6a6ac7337e79a8ec721342e89389cdfe7"
+    },
+    "journeyed": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/journeyed",
+      "original_margin": 0.10593193769454956,
+      "selected_margin": 0.10593193769454956,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "3bff0278b282d76ecf20733add57dcf19bd6bd2f5395bfcb1a5c5a4063b5355d",
+      "summary_sha256": "cd973570bdc6dc31317e842ec8c3991a70c48ef7199acdb0df9da2dcbd3736fd"
+    },
+    "obscured": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/obscured",
+      "original_margin": 0.06173539161682129,
+      "selected_margin": 0.06173539161682129,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "1c3869a9aaa8be111fa380538e51155a60cdb4c9af58447e6ccf3393b3e55986",
+      "summary_sha256": "36000dce3d14856d95af5eaf934ccec379dcb5f67e42d4504de7f04f1ab7f20b"
+    },
+    "infallibly": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/infallibly",
+      "original_margin": 0.08378636837005615,
+      "selected_margin": 0.08378636837005615,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "765cedb0964dd62aba59181d69c8f9e023cfe988b2daddf294077786c72fd88e",
+      "summary_sha256": "2b0bd60612e1a7cfa2443d82a4f800ace6ba03f96f3c9ae112f1a0342a8ae053"
+    },
+    "wittles": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/wittles",
+      "original_margin": 0.08220726251602173,
+      "selected_margin": 0.08220726251602173,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "ac7fab144bd7ed3c772119ecb3b674b9904a8e0c0ba6338782822c6a243e1288",
+      "summary_sha256": "4349f949d4dc43fd45a81f5a99151f515b993bca51fc02c4a02c2ca1d6c7f32d"
+    },
+    "strikes": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/strikes",
+      "original_margin": 0.09214508533477783,
+      "selected_margin": 0.09214508533477783,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "29de08a54f9fe63392a4ea6d3805b59cdd053ab2d97d452e363fa9e872334ac5",
+      "summary_sha256": "e6fb760330ebf93ab3983b2646f39da8fdbb6a270729672d2bdb47da469dbfd8"
+    },
+    "entire": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/entire",
+      "original_margin": 0.08639925718307495,
+      "selected_margin": 0.08639925718307495,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "0773dd17eedc500bc1a970a8f21ca459d419890c15478d4776c52cc68d4c8672",
+      "summary_sha256": "73cd5954b87f6ef7b45def4e84b6fdd9563365ce865da0d42e9cbd71e0008b40"
+    },
+    "affliction": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/affliction",
+      "original_margin": 0.04792100191116333,
+      "selected_margin": 0.04792100191116333,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "a00cf117fc997524674a9936705c16050da61f6da6028ec935a8eda885c8bbf9",
+      "summary_sha256": "ec9005e7ffbdd48bb74c206ce420e3deb2cd766b52bf1fe2cb1c2812f1771034"
+    },
+    "jewellery": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/jewellery",
+      "original_margin": 0.07294374704360962,
+      "selected_margin": 0.07294374704360962,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "1a8ba8468060a5bbd1eebabee4a49ea08ccc48c498c81a29ee677da6033d596e",
+      "summary_sha256": "bf510fc8ddaef464a166b188f3c08d079c9bb3fab8b00d31c2d0a48f6864ff3e"
+    },
+    "pencil": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/pencil",
+      "original_margin": 0.08077317476272583,
+      "selected_margin": 0.08077317476272583,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "f841e0fd3f0be427dbc36a620c31f029b8583bb3ac3309f1ef4db75d437d214f",
+      "summary_sha256": "e52bbe804d1258dbea38a4b514a58a015566428e84ee3ef048ac895994135cb8"
+    },
+    "confront": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/confront",
+      "original_margin": 0.06887573003768921,
+      "selected_margin": 0.06887573003768921,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "9a277ba15838bddfcf24b305e51e43a04d74cfe9f388dab3535df7d850c25996",
+      "summary_sha256": "465f66f94ef48ca0f7f8960c5f354e80b4b87a33dbb7a42cf3959377eff2f94f"
+    },
+    "childish": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/childish",
+      "original_margin": 0.09740662574768066,
+      "selected_margin": 0.09740662574768066,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "6c6ec70018d9c81250d2121e32b1087e34d921cace0e112071894c7dbd23e674",
+      "summary_sha256": "c94a2d9cfbaa1ab95cc09ada6173220dd06d77b7d27996e9f6bc1eb8980abd05"
+    },
+    "colours": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/colours",
+      "original_margin": 0.1081436276435852,
+      "selected_margin": 0.1081436276435852,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "0454b0fd5c0af7aea49cfcb2f65b2f66d46f646150813304f5bf054fda900fa1",
+      "summary_sha256": "c97533b92830a0353f93abb4a9e76f112d89246857631a19f0fd9f6b01410a49"
+    },
+    "cribbage": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/cribbage",
+      "original_margin": 0.030564069747924805,
+      "selected_margin": 0.030564069747924805,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "defe7b1369429a1c8c2b64c2a436ad2912d9f7536ccc968f2f77614193284cc8",
+      "summary_sha256": "677a57582d3ec23817eb9c64edd724e864c8cb756062601874db4698f2812835"
+    },
+    "galloping": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/galloping",
+      "original_margin": 0.07915258407592773,
+      "selected_margin": 0.07915258407592773,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "e8985d0cb1ccf3a9902455b1c07ab08673dccc99b099db952f5bbc2631f3a7c8",
+      "summary_sha256": "cf1c92de874831c702f66b7c787f97b2813fc473a7daf603d0aee575ffdc2a67"
+    },
+    "bushes": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/bushes",
+      "original_margin": 0.03971123695373535,
+      "selected_margin": 0.03971123695373535,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "42769cbfd2e1e55facb97a5347dc1166555c13581fe829c51799a878443f622c",
+      "summary_sha256": "ddbe4ea07f7c9605899677b8ba6a96d4253db8476697a8ef551cc8b4305a6bbe"
+    },
+    "burglary": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/burglary",
+      "original_margin": 0.08979278802871704,
+      "selected_margin": 0.08979278802871704,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "06c78fcc99da5e637262c91758f2d6801a0b9b2b402a0b83ae5bc96b73c970ed",
+      "summary_sha256": "2d2f5259b4c8a54a9af586a480276ac9f7b07849aafb5df3e6e43891fd6596d6"
+    },
+    "grains": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/grains",
+      "original_margin": 0.0693058967590332,
+      "selected_margin": 0.0693058967590332,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "3f5710d2684957360afb517498a97b26ac6b98e8aac11627c5fcc70643be4f4e",
+      "summary_sha256": "f01457283ca718b570d5ebd8b5ad00c2aa5b769213238ae2280b0b7acf346c9a"
+    },
+    "requesting": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/requesting",
+      "original_margin": 0.07451033592224121,
+      "selected_margin": 0.07451033592224121,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "ab142dbe7f66bb016ac82272dfc2eb0c67bbbaa25673f4377f330fe20ad63a7d",
+      "summary_sha256": "568a84a11ab47ce0b1116e0dd2affd080301815f3d37f600b9fc757c44624248"
+    },
+    "brightening": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/brightening",
+      "original_margin": 0.06966125965118408,
+      "selected_margin": 0.06966125965118408,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "708998259e5f50c07bf57aa61810e027ec28f72fc2ecfdd5950232e970c4871c",
+      "summary_sha256": "7fa51c94825513c680f0de67bf6434f4e3fa2f4e236dd823ec5f926e4242cec6"
+    },
+    "tardiness": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/tardiness",
+      "original_margin": 0.08394885063171387,
+      "selected_margin": 0.08394885063171387,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "cdec77187a0ed317c9764782548f4f2777118d6bb4610678b39d5a2d10f2dcb8",
+      "summary_sha256": "7009d58cded6341b24add42cad0bd5ff401ad4f2bcbe21ec8b4c2f5624e7d8a9"
+    },
+    "observant": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/observant",
+      "original_margin": 0.08298271894454956,
+      "selected_margin": 0.08298271894454956,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "558de3dcb8f0dc95a5ac71436c9f09e78bcd81dfd3f4640802cab6b62191f4ec",
+      "summary_sha256": "bc24a6e952c4b190369ec475e74bdf81cbb5c02d54414b33b781a38fabe3c5a3"
+    },
+    "downwards": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/downwards",
+      "original_margin": -7.331371307373047e-06,
+      "selected_margin": -7.331371307373047e-06,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "cb8a7f234669b6e7917543068accf0ca2f167abea01ad9b4f002481521b30e9a",
+      "summary_sha256": "e1dcd5fed725ed07cbf5b0b2a8ab8c7d198069d3fe3e24d0d8232a416f484a8b"
+    },
+    "implanted": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/implanted",
+      "original_margin": 0.08872425556182861,
+      "selected_margin": 0.08872425556182861,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "cc2306d83fc14672f45e272aef0dfb42161a9a69f1474caa52971e2d579c3193",
+      "summary_sha256": "1519225984a694bc800c97af4da73a937d88e52608fadafdf9c23396f69e92db"
+    },
+    "slumbered": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/slumbered",
+      "original_margin": 0.06944078207015991,
+      "selected_margin": 0.06944078207015991,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "0240f0ce88fe3ed72452cb8b8665853ebbea8165a4689f27f3f462761f18aca9",
+      "summary_sha256": "a06eb431d030e9a9da84a6ec11a0f36f6aeddbaf25d6213285f6d4e8b1d0ac4f"
+    },
+    "engage": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/engage",
+      "original_margin": 0.08375310897827148,
+      "selected_margin": 0.08375310897827148,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "838e16fae103f1a3924e616e3345b2f6a9dd1ae9cf47a3a7d94b4444c2f3f488",
+      "summary_sha256": "59f2e84c841cc9b3c269253e4a3e54b88b551b4bdb12208a91c4d324f972f365"
+    },
+    "discernible": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/discernible",
+      "original_margin": 0.09358876943588257,
+      "selected_margin": 0.09358876943588257,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "678119da18d4b03581cd74555b988044cc0c7be9594cdf7c78d743b251f20ee7",
+      "summary_sha256": "edc156c6a3717217ba0b75a04724ff66f70a926a60ae980874b877812a80a9ca"
+    },
+    "crones": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/crones",
+      "original_margin": 0.02675771713256836,
+      "selected_margin": 0.02675771713256836,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "96f6107eb10a9eaf21ba89bfceabc2dc8fe32ffcd54d1908b042684a082244a5",
+      "summary_sha256": "a528559fd440f5d0e2a481161387b3044c0efbe16177f4b4312a2ca14b86df7b"
+    },
+    "tumbler": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/tumbler",
+      "original_margin": 0.08392059803009033,
+      "selected_margin": 0.08392059803009033,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "40350c7cd2ccee52bc7cc6e567092d75993c4b110d6227dab7a9a04fe24f331d",
+      "summary_sha256": "885c744f72528dbf81962fb289d61ea7df89b0c6ea04c95dabfe9a51fb93a0a5"
+    },
+    "cravat": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/cravat",
+      "original_margin": 0.06584912538528442,
+      "selected_margin": 0.06584912538528442,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "0d0ae74892dc789881de028e74dca26aae8e83326a518795968d566608a2d213",
+      "summary_sha256": "f255670fc47dde3f4f2253ce96d2cdca8126a1238a0d218509c1ed46e8199b10"
+    },
+    "retirement": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/retirement",
+      "original_margin": 0.06096971035003662,
+      "selected_margin": 0.06096971035003662,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "725a64e745f547a69486471ac20e9eb52aa4e6ca14e0dba4ff03142247627b3b",
+      "summary_sha256": "372dc904d2bdc00f65122af2e875800566c886b82bb2b1c332e88c8e9bdb2f59"
+    },
+    "despatch": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/despatch",
+      "original_margin": 0.06372153759002686,
+      "selected_margin": 0.06372153759002686,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "bcfc95014f5f6f75f7d317fd05d2310aa3d48f01b69ea49b671b5581a1295a01",
+      "summary_sha256": "2ac2b3ea093cbb11059b6abad795174fbc5ee4b23baeb2b62685e93b7f277741"
+    },
+    "undergoing": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/undergoing",
+      "original_margin": 0.04237663745880127,
+      "selected_margin": 0.04237663745880127,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "67e12ead943e95910c7be5a528f2a4c5cb95440157d673ab0aae5b6f1e1ef06e",
+      "summary_sha256": "e297826dc10a259ffae419d46d4e20bc070350fe61db083a8c2b83652f6d8edf"
+    },
+    "compact": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/compact",
+      "original_margin": -0.006824851036071777,
+      "selected_margin": -0.006824851036071777,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "d19e2fb45961e4e3f0265c495a4cf7c3b2c5c7c5db73bd3702c0bf9686d6bce9",
+      "summary_sha256": "068a3c936d5a60499f6780d4b028caa375dd07465b7b1f0848c519850a37b445"
+    },
+    "accommodate": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/accommodate",
+      "original_margin": 0.07586759328842163,
+      "selected_margin": 0.07586759328842163,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "81b638dfa07081e458aa156f01b103394c61362b7e11d11c8dd8fe2fe067a3ac",
+      "summary_sha256": "7567e448f22db5e1d301706ba47194605dfb03f9638319d955b7594e85f27372"
+    },
+    "spouse": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/spouse",
+      "original_margin": 0.10107284784317017,
+      "selected_margin": 0.10107284784317017,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "f74faeeba772e752eb8a49bd22b72716a730f349b2daa879cbdefc83bca69d30",
+      "summary_sha256": "e3d96d2485cb8afd1cc477a35afec1c984b5458427932bfd55d47956402e19db"
+    },
+    "senior": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/senior",
+      "original_margin": 0.08890038728713989,
+      "selected_margin": 0.08890038728713989,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "5c9766683686d1a7358e8ab267823e35c7e0c3ad056522c77c0ae119f5091b49",
+      "summary_sha256": "8e7682cb62bad663af3d4c1f8115bbd95108e815f9239ee43218df2b308a347e"
+    },
+    "juvenile": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/juvenile",
+      "original_margin": 0.09913301467895508,
+      "selected_margin": 0.09913301467895508,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "b1e5d22b06d5da1e60161290914b35e8f503b1db6bf5ef31ff593580cd53f162",
+      "summary_sha256": "eb20566ca5a689e6322a6ca96eaf83f779b8185c6685a56ed75bcf93a1605d0f"
+    },
+    "sallied": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/sallied",
+      "original_margin": 0.09236711263656616,
+      "selected_margin": 0.09236711263656616,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "1b01567066ed068f49eb32b5ce8207bdbe92412098711288161ffa1d648f8c4e",
+      "summary_sha256": "5629e2c7c5c73b193f0daa515e0920d0589e388e49581ecc70712fde1505e096"
+    },
+    "achieve": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/achieve",
+      "original_margin": 0.010784506797790527,
+      "selected_margin": 0.010784506797790527,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "f349856b85f6d24e9ddf7b9c0299bd6aa0ecb674cd8f87f0ef219a404b859bec",
+      "summary_sha256": "369a3272d0e56603e68e2e1dec1943f4961df4897fde998f4b80ce9a4bbe1bc2"
+    },
+    "circuit": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/circuit",
+      "original_margin": 0.07609415054321289,
+      "selected_margin": 0.07609415054321289,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "c64433c13277e885623d16630382a37d7948d19ccbfdff4380b4046aa97e692f",
+      "summary_sha256": "65e6e9f4c88d693286e685ce2dd59be9dd4f158e296fed15f61fb2b9be278ff3"
+    },
+    "advise": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/advise",
+      "original_margin": 0.06159013509750366,
+      "selected_margin": 0.06159013509750366,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "7293642538e6cf3cecc276c5a561e73f67d7850968f9ddc0cfb7038711b95543",
+      "summary_sha256": "e4e7640f65899bbe8064c527433e83b95edf0b34c541c68bafd61fe61039161c"
+    },
+    "flourishing": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/flourishing",
+      "original_margin": 0.0864640474319458,
+      "selected_margin": 0.0864640474319458,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "b5e8727ce80be71eb07e6cb63e9fd94530defe737e1891c02eb4eb4dc8874959",
+      "summary_sha256": "8ef78c267e60c5f9a1db07774bbba0dfa9f89304b3482ad6b9398ac9ab7fc34b"
+    },
+    "fortunately": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/fortunately",
+      "original_margin": 0.09677892923355103,
+      "selected_margin": 0.09677892923355103,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "775c6374741460e5ecbc02e3b233e4c02305ecf7d68dc1ba7e168f95e458b172",
+      "summary_sha256": "88c30e69af39a8cf974ec2dce55e89a20ac643c64b149fc2ed8e2612eb159ef2"
+    },
+    "negative": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/negative",
+      "original_margin": 0.05313974618911743,
+      "selected_margin": 0.05313974618911743,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "dc9c554c3bd1a65464070ad3410d325a2e8d88d547ad5f370dc91d084b12b55a",
+      "summary_sha256": "a951f32fc845a2bfc2575ba6351a96f3373f04d011cd872888a38d7f153ce82c"
+    },
+    "refuge": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/refuge",
+      "original_margin": 0.09335994720458984,
+      "selected_margin": 0.09335994720458984,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "4e168f57978f6926c5f390a8389d1c17b4f366dba94a044fa349091c66542046",
+      "summary_sha256": "8d804abbd15cd3d0344bde64bb2bbfe6dd2c1059ddf9a5783657b2fe655d435d"
+    },
+    "wrists": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/wrists",
+      "original_margin": 0.08612459897994995,
+      "selected_margin": 0.08612459897994995,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "178660a910d5ad131df1d182835a46364ee6a41e5906d6eb7e989e543436728c",
+      "summary_sha256": "28ab4121e9faa349501ef909cc174e3c235a9fe9f53731bab3b5b4d99801ba0f"
+    },
+    "blight": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/blight",
+      "original_margin": 0.062231242656707764,
+      "selected_margin": 0.062231242656707764,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "0ba37acc2bcdff03fbdf4d1240ce802d13d75a6dfe106390dbd08a69126d8eba",
+      "summary_sha256": "2c414457ee2f579b8b7a6879764145fd11fea3596722052d15ceb33233e5f5c0"
+    },
+    "newspapers": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/newspapers",
+      "original_margin": 0.08902931213378906,
+      "selected_margin": 0.08902931213378906,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "7bada94a350757472eb9493a875d5f212786ac8bf64053f7c2ef26119e2b0db5",
+      "summary_sha256": "4ad5dd9378c491a3a68136546d177d7f4073ba180bac43092541bacf1c1da412"
+    },
+    "afresh": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/afresh",
+      "original_margin": 0.09131044149398804,
+      "selected_margin": 0.09131044149398804,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "3d16749eb9dfc6973fdcf45da0f6ed06b7f93c07d5039eeb81e21d1c8883bffd",
+      "summary_sha256": "41fdd96e887325ee68c739f19f00d47a2bfb34efc57c330f8855345285e6ba28"
+    },
+    "acquire": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/acquire",
+      "original_margin": 0.08761048316955566,
+      "selected_margin": 0.08761048316955566,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "30a7d21422d7925aa3e90af40345449b70864e9a6032ca63e7dc7f37069c4b73",
+      "summary_sha256": "4262073be8e0911e4cbec999e45c532ef1a2bc9a7611e2b7764c5d5ceb2faa75"
+    },
+    "elevating": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/elevating",
+      "original_margin": 0.015531063079833984,
+      "selected_margin": 0.015531063079833984,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "67b2c27d0346fc560d8fb6384daa2517a30cccfcc04f4196bc8761c0441d1681",
+      "summary_sha256": "cc198ef1144a35af376611938511003f801a07dc3cc5262e449f73b5f5dd5fde"
+    },
+    "aggravated": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/aggravated",
+      "original_margin": 0.05553030967712402,
+      "selected_margin": 0.05553030967712402,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "db1bb54f783d9457f2db8ed3c5893bd2bca2ff1cea785b70af21d18538c0dd8c",
+      "summary_sha256": "4d765f53a541f06a49f6e825299fe4a822b411eaafa7284f39fef21a8e2ac98f"
+    },
+    "mentioning": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/mentioning",
+      "original_margin": 0.07681620121002197,
+      "selected_margin": 0.07681620121002197,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "c3bcaba7e951c6f07448c0a3bbf1383f5bad57e7445d21d6de7b0cd214794a8f",
+      "summary_sha256": "feef8816885666ad00a39e800ae29ee32edc934fdb9c047cbbef6c69defc510d"
+    },
+    "infancy": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/infancy",
+      "original_margin": 0.06648123264312744,
+      "selected_margin": 0.06648123264312744,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "0576f33a8bec3afe7139e60a21c9798acf7c22842064f2375f37925f201defa3",
+      "summary_sha256": "8b57957baa6351729953ab660bb5d0d53411d086c647a203b96c62edd094a801"
+    },
+    "shining": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/shining",
+      "original_margin": 0.07665872573852539,
+      "selected_margin": 0.07665872573852539,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "4ebf1e27020dcdf072dc8adc66d04d4daa74b11354c8e3d3528fbb96b1bd8843",
+      "summary_sha256": "8d20c65fd738867091c449b9fef74d7ad26263c5d46696872f76caca2d7e365b"
+    },
+    "stoutly": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/stoutly",
+      "original_margin": 0.08943319320678711,
+      "selected_margin": 0.08943319320678711,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "7000503ce8d7f496cd14b4f3f5bd5aab9495de25f7afb0af1055a6fffd55f947",
+      "summary_sha256": "adf32b1d02960a903076b33ce09a1f6ad39232107491097ad2326eb3091d3fc7"
+    },
+    "inflict": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/inflict",
+      "original_margin": 0.06572073698043823,
+      "selected_margin": 0.06572073698043823,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "81471452bdebaadf1220bd7b2bd4063717dfbc5156719be47b6d7c1ed3e61027",
+      "summary_sha256": "b7a60536b8f365418ab83b997d4cc8c7418acd9aa2d8482348358e28b6f2cdb4"
+    },
+    "gratify": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/gratify",
+      "original_margin": 0.1066705584526062,
+      "selected_margin": 0.1066705584526062,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "7a2fad03d03caa42f7fd5c4e45fbd3b5ea4189596fb25241e7e0988d5ff4faa9",
+      "summary_sha256": "1d40899a4bfd892a645d3981a2990c6032560ef63ef390b9b27c02d156348b05"
+    },
+    "ecstasy": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/ecstasy",
+      "original_margin": 0.10313141345977783,
+      "selected_margin": 0.10313141345977783,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "aa5a139d9987ba49d696177f720e613ce5beb06765e6efd3f02d451e04643844",
+      "summary_sha256": "acb8b1d6f03086a92e0766f8cf00508ff4c78330d027b785c0d6eb2c8b4f981a"
+    },
+    "admire": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/admire",
+      "original_margin": 0.0654212236404419,
+      "selected_margin": 0.0654212236404419,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "7f6394391fc03c2592e8da9c2cd038354f4b2bcb42b4e76da7ed4dd2340288a8",
+      "summary_sha256": "3240d5b66848b9cf1606b6fdb050a660ebccc875edc603b0d3df939174b02b51"
+    },
+    "mollified": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/mollified",
+      "original_margin": 0.038252830505371094,
+      "selected_margin": 0.038252830505371094,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "a9ac2b494b44c13a5b84e03fb86782098b91c5d84851dc75974309b78798c240",
+      "summary_sha256": "4c57455212d1116a777d3ad253551594d6d9d4e1497fb14fe23afcb4f9f16cdb"
+    },
+    "subtle": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/subtle",
+      "original_margin": 0.10355222225189209,
+      "selected_margin": 0.10355222225189209,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "0c1c5654f6de92df903af58acb4dc67b4d9127e287fd0838f2b9d4a257983b4f",
+      "summary_sha256": "515e79978c43f55ca8c3825daac70778f2caa653942fb220f73a397483a2eabc"
+    },
+    "shouldered": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/shouldered",
+      "original_margin": 0.046979546546936035,
+      "selected_margin": 0.046979546546936035,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "5d8fdaf4e7805a5844c1924d9dba10ee2ea8bb98411f6e6e8b3e6f4098593df4",
+      "summary_sha256": "1df6106af82a58af3c14bf882abbb60c7521dd42dfc56077f1509bbaddbb217b"
+    },
+    "shoots": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/shoots",
+      "original_margin": 0.04622936248779297,
+      "selected_margin": 0.04622936248779297,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "eb80214b8131473c744f4a035053ac985092b35eb7fd0ccbc678dc79277fd816",
+      "summary_sha256": "438aefa207263620feffa7bb827946faf9e67b55a03e18428a8763e15bc18556"
+    },
+    "follows": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/follows",
+      "original_margin": 0.11904621124267578,
+      "selected_margin": 0.11904621124267578,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "ebdf224440dc3b45142da720321c3eb9e0eef8c634e7e2cef59ba6bebc0a1f48",
+      "summary_sha256": "7885f4208f577c6accff91c62f3cb34fc854ec2c71b424695cb987faf94c0acb"
+    },
+    "encourage": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/encourage",
+      "original_margin": 0.049769580364227295,
+      "selected_margin": 0.049769580364227295,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "fc73598318f9a801c1ad1b2025aa33d08bfb8a7b571d5d82c90a0534a0d60083",
+      "summary_sha256": "60b5421630fe72f1e4b584f1684e97169fab4bc9f74f11349bd4392fb20ec8d1"
+    },
+    "suited": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/suited",
+      "original_margin": 0.09058421850204468,
+      "selected_margin": 0.09058421850204468,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "e155000ba5f42e8a20cde494d3db890688b8f79f3456bbcda4c26e1ac635c869",
+      "summary_sha256": "3cb3f1afab4870232deb45a897dd3a3ed936fb6b2952b0aef6a2014a0d16dd2d"
+    },
+    "vented": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/vented",
+      "original_margin": 0.10150229930877686,
+      "selected_margin": 0.10150229930877686,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "cd8973f130652dabd4326dfd024a84ad0fc1e786e5734bd0a2beafa1307cafd5",
+      "summary_sha256": "3d3c3eb28e355a6934bd8185dd4bfad04bc0e3092bab9d997442e404fd6ece91"
+    },
+    "annoyance": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/annoyance",
+      "original_margin": -0.0013234615325927734,
+      "selected_margin": -0.0013234615325927734,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "0ea845fd42d8bc60d1be9e62a8b6771d222c0aeffdf91d204e1813d42e529db4",
+      "summary_sha256": "6394ffad52d277c729bd0b044b426271d6393c869c598ef4643878d529b05f38"
+    },
+    "wealthy": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/wealthy",
+      "original_margin": 0.03261786699295044,
+      "selected_margin": 0.03261786699295044,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "02d2c8138a0447e7004a74f78331d5005a5e4566dd808fa8d86ed36643d32827",
+      "summary_sha256": "41f28e92d2d0f4f9d7d739056f8db5daca084ad0d051635e49f8a6200b53ab0e"
+    },
+    "palace": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/palace",
+      "original_margin": 0.08789336681365967,
+      "selected_margin": 0.08789336681365967,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "ad26ecf52e1b0bea8f68158b5ce209ee2b0e376f6d75ab2a01fabe900ead3c3a",
+      "summary_sha256": "73764af6cc2dcc5c2c65d26df7f3486719bb2a3a7bc4e53e83e2476027458c9f"
+    },
+    "poorer": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/poorer",
+      "original_margin": 0.07132506370544434,
+      "selected_margin": 0.07132506370544434,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "5e2fadb460698163f362c10d93272a340eca7d6585f20c7e1e65a8f95a2bbf2e",
+      "summary_sha256": "b8e76b87274c44ab410272f31f4e3fb49db2a9c4d4f4ce5f62e97cde7172319d"
+    },
+    "kindled": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/kindled",
+      "original_margin": 0.08112388849258423,
+      "selected_margin": 0.08112388849258423,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "84ab9b90a4b51d5e6a2f18f5a007d7d4f7e52624df670955b4fa44c611c6b4c0",
+      "summary_sha256": "ddd54c70e3128e799569d5a60e745c7102ac1d6b107186e154f6ceb3e20a6da4"
+    },
+    "irritable": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/irritable",
+      "original_margin": 0.08247315883636475,
+      "selected_margin": 0.08247315883636475,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "adbba3ab1bf159b0ade6c395622b36a1c8cbb8940bed1139a6e1ae168741fa93",
+      "summary_sha256": "26cb18103c56ae61dea6c784983979d194fe609c85a181981241156f779dce08"
+    },
+    "perversity": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/perversity",
+      "original_margin": 0.061721742153167725,
+      "selected_margin": 0.061721742153167725,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "54cf0cb40dcfb19f3a1aabfa0ccc4c71e3c1913add1f149cdf250e3785c94e39",
+      "summary_sha256": "86f1ce6bfb4025f270deebb36e1cbfcafd731f6b4ab4fed1508f29d7527a74e2"
+    },
+    "pleasures": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/pleasures",
+      "original_margin": 0.08937245607376099,
+      "selected_margin": 0.08937245607376099,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "f3e4dd3979020a2ff3b11e172061376bd99392fa1f00f88443bd64a2819caa4c",
+      "summary_sha256": "8d28aa30a4fe7911e762d5e04c6ffe5475076cde9f9a2a0de034f415025f9264"
+    },
+    "unmitigated": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/unmitigated",
+      "original_margin": 0.06885957717895508,
+      "selected_margin": 0.06885957717895508,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "8550866ea45d820a349250d89a72764735dd0c546bb0164efa08d3eacced2601",
+      "summary_sha256": "ff5669d98888e359a2cda9b573c443fd12daadde8e1ade3a58fa8afc7fe3869a"
+    },
+    "needle": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/needle",
+      "original_margin": 0.08958923816680908,
+      "selected_margin": 0.08958923816680908,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "a2228bbb31666e7555bbf5b76932726671258c6bc4d041af59c8e2b32ec830fc",
+      "summary_sha256": "f4e5f4cb583c11ab01314c1f84a1c14048815c42ddc97538bfd925365a1fbdb6"
+    },
+    "resounded": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/resounded",
+      "original_margin": -0.005184531211853027,
+      "selected_margin": -0.005184531211853027,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "e74eb9c53c719453d0c5383542e59f93db4ee604c25e8d3ee5bb8b9a611e3802",
+      "summary_sha256": "6069bb5735b375d50d91426646c3bb557a45038bccc38ddfb196026baed096fe"
+    },
+    "nudging": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/nudging",
+      "original_margin": 0.09995478391647339,
+      "selected_margin": 0.09995478391647339,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "bc51dc09d9b3c739ea17139dbde0f21b54c7ce58502c33ec73303966c11eccbc",
+      "summary_sha256": "0f9d869ab23177bee20326ce1ad78a522a0a4d11cea327660639f895f81348e2"
+    },
+    "chattered": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/chattered",
+      "original_margin": 0.08851146697998047,
+      "selected_margin": 0.08851146697998047,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "ebc8d0d1ab493244eac2aa1a8d2f77bff90af1a5ce88f95e6bb810b4d7eaaaed",
+      "summary_sha256": "158eacb078b5ac48cce1519708e3b57412afab32fdf6531a23f07b4e68118240"
+    },
+    "attaching": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/attaching",
+      "original_margin": 0.03823554515838623,
+      "selected_margin": 0.03823554515838623,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "f83e9c8cb2ed46da878066b2e3a911cfddeadc469c8d49c3b839b5837f13f3a5",
+      "summary_sha256": "e9a4bd7045cb4bf182b99325baf3cbd9784c704eda5871db6bd2f5d6f61661cb"
+    },
+    "movement": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/movement",
+      "original_margin": 0.08559274673461914,
+      "selected_margin": 0.08559274673461914,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "96f2ecabfaea4b7a046c8f70ae8095578601ef7d0f95e3111d3004dac832a12a",
+      "summary_sha256": "fc286dc02ea3eb4ad0d1396eb98f2d31bd61b0d5980edfdb1ad9b89153db8205"
+    },
+    "compound": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/compound",
+      "original_margin": -0.26676833629608154,
+      "selected_margin": -0.26676833629608154,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "2e1610ab16829a1ca4985b9871a9862ea807bd171175265b2b596bfa9dfefbb1",
+      "summary_sha256": "83063838d3e696f9c0c8f3979eb049bf72b0bf11f4db856601fd5435fd53b8fc"
+    },
+    "comical": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/comical",
+      "original_margin": -0.03523606061935425,
+      "selected_margin": -0.03523606061935425,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "c5eae4070e84a8f39eec167f5c80d1e0f864fd01253907caa0a8e57fd0ee26d7",
+      "summary_sha256": "3a2bb0f5d201db2f72fea35bac16ef5287fe2b5b52a01bc58e4eb53a4e63947f"
+    },
+    "vessel": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/vessel",
+      "original_margin": 0.06799304485321045,
+      "selected_margin": 0.06799304485321045,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "691fa2413b40826388549897abee3196b5d1b02ef912b8cc7aee91630aa4caeb",
+      "summary_sha256": "efef253b7848079ba8625ddf3c3ea91affa7c9dc8d7b42decb0eec8994f23361"
+    },
+    "impostor": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/impostor",
+      "original_margin": 0.06172025203704834,
+      "selected_margin": 0.06172025203704834,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "be8b39496a3528cc1518a85fa255932872039a187a06a27d31272f9dde13d48e",
+      "summary_sha256": "96bec08337b8ffddf298a1a63876be20936a818315460404dec55c96df78ae8b"
+    },
+    "complacent": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/complacent",
+      "original_margin": -0.2345178723335266,
+      "selected_margin": -0.2345178723335266,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "5d8f1b440dc12cf4de8f03a64a16fa399a9da624a18d32b557c7ab0f025df927",
+      "summary_sha256": "36ccaa5e2dcdd470560ed246e040fd769eb04ef324347ec37d992d6c7045f819"
+    },
+    "attain": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/attain",
+      "original_margin": 0.09335356950759888,
+      "selected_margin": 0.09335356950759888,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "a584b23ac8279924d539e3b72f266f0a618d6f30c36df1717f85d8936cf1416e",
+      "summary_sha256": "d9c42d96013fe703580a777e0fd5789ebb37cc6d5076390ccb602df51ce9b7a3"
+    },
+    "daughters": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/daughters",
+      "original_margin": 0.07038110494613647,
+      "selected_margin": 0.07038110494613647,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "00967b56e011d066b514098a93ca6a7c6e6d04cf8c2b161e1da71b490b01a2c6",
+      "summary_sha256": "5bb873943f2f773f3e7ffccb1c0ea253d9d4cfcb391f7eb81cf565f130252349"
+    },
+    "shadows": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/shadows",
+      "original_margin": 0.0759422779083252,
+      "selected_margin": 0.0759422779083252,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "2387b39e3ed4478c0b6e349b74ee91bfb75852d4ce37aca31acc6d01d6ef31c0",
+      "summary_sha256": "a5787d3bc7fbbd6632861e68afcb1f885bcc6e73a091c94507dc075490b094e1"
+    },
+    "sunken": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/sunken",
+      "original_margin": 0.06922918558120728,
+      "selected_margin": 0.06922918558120728,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "9a46975b9142fed65be61f1ce2dc3e5e4ee387a557481d26e76581e989f71259",
+      "summary_sha256": "e82f60cd7bdbe7ffc86c2d151f26c215065b7c62b0061175e66d5bf86b838162"
+    },
+    "loudly": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/loudly",
+      "original_margin": 0.0818403959274292,
+      "selected_margin": 0.0818403959274292,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "6d132fdcca1add51bd96dd0e93cce87fa80c894295d623fe59d1ce874ecec3d3",
+      "summary_sha256": "245b9c61757dce18426746e580f8bf9c3717c38be09964bcfd16851ecaab1a3b"
+    },
+    "labyrinth": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/labyrinth",
+      "original_margin": 0.10111486911773682,
+      "selected_margin": 0.10111486911773682,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "d0fe29ba31e8c0195e70a1f21d945cff1381d01089416fe7134504011f0964e8",
+      "summary_sha256": "3bd08f585a22b4dccf3d97e0f71433203de1a15943348610eea68bccf1ad34b9"
+    },
+    "tenements": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/tenements",
+      "original_margin": 0.07499504089355469,
+      "selected_margin": 0.07499504089355469,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "4f9e29892674507e2a5e789263931948362c0101561e51320e358330219e6288",
+      "summary_sha256": "e90bd8743634fbbf3d54a0478ddf84c8245b6f1ab31cb15fe36a9548b131123d"
+    },
+    "recalled": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/recalled",
+      "original_margin": 0.09105527400970459,
+      "selected_margin": 0.09105527400970459,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "5cef463a2603cbe9cd5e42c72eae4d8e784819406c7eee416f018b9608dbbb30",
+      "summary_sha256": "b6f7f1fb0ea9fb131a88cbf510dd6f6be6ab002e549974ae53d87883cbc90de1"
+    },
+    "minority": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/minority",
+      "original_margin": 0.07921230792999268,
+      "selected_margin": 0.07921230792999268,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "5c9699344d67d0a298134663da99e3d6bc38aef61dbef5fc1bf636e5c3ef9742",
+      "summary_sha256": "dcd925278abc908cf751e7087b35b140ef57dd5d6aa69736f97b9be8c676c7dc"
+    },
+    "hesitates": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/hesitates",
+      "original_margin": 0.07782751321792603,
+      "selected_margin": 0.07782751321792603,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "7f2057fdc02e8a220e845a6d55d58e6a75aef973561f4580412102859cee5fe6",
+      "summary_sha256": "24a5c530d26cea0e84d8f653f6fa715b8e2d23a2b75f900e4b9c4ff9ef2e0cae"
+    },
+    "panels": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/panels",
+      "original_margin": 0.09379154443740845,
+      "selected_margin": 0.09379154443740845,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "dabe39c4e570ee901b740718e2799757b4852d346641a42ce6b20c76e4f5fa4f",
+      "summary_sha256": "e14e26858dda4894392135f8e9a4f621432c07a55e5b7af135ca382377115780"
+    },
+    "cowering": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/cowering",
+      "original_margin": 0.08965176343917847,
+      "selected_margin": 0.08965176343917847,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "0485d5a1c780f50b5e04d22938d970cc5c7d4256545911025b56693ab44ce23f",
+      "summary_sha256": "03b441056400edd7bb3e04928d345e05a28c3b24308e39e79e07fec0afab52b1"
+    },
+    "meditated": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/meditated",
+      "original_margin": 0.046368539333343506,
+      "selected_margin": 0.046368539333343506,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "48803889de71a5976a131a535f0ac7419e2b4a9186de7f956ffba819698d5301",
+      "summary_sha256": "29c94025e32340b7ee6cf2efe4a04c8c25e0b425c8299634ebff6e0397c5ff18"
+    },
+    "carcase": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/carcase",
+      "original_margin": 0.022320568561553955,
+      "selected_margin": 0.022320568561553955,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "45cf2e919624aa9d5ab4ce8d27771fd44ba8c6f2377725cdaea5eb5ce14ba32d",
+      "summary_sha256": "f2c3e3a876e13087d4bc6b8946c5d6f22eb99b952249dd559f8e14f9c7b14ccc"
+    },
+    "scratching": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/scratching",
+      "original_margin": 0.07773292064666748,
+      "selected_margin": 0.07773292064666748,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "658c9c6f8b9be7ae41a3bcfe6e9516b776c6b3811472503c384f32b6a0092ca7",
+      "summary_sha256": "8ce50d03033c1a4266dc21a4937474d0964746fefd85003189fb2b8d9b18bc47"
+    },
+    "vengeance": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/vengeance",
+      "original_margin": 0.07093411684036255,
+      "selected_margin": 0.07093411684036255,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "474776dddc951e9b644d96f3fd1b9acd0fcd418df20ff4f9454a344e634de932",
+      "summary_sha256": "1dc320dbfd8013a5af3b00493678fac7732fcb5dc6b34e94753618430a5b14d8"
+    },
+    "consort": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/consort",
+      "original_margin": -0.04078066349029541,
+      "selected_margin": -0.04078066349029541,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "34202d8a2023d5fa10b0e7e86c60ad7e92622b1507b7d71fc4651cb82b4cb6ef",
+      "summary_sha256": "d92fcb43b312c9a725af441dea8e5c6b3a7b6799c6f4a8bbd788b9f9b97287e9"
+    },
+    "discharge": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/discharge",
+      "original_margin": 0.06855547428131104,
+      "selected_margin": 0.06855547428131104,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "1aeccc544580bd63268597cf81d6ce3c39326563a298d9621daed45412e1f74f",
+      "summary_sha256": "f5c85d2b9597c18e8ab2b082077192317e50431a90b5a546892a6883fd3a779d"
+    },
+    "acting": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/acting",
+      "original_margin": 0.07735449075698853,
+      "selected_margin": 0.07735449075698853,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "5c34992358e8e695ab6dba947121274a74273da8be617c079d053bfff200f6de",
+      "summary_sha256": "3b5d99b12be6015aeda553f6d3590f6a7ecae48c9af7ec566c280e1a4f0160c6"
+    },
+    "conductors": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/conductors",
+      "original_margin": -0.0033903121948242188,
+      "selected_margin": -0.0033903121948242188,
+      "original_status": "FAIL",
+      "selected_status": "FAIL",
+      "spec_sha256": "46d10d081eecfc896da73139d15ca73ef8f007f91870cc38f20746c90149326e",
+      "summary_sha256": "304e30c1433cdb9353f7e1ec77468531dd0d8dc97e74bb42c39838524c608bde"
+    },
+    "regulation": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/regulation",
+      "original_margin": 0.06482970714569092,
+      "selected_margin": 0.06482970714569092,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "9dfa5c7c2e4a3bf08cc7f954c0a87088bbc0b5e7187e2ce92bb8b49d10d1fa4b",
+      "summary_sha256": "eb26285e99820dd097ec133a85bf51376d752cc5a76a11a60eeab5d6986fa8c7"
+    },
+    "oppose": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/oppose",
+      "original_margin": 0.0748400092124939,
+      "selected_margin": 0.0748400092124939,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "b2083ad9be60e329608df8634c5b4cf42b7cabc855dc3039ee5702182a18b605",
+      "summary_sha256": "1c9357205d5bdd176ae43b105eb0d70789b21756dab28afd48d4404f5f4429c7"
+    },
+    "universal": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/universal",
+      "original_margin": 0.1009521484375,
+      "selected_margin": 0.1009521484375,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "efc020ee134d250dfcd28a161e43021c65ba70f14f3728e9c280718ba66dd181",
+      "summary_sha256": "c5c2a98876dccb0363d91cb830499b56b8d9110b16e6ed228de91de1084067f3"
+    },
+    "faster": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/faster",
+      "original_margin": 0.07896649837493896,
+      "selected_margin": 0.07896649837493896,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "4e6935679d137d38b6420ecb6ede4124f5acc7db7b2df5d018e486c90b9b04c2",
+      "summary_sha256": "b4fa335f690fcab18119956b6cc920fb0835271749771fb8fce0fd5bcd866fd3"
+    },
+    "snared": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/snared",
+      "original_margin": 0.06483536958694458,
+      "selected_margin": 0.06483536958694458,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "c23e4e15bee84910f9827901980f43fbd0737e17424084f2c7c1de4e8117c4f0",
+      "summary_sha256": "93e5741941ad5e0c862db33a21414ae1e3d5f7559d2720d4ca53252aac4bc699"
+    },
+    "awkwardness": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/awkwardness",
+      "original_margin": 0.058035314083099365,
+      "selected_margin": 0.058035314083099365,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "49aa088c8eb1814b943e0211f16cbeae10681900cf3b6d5bc275ae4636c44580",
+      "summary_sha256": "880ee4999490125743ef9773fea58476a2365594e07b4cb42e3471014fef8256"
+    },
+    "saving": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/saving",
+      "original_margin": 0.06059372425079346,
+      "selected_margin": 0.06059372425079346,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "b60c7ea98991e1d72a4933a36f7c661f03228cf04a36abb7c1c27d310a5ca4f5",
+      "summary_sha256": "f8e244ad2c0ea956364f831ea761bffdc9660cc7398dfcdf54cbdc64daa2df11"
+    },
+    "suppressing": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/suppressing",
+      "original_margin": 0.08797949552536011,
+      "selected_margin": 0.08797949552536011,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "33c6ccca2941361d88dcf1d6fc227e4db08a0aaeab02163b10e13f773e072a72",
+      "summary_sha256": "96f0a21466456c4f4c475cfc1ae6a510b06333c6ed5f512586242785e8f60c02"
+    },
+    "judged": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/judged",
+      "original_margin": 0.06037604808807373,
+      "selected_margin": 0.06037604808807373,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "285a97853dfb0499bf95de57744b590b1384aed59e31380b270ed36f543e07aa",
+      "summary_sha256": "c5fdfa3e1231b3c16788b7e51ce9da5dad55e8825a90d5d3dd85284598d95b87"
+    },
+    "everywhere": {
+      "selected": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/fit_font_render_recalibrated/per_word/everywhere",
+      "original_margin": 0.06897032260894775,
+      "selected_margin": 0.06897032260894775,
+      "original_status": "PASS",
+      "selected_status": "PASS",
+      "spec_sha256": "5c1384b0527886949cadeada008ed3605954d081ca84a029cc5e2f789ecee459",
+      "summary_sha256": "119f8fc2c2723f98f20dc5ee09b7ba42b9c0de163e38406e80cee1f10c7bce27"
+    }
+  },
+  "book_data_used": false,
+  "timing_data_used": false
+}

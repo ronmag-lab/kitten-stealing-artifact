@@ -1,0 +1,36 @@
+{
+  "id": "01_model_accuracy",
+  "title": "CNN accuracy and INT8/SVG fidelity",
+  "paper": "tab:classification-accuracy",
+  "inputs": "Saved evaluation results for all three CNNs. Cup and Cats vs. Dogs include live evaluation inputs.",
+  "environment": "Original measurements used headed Chrome 151. The CNN accuracy evaluator creates its own browser viewport.",
+  "expected": "Cats/Dogs N=4360 after calibration exclusion; Cup validation N=122; Face N=100000 pairs. Accuracy and SVG/INT8 agreement remain separate.",
+  "replay_kind": "tables",
+  "replay_scripts": [
+    "cnn/compute_table3.py"
+  ],
+  "live": {
+    "cup": {
+      "command": [
+        "{python}",
+        "experiments/_shared/fidelity/run_eval.py",
+        "--model",
+        "cup"
+      ],
+      "cwd": ".",
+      "writes": true
+    },
+    "catsdogs": {
+      "command": [
+        "{python}",
+        "experiments/_shared/fidelity/run_eval.py",
+        "--model",
+        "catsdogs_nearest_pre",
+        "--skip",
+        "640"
+      ],
+      "cwd": ".",
+      "writes": true
+    }
+  }
+}

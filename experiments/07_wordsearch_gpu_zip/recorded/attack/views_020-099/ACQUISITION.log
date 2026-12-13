@@ -1,0 +1,274 @@
+SOURCE_VIEW 20 original_page_id 80 actual_scroll_y 65480 native_dpr 1.25
+INTER_VIEW_PAUSE 20 120 seconds
+TIMING 20 CORRECT
+SOURCE_VIEW 21 original_page_id 83 actual_scroll_y 67988 native_dpr 1.25
+INTER_VIEW_PAUSE 21 120 seconds
+TIMING 21 CORRECT
+SOURCE_VIEW 22 original_page_id 86 actual_scroll_y 70344 native_dpr 1.25
+INTER_VIEW_PAUSE 22 120 seconds
+TIMING 22 CORRECT
+SOURCE_VIEW 23 original_page_id 87 actual_scroll_y 71327 native_dpr 1.25
+INTER_VIEW_PAUSE 23 120 seconds
+TIMING 23 WRONG
+SOURCE_VIEW 24 original_page_id 114 actual_scroll_y 92956 native_dpr 1.25
+INTER_VIEW_PAUSE 24 120 seconds
+TIMING 24 WRONG
+SOURCE_VIEW 25 original_page_id 116 actual_scroll_y 94604 native_dpr 1.25
+INTER_VIEW_PAUSE 25 120 seconds
+TIMING 25 CORRECT
+SOURCE_VIEW 26 original_page_id 123 actual_scroll_y 100016 native_dpr 1.25
+INTER_VIEW_PAUSE 26 120 seconds
+TIMING 26 CORRECT
+SOURCE_VIEW 27 original_page_id 124 actual_scroll_y 100774 native_dpr 1.25
+INTER_VIEW_PAUSE 27 120 seconds
+TIMING 27 CORRECT
+SOURCE_VIEW 28 original_page_id 129 actual_scroll_y 104742 native_dpr 1.25
+INTER_VIEW_PAUSE 28 120 seconds
+TIMING 28 CORRECT
+SOURCE_VIEW 29 original_page_id 130 actual_scroll_y 105659 native_dpr 1.25
+INTER_VIEW_PAUSE 29 120 seconds
+TIMING 29 CORRECT
+INTER_VIEW_PAUSE 30 120 seconds
+TIMING 30 ERROR
+SOURCE_VIEW 31 original_page_id 137 actual_scroll_y 111192 native_dpr 1.25
+INTER_VIEW_PAUSE 31 120 seconds
+TIMING 31 CORRECT
+SOURCE_VIEW 32 original_page_id 138 actual_scroll_y 112004 native_dpr 1.25
+INTER_VIEW_PAUSE 32 120 seconds
+TIMING 32 WRONG
+SOURCE_VIEW 33 original_page_id 141 actual_scroll_y 114398 native_dpr 1.25
+INTER_VIEW_PAUSE 33 120 seconds
+TIMING 33 CORRECT
+SOURCE_VIEW 34 original_page_id 142 actual_scroll_y 115825 native_dpr 1.25
+INTER_VIEW_PAUSE 34 120 seconds
+TIMING 34 CORRECT
+SOURCE_VIEW 35 original_page_id 143 actual_scroll_y 116063 native_dpr 1.25
+INTER_VIEW_PAUSE 35 120 seconds
+TIMING 35 CORRECT
+SOURCE_VIEW 36 original_page_id 144 actual_scroll_y 117331 native_dpr 1.25
+INTER_VIEW_PAUSE 36 120 seconds
+TIMING 36 CORRECT
+SOURCE_VIEW 37 original_page_id 145 actual_scroll_y 117758 native_dpr 1.25
+INTER_VIEW_PAUSE 37 120 seconds
+TIMING 37 CORRECT
+SOURCE_VIEW 38 original_page_id 149 actual_scroll_y 120728 native_dpr 1.25
+INTER_VIEW_PAUSE 38 120 seconds
+TIMING 38 CORRECT
+SOURCE_VIEW 39 original_page_id 150 actual_scroll_y 121518 native_dpr 1.25
+INTER_VIEW_PAUSE 39 120 seconds
+TIMING 39 CORRECT
+SOURCE_VIEW 40 original_page_id 154 actual_scroll_y 124626 native_dpr 1.25
+INTER_VIEW_PAUSE 40 120 seconds
+TIMING 40 WRONG
+SOURCE_VIEW 41 original_page_id 159 actual_scroll_y 128564 native_dpr 1.25
+INTER_VIEW_PAUSE 41 120 seconds
+TIMING 41 WRONG
+SOURCE_VIEW 42 original_page_id 161 actual_scroll_y 130287 native_dpr 1.25
+INTER_VIEW_PAUSE 42 120 seconds
+TIMING 42 WRONG
+SOURCE_VIEW 43 original_page_id 162 actual_scroll_y 131032 native_dpr 1.25
+INTER_VIEW_PAUSE 43 120 seconds
+TIMING 43 CORRECT
+SOURCE_VIEW 44 original_page_id 164 actual_scroll_y 132464 native_dpr 1.25
+INTER_VIEW_PAUSE 44 120 seconds
+TIMING 44 CORRECT
+SOURCE_VIEW 45 original_page_id 165 actual_scroll_y 133386 native_dpr 1.25
+INTER_VIEW_PAUSE 45 120 seconds
+TIMING 45 WRONG
+SOURCE_VIEW 46 original_page_id 168 actual_scroll_y 135856 native_dpr 1.25
+INTER_VIEW_PAUSE 46 120 seconds
+TIMING 46 CORRECT
+SOURCE_VIEW 47 original_page_id 172 actual_scroll_y 139064 native_dpr 1.25
+INTER_VIEW_PAUSE 47 120 seconds
+TIMING 47 CORRECT
+SOURCE_VIEW 48 original_page_id 173 actual_scroll_y 139806 native_dpr 1.25
+INTER_VIEW_PAUSE 48 120 seconds
+TIMING 48 CORRECT
+SOURCE_VIEW 49 original_page_id 176 actual_scroll_y 142334 native_dpr 1.25
+INTER_VIEW_PAUSE 49 120 seconds
+TIMING 49 CORRECT
+SOURCE_VIEW 50 original_page_id 179 actual_scroll_y 144650 native_dpr 1.25
+INTER_VIEW_PAUSE 50 120 seconds
+TIMING 50 CORRECT
+SOURCE_VIEW 51 original_page_id 182 actual_scroll_y 146776 native_dpr 1.25
+INTER_VIEW_PAUSE 51 120 seconds
+TIMING 51 WRONG
+SOURCE_VIEW 52 original_page_id 183 actual_scroll_y 147600 native_dpr 1.25
+INTER_VIEW_PAUSE 52 120 seconds
+TIMING 52 WRONG
+SOURCE_VIEW 53 original_page_id 184 actual_scroll_y 148420 native_dpr 1.25
+INTER_VIEW_PAUSE 53 120 seconds
+TIMING 53 CORRECT
+SOURCE_VIEW 54 original_page_id 187 actual_scroll_y 150688 native_dpr 1.25
+INTER_VIEW_PAUSE 54 120 seconds
+TIMING 54 CORRECT
+SOURCE_VIEW 55 original_page_id 191 actual_scroll_y 153610 native_dpr 1.25
+INTER_VIEW_PAUSE 55 120 seconds
+TIMING 55 CORRECT
+INTER_VIEW_PAUSE 56 120 seconds
+TIMING 56 ERROR
+SOURCE_VIEW 57 original_page_id 194 actual_scroll_y 155829 native_dpr 1.25
+INTER_VIEW_PAUSE 57 120 seconds
+TIMING 57 CORRECT
+SOURCE_VIEW 58 original_page_id 195 actual_scroll_y 156538 native_dpr 1.25
+INTER_VIEW_PAUSE 58 120 seconds
+TIMING 58 WRONG
+SOURCE_VIEW 59 original_page_id 200 actual_scroll_y 160518 native_dpr 1.25
+INTER_VIEW_PAUSE 59 120 seconds
+TIMING 59 CORRECT
+SOURCE_VIEW 60 original_page_id 203 actual_scroll_y 162607 native_dpr 1.25
+INTER_VIEW_PAUSE 60 120 seconds
+TIMING 60 CORRECT
+SOURCE_VIEW 61 original_page_id 213 actual_scroll_y 170740 native_dpr 1.25
+INTER_VIEW_PAUSE 61 120 seconds
+TIMING 61 CORRECT
+SOURCE_VIEW 62 original_page_id 219 actual_scroll_y 175282 native_dpr 1.25
+INTER_VIEW_PAUSE 62 120 seconds
+TIMING 62 CORRECT
+SOURCE_VIEW 63 original_page_id 220 actual_scroll_y 176224 native_dpr 1.25
+INTER_VIEW_PAUSE 63 120 seconds
+TIMING 63 CORRECT
+SOURCE_VIEW 64 original_page_id 222 actual_scroll_y 177776 native_dpr 1.25
+INTER_VIEW_PAUSE 64 120 seconds
+TIMING 64 CORRECT
+SOURCE_VIEW 65 original_page_id 223 actual_scroll_y 178617 native_dpr 1.25
+INTER_VIEW_PAUSE 65 120 seconds
+TIMING 65 CORRECT
+SOURCE_VIEW 66 original_page_id 227 actual_scroll_y 181832 native_dpr 1.25
+INTER_VIEW_PAUSE 66 120 seconds
+TIMING 66 WRONG
+SOURCE_VIEW 67 original_page_id 230 actual_scroll_y 184228 native_dpr 1.25
+INTER_VIEW_PAUSE 67 120 seconds
+TIMING 67 CORRECT
+SOURCE_VIEW 68 original_page_id 234 actual_scroll_y 187348 native_dpr 1.25
+INTER_VIEW_PAUSE 68 120 seconds
+TIMING 68 CORRECT
+SOURCE_VIEW 69 original_page_id 236 actual_scroll_y 188818 native_dpr 1.25
+INTER_VIEW_PAUSE 69 120 seconds
+TIMING 69 CORRECT
+SOURCE_VIEW 70 original_page_id 240 actual_scroll_y 192228 native_dpr 1.25
+INTER_VIEW_PAUSE 70 120 seconds
+TIMING 70 CORRECT
+SOURCE_VIEW 71 original_page_id 244 actual_scroll_y 195336 native_dpr 1.25
+INTER_VIEW_PAUSE 71 120 seconds
+TIMING 71 WRONG
+SOURCE_VIEW 72 original_page_id 246 actual_scroll_y 196850 native_dpr 1.25
+INTER_VIEW_PAUSE 72 120 seconds
+TIMING 72 CORRECT
+SOURCE_VIEW 73 original_page_id 248 actual_scroll_y 198376 native_dpr 1.25
+INTER_VIEW_PAUSE 73 120 seconds
+TIMING 73 CORRECT
+SOURCE_VIEW 74 original_page_id 253 actual_scroll_y 202294 native_dpr 1.25
+INTER_VIEW_PAUSE 74 120 seconds
+TIMING 74 CORRECT
+SOURCE_VIEW 75 original_page_id 254 actual_scroll_y 203070 native_dpr 1.25
+INTER_VIEW_PAUSE 75 120 seconds
+TIMING 75 CORRECT
+SOURCE_VIEW 76 original_page_id 256 actual_scroll_y 204663 native_dpr 1.25
+INTER_VIEW_PAUSE 76 120 seconds
+TIMING 76 UNKNOWN
+SOURCE_VIEW 77 original_page_id 258 actual_scroll_y 206498 native_dpr 1.25
+INTER_VIEW_PAUSE 77 120 seconds
+TIMING 77 WRONG
+SOURCE_VIEW 78 original_page_id 259 actual_scroll_y 207482 native_dpr 1.25
+INTER_VIEW_PAUSE 78 120 seconds
+TIMING 78 WRONG
+SOURCE_VIEW 79 original_page_id 260 actual_scroll_y 208236 native_dpr 1.25
+INTER_VIEW_PAUSE 79 120 seconds
+TIMING 79 WRONG
+SOURCE_VIEW 80 original_page_id 261 actual_scroll_y 209004 native_dpr 1.25
+INTER_VIEW_PAUSE 80 120 seconds
+TIMING 80 CORRECT
+SOURCE_VIEW 81 original_page_id 262 actual_scroll_y 209770 native_dpr 1.25
+INTER_VIEW_PAUSE 81 120 seconds
+TIMING 81 CORRECT
+SOURCE_VIEW 82 original_page_id 265 actual_scroll_y 212004 native_dpr 1.25
+INTER_VIEW_PAUSE 82 120 seconds
+TIMING 82 CORRECT
+SOURCE_VIEW 83 original_page_id 267 actual_scroll_y 213600 native_dpr 1.25
+INTER_VIEW_PAUSE 83 120 seconds
+TIMING 83 CORRECT
+SOURCE_VIEW 84 original_page_id 270 actual_scroll_y 216124 native_dpr 1.25
+INTER_VIEW_PAUSE 84 120 seconds
+TIMING 84 WRONG
+SOURCE_VIEW 85 original_page_id 274 actual_scroll_y 219576 native_dpr 1.25
+INTER_VIEW_PAUSE 85 120 seconds
+TIMING 85 WRONG
+SOURCE_VIEW 86 original_page_id 278 actual_scroll_y 222752 native_dpr 1.25
+INTER_VIEW_PAUSE 86 120 seconds
+TIMING 86 CORRECT
+SOURCE_VIEW 87 original_page_id 282 actual_scroll_y 226054 native_dpr 1.25
+INTER_VIEW_PAUSE 87 120 seconds
+TIMING 87 CORRECT
+SOURCE_VIEW 88 original_page_id 288 actual_scroll_y 230853 native_dpr 1.25
+INTER_VIEW_PAUSE 88 120 seconds
+TIMING 88 CORRECT
+SOURCE_VIEW 89 original_page_id 291 actual_scroll_y 233038 native_dpr 1.25
+INTER_VIEW_PAUSE 89 120 seconds
+TIMING 89 CORRECT
+SOURCE_VIEW 90 original_page_id 295 actual_scroll_y 236184 native_dpr 1.25
+INTER_VIEW_PAUSE 90 120 seconds
+TIMING 90 WRONG
+SOURCE_VIEW 91 original_page_id 302 actual_scroll_y 241410 native_dpr 1.25
+INTER_VIEW_PAUSE 91 120 seconds
+TIMING 91 WRONG
+SOURCE_VIEW 92 original_page_id 305 actual_scroll_y 243954 native_dpr 1.25
+INTER_VIEW_PAUSE 92 120 seconds
+TIMING 92 CORRECT
+SOURCE_VIEW 93 original_page_id 312 actual_scroll_y 249144 native_dpr 1.25
+INTER_VIEW_PAUSE 93 120 seconds
+TIMING 93 CORRECT
+SOURCE_VIEW 94 original_page_id 317 actual_scroll_y 253062 native_dpr 1.25
+INTER_VIEW_PAUSE 94 120 seconds
+TIMING 94 CORRECT
+SOURCE_VIEW 95 original_page_id 319 actual_scroll_y 254746 native_dpr 1.25
+INTER_VIEW_PAUSE 95 120 seconds
+TIMING 95 WRONG
+SOURCE_VIEW 96 original_page_id 320 actual_scroll_y 255422 native_dpr 1.25
+INTER_VIEW_PAUSE 96 120 seconds
+TIMING 96 CORRECT
+SOURCE_VIEW 97 original_page_id 322 actual_scroll_y 256806 native_dpr 1.25
+INTER_VIEW_PAUSE 97 120 seconds
+TIMING 97 CORRECT
+SOURCE_VIEW 98 original_page_id 323 actual_scroll_y 257460 native_dpr 1.25
+INTER_VIEW_PAUSE 98 120 seconds
+TIMING 98 CORRECT
+SOURCE_VIEW 99 original_page_id 327 actual_scroll_y 260592 native_dpr 1.25
+TIMING 99 CORRECT
+{
+  "status": "COMPLETE",
+  "attempted": 80,
+  "population_requested": 80,
+  "original_bank_size": 100,
+  "correct": 57,
+  "wrong": 20,
+  "unknown": 1,
+  "errors": 2,
+  "unlabelled": 0,
+  "metric": "End-to-end semantic code recovery against external labels; detector and timing errors are not separately identified without a local oracle",
+  "oracle_required": false,
+  "raw_csv_replayed": true,
+  "native_dpr": 1.25
+}
+{
+  "status": "COMPLETE",
+  "attempted": 80,
+  "population_requested": 80,
+  "original_bank_size": 100,
+  "correct": 57,
+  "wrong": 20,
+  "unknown": 1,
+  "errors": 2,
+  "unlabelled": 0,
+  "metric": "End-to-end semantic code recovery against external labels; detector and timing errors are not separately identified without a local oracle",
+  "oracle_required": false,
+  "raw_csv_replayed": true,
+  "native_dpr": 1.25,
+  "agreement_with_prior_svg_readout": 77,
+  "preflight_filter_semantic_correct": 74,
+  "preflight_filter_total": 100,
+  "inter_view_pause_seconds": 120,
+  "geometry": "reference_600x800_x640",
+  "perfect_run_equals": 74,
+  "comparison_scope": "Prior same-model SVG readout agreement (74/100 filter); semantic accuracy remains separate"
+}

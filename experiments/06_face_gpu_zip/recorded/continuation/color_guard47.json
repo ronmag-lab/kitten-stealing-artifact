@@ -1,0 +1,12 @@
+{
+  "source_exact": true,
+  "binary": true,
+  "complementary": true,
+  "decision": 0,
+  "accepted_oracle_decision": 0,
+  "head_mae": 0.0,
+  "head_max_error": 0,
+  "source_icc_present": false,
+  "source_reference": "Fresh privileged preflight, separate process from timing-only attack",
+  "passed": true
+}

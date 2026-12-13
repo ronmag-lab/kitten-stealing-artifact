@@ -1,0 +1,9 @@
+page_id,expected_word,expected_code,ref_code,ref_bits_lsb_first,ref_correct,top_word,top_margin,expected_word_margin
+0,mentioning,62,0,0000000,0,mentioning,-0.01612,-0.01612
+1,,0,0,0000000,1,blight,-0.11704,
+2,juvenile,46,46,0111010,1,juvenile,0.02155,0.02155
+3,implanted,32,0,0000000,0,implanted,-0.01622,-0.01622
+4,mollified,70,0,0000000,0,complacent,-0.01553,-0.15671
+5,mentioning,62,0,0000000,0,lessen,-0.03838,-0.05052
+6,childish,20,0,0000000,0,childish,-0.1488,-0.1488
+7,fortunately,52,0,0000000,0,fortunately,-0.14301,-0.14301

@@ -1,0 +1,25 @@
+{
+  "scope": "Original100 reference-geometry acquisition (600x800 noise rectangle at x640, 10s/color) matching the 272.2s reference; normal maximized window; frozen bank + strict decoder unchanged",
+  "geometry": "Reference: backdropProbe + noise filter x640 y0 w600 h800; delivered root TIMING_SETTINGS recorded as-is (probe 640/600/800, side_ms 10000, noise_passes 512)",
+  "runtime": "runtime_zero_padding (zero-padding fix); web index bakes sideMs 10000 / noisePasses 512 / stableFrames 7",
+  "correlation": {
+    "filter_gate_report": "74 CORRECT / 100 (filter_gate_original100)",
+    "cnn_sha256": "1cf5ee46e94ca167435ecb01104f2f13564ff101494329ef6eef57fd2534960d",
+    "note": "Timing bank byte-identical to the frozen filter that scored 74/100; prior_svg_code per view is that filter output; 74 semantic CORRECT == perfect timing run"
+  },
+  "first_completed_timing_must_be_valid_and_decodable": true,
+  "inter_view_pause_seconds": 120,
+  "inter_view_pause_scope": "Idle cooldown after each completed 7-bit view, user-requested; no browser held; per-page recipe/decoder/bank unchanged",
+  "stop_on_gpu_reset": true,
+  "frequent_failure_guard": {
+    "minimum_attempts": 10,
+    "failure_fraction": 0.4,
+    "metric": "Disagreement with prior SVG output or invalid timing; semantic filter mistakes already accepted by user"
+  },
+  "acquisition": "Imported timing_case and decoder; reference 600x800 noise geometry; no driver access during7CSV polling",
+  "full_canvas_10s_views_0_2": "timing_maximized_10s_original100_v3 (2000x2000 noise; different geometry; NOT merged)",
+  "wrapper_sha256": "1b9f2a5e19b49e904a270f95625550e61237d5a6d64fb6e8e9e4bd18650102cd",
+  "guarded_harness_sha256": "18cca015a3659424b5bae1fa2b224d68cabfe3a5118afe62b6f3397127b022cd",
+  "user_direction": "Use the working ~4.5-minute reference geometry; wait 2 minutes after each 7-bit view",
+  "labels_only_score_completed_downloads": true
+}

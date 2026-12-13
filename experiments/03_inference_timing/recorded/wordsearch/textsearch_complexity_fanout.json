@@ -1,0 +1,18 @@
+{
+  "label": "textsearch127_fanout_combined",
+  "filter": "combined_stripes_filter (fan-out: 127 shared word detectors -> 7 stripes)",
+  "filter_element_count": 1375,
+  "svg_nodes": 1383,
+  "filter_size_bytes": 706875,
+  "feConvolveMatrix": 339,
+  "primitives_by_type": {
+    "feBlend": 653,
+    "feColorMatrix": 135,
+    "feConvolveMatrix": 339,
+    "feMerge": 1,
+    "feMorphology": 35,
+    "feOffset": 212
+  },
+  "pixels_processed": 480000,
+  "note": "the deployed per-bit 7-filter payload was 3638 primitives / 2417976 bytes (see textsearch_complexity.json); this fan-out combined filter is what the timing arms actually run"
+}

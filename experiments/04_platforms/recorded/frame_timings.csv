@@ -1,0 +1,41 @@
+platform,origin,method,frame,classification_time_ms,source_report
+Linux Laptop,same-origin,canvas_render,0,522.8999999999942,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,same-origin,canvas_render,1,541.5,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,same-origin,canvas_render,2,539,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,same-origin,canvas_render,3,537.1999999999971,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,same-origin,canvas_render,4,544.4000000000087,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,same-origin,canvas_render,5,526.3999999999942,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,same-origin,canvas_render,6,527.4999999999854,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,same-origin,canvas_render,7,520.8999999999942,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,same-origin,canvas_render,8,509.70000000001164,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,same-origin,canvas_render,9,514.3999999999942,svgcnn_sop_20260821T131932Z_c20c268f.json
+Linux Laptop,cross-origin,raf_inference_end,0,1485.8,svgcnn_xo_20260821T132207Z_12467bf5.json
+Linux Laptop,cross-origin,raf_inference_end,1,1669.4,svgcnn_xo_20260821T132207Z_12467bf5.json
+Linux Laptop,cross-origin,raf_inference_end,2,1819.3,svgcnn_xo_20260821T132207Z_12467bf5.json
+Linux Laptop,cross-origin,raf_inference_end,3,5856.3,svgcnn_xo_20260821T132207Z_12467bf5.json
+Linux Laptop,cross-origin,raf_inference_end,4,1786,svgcnn_xo_20260821T132207Z_12467bf5.json
+Linux Laptop,cross-origin,raf_inference_end,5,1786,svgcnn_xo_20260821T132207Z_12467bf5.json
+Linux Laptop,cross-origin,raf_inference_end,6,1819.3,svgcnn_xo_20260821T132207Z_12467bf5.json
+Linux Laptop,cross-origin,raf_inference_end,7,1836,svgcnn_xo_20260821T132207Z_12467bf5.json
+Linux Laptop,cross-origin,raf_inference_end,8,1836,svgcnn_xo_20260821T132207Z_12467bf5.json
+Linux Laptop,cross-origin,raf_inference_end,9,1819.4,svgcnn_xo_20260821T132207Z_12467bf5.json
+Windows Laptop 2,same-origin,canvas_render,0,911.6999999955297,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,same-origin,canvas_render,1,848.8000000044703,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,same-origin,canvas_render,2,849,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,same-origin,canvas_render,3,837.6000000014901,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,same-origin,canvas_render,4,842.9000000059605,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,same-origin,canvas_render,5,879,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,same-origin,canvas_render,6,832.6000000014901,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,same-origin,canvas_render,7,889.3999999985099,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,same-origin,canvas_render,8,605.5,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,same-origin,canvas_render,9,885.8999999985099,svgcnn_sop_20260820T140959Z_555db84d.json
+Windows Laptop 2,cross-origin,raf_inference_end,0,4899.5,svgcnn_xo_20260820T141246Z_91d8bffc.json
+Windows Laptop 2,cross-origin,raf_inference_end,1,2999.9,svgcnn_xo_20260820T141246Z_91d8bffc.json
+Windows Laptop 2,cross-origin,raf_inference_end,2,2649.9,svgcnn_xo_20260820T141246Z_91d8bffc.json
+Windows Laptop 2,cross-origin,raf_inference_end,3,2516.6,svgcnn_xo_20260820T141246Z_91d8bffc.json
+Windows Laptop 2,cross-origin,raf_inference_end,4,3216.6,svgcnn_xo_20260820T141246Z_91d8bffc.json
+Windows Laptop 2,cross-origin,raf_inference_end,5,3216.4,svgcnn_xo_20260820T141246Z_91d8bffc.json
+Windows Laptop 2,cross-origin,raf_inference_end,6,3033.2,svgcnn_xo_20260820T141246Z_91d8bffc.json
+Windows Laptop 2,cross-origin,raf_inference_end,7,3249.7,svgcnn_xo_20260820T141246Z_91d8bffc.json
+Windows Laptop 2,cross-origin,raf_inference_end,8,3183.3,svgcnn_xo_20260820T141246Z_91d8bffc.json
+Windows Laptop 2,cross-origin,raf_inference_end,9,3033.7,svgcnn_xo_20260820T141246Z_91d8bffc.json

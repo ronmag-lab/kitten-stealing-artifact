@@ -1,0 +1,40 @@
+run 1 index 0 decision 1 binary True historical 1 int8 1
+{
+  "reference": "int8",
+  "indices": [
+    0
+  ],
+  "repeats": 1,
+  "full_population": false,
+  "acceptance": true,
+  "manifest_sha256": "3121fdfd94ccc9db89c6acebdf2600110544805e566b636ba32cdf4d3df316e7",
+  "validator_sha256": "d1a603dc59653fc10b6fcd7a15886385e554f19f3853da0223f175613589ebe1",
+  "baseline_sha256": "dc9e3a799e9d71de8d43e358826a4279bb313be0b0d1a1dcfdcd4fff4666e0b5",
+  "invocation": [
+    "/home/gm/Desktop/face_binary_candidate/timing159/validate_fullscreen_ui.py",
+    "--out",
+    "/home/gm/Desktop/face_binary_candidate/results/timing159_full_display_20261107_154755_312201/preflight0",
+    "--indices",
+    "0",
+    "--reference",
+    "int8",
+    "--chrome-major",
+    "159",
+    "--chrome",
+    "/home/gm/Desktop/face_binary_candidate/browser159/chrome-linux64/chrome",
+    "--driver",
+    "/home/gm/Desktop/face_binary_candidate/browser159/chromedriver-linux64/chromedriver",
+    "--baseline",
+    "/home/gm/Desktop/face_linux_diagnosis/results/wayland_off151_all100/report.json"
+  ],
+  "os": "Linux-7.0.0-31-generic-x86_64-with-glibc2.43",
+  "session": {
+    "XDG_SESSION_TYPE": "wayland",
+    "DISPLAY": ":0",
+    "WAYLAND_DISPLAY": "wayland-0"
+  },
+  "additional_flag": null,
+  "repeat_decisions_equal": true,
+  "full_population_validated": false,
+  "full_population_repeat_validated": false
+}

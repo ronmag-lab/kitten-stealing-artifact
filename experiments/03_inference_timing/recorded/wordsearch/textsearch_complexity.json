@@ -1,0 +1,34 @@
+{
+  "label": "textsearch127",
+  "n_bit_filters": 7,
+  "filter_element_count": 3638,
+  "filter_size_bytes": 2417976,
+  "svg_nodes": 3645,
+  "primitives_by_type": {
+    "feBlend": 1201,
+    "feColorMatrix": 462,
+    "feConvolveMatrix": 1208,
+    "feMorphology": 7,
+    "feOffset": 760
+  },
+  "per_bit_primitives": [
+    530,
+    518,
+    506,
+    524,
+    524,
+    521,
+    515
+  ],
+  "per_bit_bytes": [
+    352267,
+    344306,
+    336615,
+    348176,
+    348076,
+    346211,
+    342319
+  ],
+  "pixels_processed": 480000,
+  "pixels_processed_note": "target page area, once; classification takes 7 passes over it"
+}

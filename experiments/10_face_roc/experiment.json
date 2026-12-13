@@ -1,0 +1,11 @@
+{
+  "id": "10_face_roc",
+  "title": "Face ROC and operating points",
+  "paper": "CR-26",
+  "inputs": "Joined FP32/INT8/SVG scores and ground truth for the same enrolled-identity population.",
+  "environment": "Python 3.11 standard library for replay. Plotting is optional.",
+  "expected": "1000 genuine and99000 impostor comparisons; empirical AUC/achieved FPR with ties; no new independent calibration split.",
+  "replay_kind": "roc",
+  "replay_scripts": [],
+  "live": {}
+}

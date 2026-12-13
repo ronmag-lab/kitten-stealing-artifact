@@ -1,0 +1,6 @@
+case_020 in THIS directory is the INTERRUPTED attempt for view 20, from when the
+acquisition was paused after 20 completed views. It has no report.json / no
+completed 7-bit result and is retained only for provenance.
+
+The COMPLETED, valid view 20 is in ../views_020-099/case_020/ and is the one used
+in COMBINED_100_LEDGER.json / COMBINED_100_SUMMARY.json.

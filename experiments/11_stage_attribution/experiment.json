@@ -1,0 +1,11 @@
+{
+  "id": "11_stage_attribution",
+  "title": "Four-stage matched accuracy transitions and Sankey",
+  "paper": "Author Response RevB / CR-20",
+  "inputs": "Archived decisions for 400 matched cases.",
+  "environment": "Offline NumPy/matplotlib.",
+  "expected": "FP32 -> INT8 -> filter -> readout. Intel filter stays unobserved; text neural stages are inapplicable; unknowns/failures remain.",
+  "replay_kind": "stages",
+  "replay_scripts": [],
+  "live": {}
+}

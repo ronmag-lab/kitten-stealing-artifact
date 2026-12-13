@@ -1,0 +1,24 @@
+{
+  "view": 0,
+  "side_ms": 10000,
+  "settle_ms": 500,
+  "noise_passes": 512,
+  "plain_iframe": true,
+  "cached_amplifier": true,
+  "stable_frames": 7,
+  "browser_cpus": 0,
+  "scope": "Diagnostic candidate; not a sealed release or population accuracy result",
+  "amplifier_mode": "face",
+  "complete_pulses": true,
+  "flip_settle_ms": 1000,
+  "temperature_policy": "log only; no cutoff or cooldown, explicitly requested by user",
+  "warmup_pulses_per_block": 2,
+  "probe_device_px": {
+    "x": 640,
+    "width": 600,
+    "height": 800
+  },
+  "amplifier_placement": "parent page; original detector in 600x800-device-pixel frame",
+  "noise_application": "snapshot-backdrop",
+  "automatic_parent_amplifier": true
+}

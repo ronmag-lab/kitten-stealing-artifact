@@ -1,0 +1,74 @@
+{
+  "status": "COMPLETE",
+  "population": "original100 semantic-labelled views (77 positive target words across 66 distinct words, 23 no-target)",
+  "total_views": 100,
+  "correct": 72,
+  "wrong": 25,
+  "unknown": 1,
+  "error": 2,
+  "correct_fraction": 0.72,
+  "status_definitions": {
+    "CORRECT": "7-bit code decoded and equals the external semantic label",
+    "WRONG": "7-bit code decoded cleanly but not equal to the label",
+    "UNKNOWN": "all 7 CSVs acquired but at least one bit undecodable (ambiguous timing margin)",
+    "ERROR": "attempt aborted before measurement (e.g. page readiness timeout); 0 CSVs; retained in denominator"
+  },
+  "agreement_with_prior_svg_readout_views_20_99": 77,
+  "error_indices": [
+    30,
+    56
+  ],
+  "unknown_indices": [
+    76
+  ],
+  "wrong_indices": [
+    0,
+    4,
+    6,
+    15,
+    18,
+    23,
+    24,
+    32,
+    40,
+    41,
+    42,
+    45,
+    51,
+    52,
+    58,
+    66,
+    71,
+    77,
+    78,
+    79,
+    84,
+    85,
+    90,
+    91,
+    95
+  ],
+  "acquisition": {
+    "geometry": "reference_600x800_x640",
+    "side_ms_per_color": 10000,
+    "noise_passes": 512,
+    "stable_frames": 7,
+    "inter_view_pause_seconds": 120,
+    "native_dpr": 1.25,
+    "fresh_browser_per_view": true,
+    "all_seven_bits_one_page": true,
+    "driver_access_during_acquisition": "none (filesystem polling only)"
+  },
+  "model": {
+    "font_family": "Liberation Serif",
+    "font_sha256": "350f4ffd773cae53560c63dca3d89a5070595614fde12f772bf43feb63d81064",
+    "font_size_px": 16
+  },
+  "metric": "End-to-end semantic code recovery against external labels; detector and timing-decoder errors are not separately attributed without a local oracle.",
+  "caveats": [
+    "First attempts only; no retries. Failures (ERROR/UNKNOWN/WRONG) retained in the denominator.",
+    "Labels never entered the timing page, detector, pulse generator or decoder; used only for pre-acquisition positioning and post-hoc scoring.",
+    "Windows reference evidence (code/reference/) is partial and is not a Linux result.",
+    "No claim of universal-DPR robustness; acquisition fixed at native DPR 1.25."
+  ]
+}

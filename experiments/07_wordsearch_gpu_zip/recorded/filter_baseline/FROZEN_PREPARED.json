@@ -1,0 +1,42 @@
+{
+  "status": "ZERO_PADDING_FIXED_NEW_FONT_BANK_RENDERING_UNVERIFIED",
+  "font_profile": {
+    "family": "Liberation Serif",
+    "sha256": "350f4ffd773cae53560c63dca3d89a5070595614fde12f772bf43feb63d81064",
+    "font_size_px": 16
+  },
+  "diagnosis_sha256": "f498854cc758ba771f5d47183aecda86cb48b1d4273412a71d72521fa6f0562a",
+  "specs_sha256": "660eb23ba7f33a7950227d8dac035b6672cf11f0d1f540f569bcc98791667c76",
+  "thresholds_sha256": "cd4ec9ba383b2eaeda5e900a451298724a3847e249c0fbdfec69089ba4db6057",
+  "cnn_sha256": "1cf5ee46e94ca167435ecb01104f2f13564ff101494329ef6eef57fd2534960d",
+  "original_calibration_failures": [
+    "acquisition",
+    "downwards",
+    "compact",
+    "achieve",
+    "elevating",
+    "annoyance",
+    "resounded",
+    "compound",
+    "comical",
+    "complacent",
+    "consort",
+    "conductors"
+  ],
+  "synthetic_overlap_words": [
+    "downwards",
+    "compact",
+    "annoyance",
+    "resounded",
+    "compound",
+    "comical",
+    "complacent",
+    "consort",
+    "conductors"
+  ],
+  "all127_classes_present": true,
+  "oracle_required": false,
+  "original_failures_relabelled_as_pass": false,
+  "compiler_adaptation_sha256": "ab8d6ab8913677db7f3c07db9791077b32885b601419e0d35477f3612384c298",
+  "detector_implementation_fix_sha256": "5e6d1782ab941e98d58641a16084a93988ddbf27bcf04f2a6ab4728bcb1c2d5c"
+}

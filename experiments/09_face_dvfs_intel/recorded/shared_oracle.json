@@ -1,0 +1,917 @@
+{
+  "kind": "reused_cross_device_oracle_reference",
+  "destination": "intel",
+  "source_study": "GPU.zip Face, AMD/Linux, Chrome 159",
+  "observed_on_destination": false,
+  "interpretation": "Author-authorized deterministic model reference; not a measured destination filter stage. Graph variants and rendering environments may differ.",
+  "source_validation": "experiments/06_face_gpu_zip/recorded/oracle/validation.json",
+  "source_validation_sha256": "f11da17c0ca3c0aacf0d85861010b7206671caa62fb3e8dd3fc545f1d4b5b951",
+  "manifest_sha256": {
+    "experiments/06_face_gpu_zip/source/bundle/manifest.json": "3121fdfd94ccc9db89c6acebdf2600110544805e566b636ba32cdf4d3df316e7",
+    "experiments/09_face_dvfs_intel/source/manifest.json": "3121fdfd94ccc9db89c6acebdf2600110544805e566b636ba32cdf4d3df316e7"
+  },
+  "correct": 88,
+  "total": 100,
+  "cases": [
+    {
+      "index": 0,
+      "scenario_id": "genuine_013",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "245e3fd7ea5a95afa4be781ff2b84ce37d50246327598ccd0ede1c4cadd7f618",
+      "source_graph_sha256": "757a11d4db20a7c9f17eb2906cdc2a53d8a7898d05c59f603adf82c87aeeacc6",
+      "destination_graph_sha256": "98b2104183e59204d6b28d93d671f4ec350e337472680be56bc1c27ad9d94737"
+    },
+    {
+      "index": 1,
+      "scenario_id": "genuine_080",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "4b7fe72b76519a223c773f2ed3991812549adfd2242bc30c38881dc3af2641b5",
+      "source_graph_sha256": "9d9674ea81ca7b946cb0146cbcd36ef23d7975eb3d5fc84aeb625f9a347e55c9",
+      "destination_graph_sha256": "b242b5f18e9949a056db0c7490f0ac7aa464c8ef043acd392c43edaea19b5912"
+    },
+    {
+      "index": 2,
+      "scenario_id": "genuine_015",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "0985df3bbe7c9507d78dc27261ecd66f1d2a23e27ab17e141122d6e99c998cfb",
+      "source_graph_sha256": "02dc7e82756f32a6d52a13fcf8596b8d17abb813866036f3234ac552a4a71b22",
+      "destination_graph_sha256": "605fbe078cf58a2cb485af8747261813fb7181c03f8b27ab327e61f3bca2b142"
+    },
+    {
+      "index": 3,
+      "scenario_id": "genuine_008",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "e84bedb963a075fd72a9ac5103982d3a0cc117dbfb4f1b95c474d7add02c8a6d",
+      "source_graph_sha256": "9673e520c6a68ec45f2e3064143cc897c6eade298d6c60e6ea47819cdc6fb374",
+      "destination_graph_sha256": "3762b58faba3c595919f48c9810b30945cd42b7fa7494ed5e183489b52048c09"
+    },
+    {
+      "index": 4,
+      "scenario_id": "impostor_000",
+      "truth": 0,
+      "reference_decision": 1,
+      "probe_sha256": "ffaa03bff1187a270f5072c6025a4ed5c862e48a3061175caba9919e5c4ad5e8",
+      "source_graph_sha256": "103eaaa6f2ade14142078f1e51ec88cdb7d4d517816685ef186602f192daafb5",
+      "destination_graph_sha256": "908291a7d9f5e5cf52120c9b8d37dc85c16e06f5d320276b9f9d5bf77ebaaa30"
+    },
+    {
+      "index": 5,
+      "scenario_id": "genuine_071",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "01cd1a846f08e63575cc14bddfbde4e8f88368c76b8b83b72fc5aa06607c9a40",
+      "source_graph_sha256": "01bf7267faecb5da21d605a45a95686e76de444ebd9fed92337d0aa770b3cbdc",
+      "destination_graph_sha256": "bf78c84d432bafc6dc40a4e176fbc29f887737832ee7c1b5f5baab46ea4d81ee"
+    },
+    {
+      "index": 6,
+      "scenario_id": "genuine_089",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "383f7b425d2217e8cf6049aa0701bc028bf962a167002fe88153b8b2ca133a7c",
+      "source_graph_sha256": "89c7eb72d20b27d1edc9f1d3c882f56a53f75f2786d02b6a1f8b9d2dcbfe16ad",
+      "destination_graph_sha256": "cf0d005a941946c4847dfcac5299e6b8ba47318b7b0bc7a9abc1239972a16507"
+    },
+    {
+      "index": 7,
+      "scenario_id": "genuine_063",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "caf4e63b1eb563dd4b9da1fb32ddfac435bb4e29c697f719099539128c9c1263",
+      "source_graph_sha256": "a9e68abd02d614eada07fdd7d9f444ce52df9bd3e1f2e039a5b6160f8a714e40",
+      "destination_graph_sha256": "fc99aea21e04c15f4a1387157aa3d2ae90a53d94fa977b71bfeae9c044f41bdb"
+    },
+    {
+      "index": 8,
+      "scenario_id": "genuine_033",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "05374d76e11b81652e7297c75ca08f34b16901d315069633f9101ceb466a6f9e",
+      "source_graph_sha256": "6ff3a5b0cc39cd4a0f80a9670d879c107176807fd16caa0a0c02ac61e6a87c2b",
+      "destination_graph_sha256": "0fb691ef5b431f656dd55b8e981e13a7810f2f3da79eed67593f54c47bea1fe2"
+    },
+    {
+      "index": 9,
+      "scenario_id": "impostor_074",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "2a8c7f417042eefbeca71b0536e55a9dec102665aea46f9b7527960d9d481c58",
+      "source_graph_sha256": "1d22da395893f7117a76f19e3ef08b8b447b6a6be5444556e32ef19c66f805cc",
+      "destination_graph_sha256": "4d0084db0bfacbaf8ff56718b5e56a6d11823eb35f3f038b1c74c30dcaa9dc1c"
+    },
+    {
+      "index": 10,
+      "scenario_id": "genuine_007",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "b92657895eb3d3b04c06e7a7401b216aa3808a5d14c65a01e8d055610782397e",
+      "source_graph_sha256": "490673c2b1e5f326fc946173891b63fce491ac52dffd58a2257048e19f9afac7",
+      "destination_graph_sha256": "43bc4ecdbdfef76e6acdbefcb0c37da6cb46432b5cbb8c84cdb1cd6397fe1abe"
+    },
+    {
+      "index": 11,
+      "scenario_id": "impostor_016",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "a7c4986a0e872181ba310f929e9913fc307638c14fb284a36deda4f463336595",
+      "source_graph_sha256": "b0c0ee88374737ca3f77ece6030765640b3440148606273b991b6730c7755c80",
+      "destination_graph_sha256": "de836d4ff243f4417decfba1d1e4cea9526015e6de3d15433213bda5eda8e2a6"
+    },
+    {
+      "index": 12,
+      "scenario_id": "genuine_058",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "81f2d167f943d0501093c3cfaa3c5486b2d8c474f9e559287ad11e50dfbdbe82",
+      "source_graph_sha256": "adb52f163aa1debf1108acbc4c799498e5b5d169fe38efb6503219b0abdf0f4c",
+      "destination_graph_sha256": "c9e447355e24bf59d58a6362e24013468eb0647af75dca863176126df854bc9a"
+    },
+    {
+      "index": 13,
+      "scenario_id": "genuine_059",
+      "truth": 1,
+      "reference_decision": 0,
+      "probe_sha256": "0f55729be3331cd5edbe25848097c33f483c370594a608ed6f872d36fc954853",
+      "source_graph_sha256": "9878d628722f12e5bd6c6498d8fc5ee5d765e0e6306b0f26928c08440008f5a8",
+      "destination_graph_sha256": "4f571d2e210c327e88cedb76130aa041d6adbe4861550b7c9f57509a2d36a3b1"
+    },
+    {
+      "index": 14,
+      "scenario_id": "genuine_060",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "952f2c4125475cbd229d3bb578a74e0f539cfb08aa99671ebee93c539debc5e3",
+      "source_graph_sha256": "464329cb19e9b97d5001aad6cf54aaabae0726b468124e58d2d658c6eaf588e8",
+      "destination_graph_sha256": "028c68b4854b9c6a73fb0ffcf88affb0c3427a7a7aaa0c2ae1bc1b293076f058"
+    },
+    {
+      "index": 15,
+      "scenario_id": "genuine_077",
+      "truth": 1,
+      "reference_decision": 0,
+      "probe_sha256": "fd38e9853b9c9d7daab3e428973dbd2d5ce97a35c6dafbf47d84546492fe99ba",
+      "source_graph_sha256": "36c230372664ff3e054efe74d00df182e34ea5136f81972b9f576725ca70f57b",
+      "destination_graph_sha256": "01bd19cc8245c04bce5f3328f97738896034e8a89841f55a83de986058e0c185"
+    },
+    {
+      "index": 16,
+      "scenario_id": "impostor_050",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "417daf63137cc6d38f4e07678480cd5e0293194ed364ecb12066e911f71d3f36",
+      "source_graph_sha256": "11a237c52815de415561ba061a1e385fade73458198b549ff56fb235822cc473",
+      "destination_graph_sha256": "c5ef8a2ef7c74b8088df37b02fd3212e0215a2ce179b2d9e2e89ff95d03fc414"
+    },
+    {
+      "index": 17,
+      "scenario_id": "impostor_065",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "1ae59b5c36ee98ff3d9daaec6664592ffab77f97b922cd00a550950f39fe7549",
+      "source_graph_sha256": "86499b8ffd6e5d89e6646a60d1360d7a512ce3145ffc4509bffa067c28562d52",
+      "destination_graph_sha256": "3554b625671d96675eb1cd0a91101707ffd9fb46a2099900554f5f2e5323bcc2"
+    },
+    {
+      "index": 18,
+      "scenario_id": "genuine_092",
+      "truth": 1,
+      "reference_decision": 0,
+      "probe_sha256": "ef931c98c1ebdebd96869fa57b707e0b1787b5181ccbd3e05e3bacafd0484b64",
+      "source_graph_sha256": "7a4d2cff147d8c481398a5b31bd3d900c719aa2b392e0dbda1d37fcc1f504d88",
+      "destination_graph_sha256": "5b66486897e478368efe8bc011c0aaaa2fe835682e067e28ee60301a1dc8d7d5"
+    },
+    {
+      "index": 19,
+      "scenario_id": "genuine_078",
+      "truth": 1,
+      "reference_decision": 0,
+      "probe_sha256": "261b98061e63368dcec8b16fa6bb3f278cf046799029fd0b040f80edf8905a7c",
+      "source_graph_sha256": "f0986815b5da5dc3af322e0c8e86e692b07875c43f6ad70ea85ba359f65b97c0",
+      "destination_graph_sha256": "12837110104460d0da31519a8159d3e98b40a51d921cee41296daf53e2a73599"
+    },
+    {
+      "index": 20,
+      "scenario_id": "genuine_024",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "5582f153fe0b4afa415687a2020e21b97e52dda3520b440d1a468d3dd04620d9",
+      "source_graph_sha256": "4acf2834f436b51a1190171ee1d4d82e6e50237f79b1b191b5de07d2b7328046",
+      "destination_graph_sha256": "a7e3f9eb9a4e961b26c7c5866d2e227f5549bbb09e723192773a84d97666bbe3"
+    },
+    {
+      "index": 21,
+      "scenario_id": "genuine_032",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "dbd8c25a2ee772d079fe1c5752d4b8558c40de2f2863ae68d7eb5b09b360045c",
+      "source_graph_sha256": "c454eb781d8afe92542db41ce80d398f0b559387b39b1a5601b81abb77c895fd",
+      "destination_graph_sha256": "4ee5202adefee6dd4ad8d2e5c56c33818728b2c5d51ad390d038d6720144c5b2"
+    },
+    {
+      "index": 22,
+      "scenario_id": "genuine_012",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "ddd8d9fdd58d60dc55aca8f8163e6b55196ec63b2933a5f950a4df7719413dd1",
+      "source_graph_sha256": "8164548c57938e7e3ab463966c3197d02819f0361feb55dbad3e2d180050aeaa",
+      "destination_graph_sha256": "89f32b22348db285333a7479bceb4a8fd5d462e47a059edf4de583d961bbe1d0"
+    },
+    {
+      "index": 23,
+      "scenario_id": "impostor_052",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "764feb890f80f3efbd41f033142f5471cb745a4d8c4c59d26f5c8bd4b0841303",
+      "source_graph_sha256": "c52f241050df453270db783fe3ba3655f75a092cb783b1590814d5a5c2bfd899",
+      "destination_graph_sha256": "9f5632f710ddf0ea1bd10c6a0c9f1a33893fb1ae6c0ab73c1377f81447b96850"
+    },
+    {
+      "index": 24,
+      "scenario_id": "impostor_045",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "2a0bd1f8835e8eebb93cf39fca4985bf796fdd07fdabbb7b58e23e01ccd61a1e",
+      "source_graph_sha256": "1b264540ec0f7b4360f46327322303f8cbac838792853f391ab13c1245ad9e4a",
+      "destination_graph_sha256": "a5f738dbb743e98b4778d93e444a8daf4f2e5b1a0a4a2582f2624ccda591fe87"
+    },
+    {
+      "index": 25,
+      "scenario_id": "genuine_081",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "9950bc9801672ce1a7d8488b094151f35d86f0806c8ce7b60f836148fdb4f3f1",
+      "source_graph_sha256": "83cc4915ea52024cbbc753ebebf2d8bcf1f66d26ffb242443ab2a581a19bce7b",
+      "destination_graph_sha256": "89209baf11292b9b438d1e5a037b271df171d03b13b8ce5e6b47261cc9c1e625"
+    },
+    {
+      "index": 26,
+      "scenario_id": "impostor_087",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "72990cbd0962f64c8916fd8d4b54b2588563454a8bdbedc11775115472af56f5",
+      "source_graph_sha256": "76a03098a37345f8edeed3c283f002df30618064d1dc859aeaa47ff026e3e9ed",
+      "destination_graph_sha256": "c8e1600cd37c35105eed7a989156ad3b09e0069416e542990b7eca0ac8ad0f70"
+    },
+    {
+      "index": 27,
+      "scenario_id": "genuine_088",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "a4b58cfe9d3bfb35b53934677006f2d4f7303a1bab7a86caa89ced837222ac9c",
+      "source_graph_sha256": "6b9625fbaa6b4a0ad18bbe0d616de31d3474b71ce8fad58f97b3f99cbc1937eb",
+      "destination_graph_sha256": "bd6eb3235ca618c3e4efc2c3082bacad514a01f1d7164a537fb2b76c6b6728c4"
+    },
+    {
+      "index": 28,
+      "scenario_id": "impostor_099",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "f1cef38b4238ce16cf67e3978c7551d6224cd59372c1ff99f44c294ea9cb8ff7",
+      "source_graph_sha256": "6a25eaf89f990039fb07d27971f8596a6c70622174b0f014e5e8e4a6df475c0e",
+      "destination_graph_sha256": "040a2ba5e4cc3345dc428873651a406b508f22a52634bd9867914e0769404e40"
+    },
+    {
+      "index": 29,
+      "scenario_id": "impostor_097",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "dec0276c640ee473041165b4e45562d0763a63f7a13991201d26894676400a8b",
+      "source_graph_sha256": "8294e9c88a02b7ad308effda48c8bd82cb3907805a4bbd2f9ccb48857477f17a",
+      "destination_graph_sha256": "c9f290a841413a5dbdb536b91c40efae55353d7e636a763aeeae9d842045576d"
+    },
+    {
+      "index": 30,
+      "scenario_id": "impostor_005",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "13cbb97fc4d26bfe9c3197b58caf86f86d42fa30063e3cef5b47e1bb220041ba",
+      "source_graph_sha256": "8e3b03849f97129862a2298551eeec128c85a5365511dfda5766dd716678df64",
+      "destination_graph_sha256": "2f24edecaaba923232d1d2633373ca4dc45ab5b89d3fe818bfc57914567a5ba8"
+    },
+    {
+      "index": 31,
+      "scenario_id": "impostor_079",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "e1b332819e0ccfedb6dff6ceff1935ae267091b86cfbab92c0e4961cf0e738d7",
+      "source_graph_sha256": "0a759fbb051fd224193366221a1305e11862374b6bfc5a8fe6983f08dc872679",
+      "destination_graph_sha256": "02fc2934e026921bf21790ddcaed4814b0f4deef0355dd002e45e95a38891599"
+    },
+    {
+      "index": 32,
+      "scenario_id": "impostor_044",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "75d482e452b4bb625739bc01e4844c81c843dc2da11ebb48ebdd8e91f037643c",
+      "source_graph_sha256": "4774420a22a4405c6b9cc4f037784cd529c9d6e5be00bf60b3ed3d3d5647827f",
+      "destination_graph_sha256": "0324bb7f2c89bc4baf402b6a610edabeb5de0bb41797026cb104ff36ab6ddc39"
+    },
+    {
+      "index": 33,
+      "scenario_id": "genuine_057",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "5d21e8162026d0cca902336dbfb563aa7369cccbf6d1333610f2a1802bb7eeb5",
+      "source_graph_sha256": "172f5f17ec706aa9b23f9369438506112474804ead4cd600b41773ec560e254d",
+      "destination_graph_sha256": "63d7fc4f8eccc448b9c93402a370defc149e92560d26db8461abd774ed3ad5cc"
+    },
+    {
+      "index": 34,
+      "scenario_id": "impostor_098",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "1b28e838b458ee4eadd8650901b068466a9c69b3560903de8ede71458b5372a2",
+      "source_graph_sha256": "82b37d22060b36920553eb07a8427c136228b18d16c6faaee022fdebd3f47822",
+      "destination_graph_sha256": "ed3b96e8b2a46b32e369c4f10341d48dc9b2a8d63a31e73f0c4bdf55f2957346"
+    },
+    {
+      "index": 35,
+      "scenario_id": "impostor_083",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "7a06c61446e13f9ce844941c3052d4098af505b489164940246bc7bdfa4c83da",
+      "source_graph_sha256": "9c7bb171b04df8c640adfc6504927fa6e9ad9fecbee4bc3b59f33b24e7b937c7",
+      "destination_graph_sha256": "c4d857d05bdc70716e483c054a5e1b77858fb48bbaa59455e3af7ada938e2f35"
+    },
+    {
+      "index": 36,
+      "scenario_id": "impostor_014",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "5aa95dab59015567309a93ade0d087f522dcb1d7804db885bb4f6565abcc5306",
+      "source_graph_sha256": "124d3d2d5d9ab6fc143c15d822ae1cd0c1c04b85f1fdc406d6bfdf774578118e",
+      "destination_graph_sha256": "9ee3d82637b1688b8976f3e52b97743017a032e0a80369efba3cc40b8b88ad26"
+    },
+    {
+      "index": 37,
+      "scenario_id": "genuine_022",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "414aae311aee1e3675c738253c4322c504f0b092d31b4a8b2724e00710ddfc3d",
+      "source_graph_sha256": "6d6878aa94b15dfaa8e91121c96355737be1cb1449ffa649a61a6ccfc6632629",
+      "destination_graph_sha256": "5c88e3132336a22e0abc293e936cfc9f8047e891b8721f688d44213597ba6c56"
+    },
+    {
+      "index": 38,
+      "scenario_id": "impostor_049",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "b6c45021a563e0b45376cf372ec424dc6c504eaee8fda0fb92c120db28a3e6f8",
+      "source_graph_sha256": "34b0b3d31461f3ee0f135a17ecff736023cfb709f8efe63ded888f94dbc57ffb",
+      "destination_graph_sha256": "e35dd22d5cc562057a594b8e34e7b0cca854f131979d841fbbc259ae7352ca8a"
+    },
+    {
+      "index": 39,
+      "scenario_id": "impostor_070",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "e9712ecd45670e99cc58f3600815426b4ff37ab05399bddc395200affeba98d9",
+      "source_graph_sha256": "467ab3cc00c64a20c42f580f705c7d9756df11e03e4effbc69f3fcddff41ffc9",
+      "destination_graph_sha256": "dd465beb17cb8de61c3b7853959554441826d813bff4214f13c0efd993433c87"
+    },
+    {
+      "index": 40,
+      "scenario_id": "genuine_069",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "74409ebf9772e50a7aa3f9572a8ead1654374cd8f55940b63985d9a4f61a28da",
+      "source_graph_sha256": "f163d7b4c18c497e21e32778d7aa159576974d6dda855320415953de60140124",
+      "destination_graph_sha256": "723cf817e3de0daa7d12cb67bb716ea74666b63949941c6dd4b0cc50e90a488d"
+    },
+    {
+      "index": 41,
+      "scenario_id": "impostor_059",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "0acf2484974250e7fcc7faac6238e362fbbc87daeb8bb7e0e8ba0636d383e903",
+      "source_graph_sha256": "25f00452940f8bbdeae131f855455646b72916b25ce217160968fc7242300228",
+      "destination_graph_sha256": "0c0a4312af9915823cf745a99c79522ec86f9e5adc1db1693e4146d21d2e0276"
+    },
+    {
+      "index": 42,
+      "scenario_id": "genuine_016",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "091af2b99bbd4609ce8a4c642b3acef821d5220475d75ef6aac1e91078bf1549",
+      "source_graph_sha256": "e5a10cae19580539ac401477d794700fa93d2f4999827c5ee2b854d8d4d7df78",
+      "destination_graph_sha256": "b81a640e0f89bcbe297ffa917abe730227caf05f6cbefeb91b899e2accb00d99"
+    },
+    {
+      "index": 43,
+      "scenario_id": "impostor_015",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "7308940f702b91931329912a0fc381b12a7d4ef2f53c5bcc41dec6c5c8c196f0",
+      "source_graph_sha256": "e7980f84d4b878e7e05fcb5ff501e6e4681cc8e07453186bc1bcfcdf03e6e117",
+      "destination_graph_sha256": "d47e1e6a4cc09e2117cba9b41b9fe151935e716184ab4c3a59bb9a44cb84b34c"
+    },
+    {
+      "index": 44,
+      "scenario_id": "genuine_045",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "54abf61c40175a30807ba00a5fcd164f6866a519a0ff16af990f41721d762b77",
+      "source_graph_sha256": "b903d11bcfcc6b1f7510f04f59641f4343513c40207b52ce58c0867391bb4024",
+      "destination_graph_sha256": "541b39aa3be7dd40204ba1ba44046714476cb0c8d412f6633990162449b2236a"
+    },
+    {
+      "index": 45,
+      "scenario_id": "genuine_038",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "b7a51f3e2eb230246c19d95c75229d016a576f26deea61d50dc9db6702d90502",
+      "source_graph_sha256": "84da1fd391106ccbde238f91767fbf27da9ef2004ea4056ce79125c15a11abb9",
+      "destination_graph_sha256": "38ccbda6604f8bbaf6e336eae062d401ddba676713565c9cc2973d7c6b0f627b"
+    },
+    {
+      "index": 46,
+      "scenario_id": "genuine_019",
+      "truth": 1,
+      "reference_decision": 0,
+      "probe_sha256": "b9ccf0ce90b7a30c584342a8bb9a3b7ec49ff6dbe87233a1691c31d9f26cf2fa",
+      "source_graph_sha256": "678ed4acccace9e511bd867787916e28d4cdcdec393d63e8705b7e8c89efb8bc",
+      "destination_graph_sha256": "99414b3ea07cec1a521c36039a6c38599da6e8a7cb918b882ecc43e2f186b780"
+    },
+    {
+      "index": 47,
+      "scenario_id": "impostor_003",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "61cbdd22796a90db15014fdcc7fba1f454c7b374dfcd6183af9d05259d95110c",
+      "source_graph_sha256": "0ccb75701b5e34243b258610b9a312efa261da65e86ef7ff1bd8585cf9164fe9",
+      "destination_graph_sha256": "21acc8e801a641ae5b9e37b44f69c4b051e53bbea8268790ae732017958fca40"
+    },
+    {
+      "index": 48,
+      "scenario_id": "genuine_086",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "6721ce41eada7bf50ee4d26f730d2f36e37ae442f5d185c1a9db5cff96e64784",
+      "source_graph_sha256": "0f92fe6cee44ff50ae1ec82c45d56ffc9813dbd839ee31c9e4cd222adc2cd148",
+      "destination_graph_sha256": "478805b5ed38e0d5a444e3860c4c3245e365eb893ba0dbc8060366e525cfd84f"
+    },
+    {
+      "index": 49,
+      "scenario_id": "genuine_090",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "d6c9c34f1a6f290256fa0526ff78c7bf3deb20c011b30cf8646e513d81cb9d97",
+      "source_graph_sha256": "59c508fb4314a4ba31a50c1d0220168f489dc074acea20a00e04d29ed656f99a",
+      "destination_graph_sha256": "2b522e41c5223da04d8691e2705cdd3bcc0cda06ed3316639b4bfe21f4320de4"
+    },
+    {
+      "index": 50,
+      "scenario_id": "impostor_046",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "866becc7c7a0a540e16f5db1a5fb09ce339aad8ae8ba18019166fbf5a5835ffb",
+      "source_graph_sha256": "d3b8288db9f891e3114968068ef794faf8337e0fe4c2111de91540f3d092259f",
+      "destination_graph_sha256": "7525411a12999c2fe025802dd7fa0248789faac1788cfe868b32e70ea21fd976"
+    },
+    {
+      "index": 51,
+      "scenario_id": "impostor_043",
+      "truth": 0,
+      "reference_decision": 1,
+      "probe_sha256": "b77285df947ea5ae26654124b718816ed7106dd98a1ed8b8d36ebc734941dd81",
+      "source_graph_sha256": "861498b017abd4cf9605c581e93d683811a1706bee6b472043fd38fe119f88e3",
+      "destination_graph_sha256": "4bc680b788251e34c680e11c4b8d75c4e2b93b06fc6566678a0325f5f8ff4b80"
+    },
+    {
+      "index": 52,
+      "scenario_id": "genuine_087",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "e26c4ba94e23239c3eb5c2673d15e3d57a4af0cfaf927c234daa9d24ee94c5e6",
+      "source_graph_sha256": "56327192dc19c40e4ef2bb6d6ef42f23df51d349d42bf15abf1be309dec2c7ad",
+      "destination_graph_sha256": "78e6cf0056af31d0f7d4e30455f8fcf96f2e595dc75b23a3b80211220b697c35"
+    },
+    {
+      "index": 53,
+      "scenario_id": "genuine_075",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "9d2b31dccc6601ac36cb735d8699223909637d509137ddf42f7a32b492dc4eac",
+      "source_graph_sha256": "8d9d7b5f961b6a28a42928ff1968ddaa99fa7ffc74a2938238e9e283c17d8f95",
+      "destination_graph_sha256": "a0d89c874584eeba64a9571de522515901c23c7fcc4d48345e8354c5018edcee"
+    },
+    {
+      "index": 54,
+      "scenario_id": "impostor_076",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "1e63afd622b81433bcbfa0ba8f3b0c06b6fe5327c71c46a3c72e1e25b4b161be",
+      "source_graph_sha256": "4b82d0429c551d186a011dd0ad9752aeeab1e8aaa52fbe8d19e8b0f55821502b",
+      "destination_graph_sha256": "d6a646742947c9604d89bf30c015673761b9b52c2839acf7cfb7f3b35fef39c1"
+    },
+    {
+      "index": 55,
+      "scenario_id": "genuine_052",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "550fca6a33f54143da93c8a7ee335a066b1f3889d193424a7af1242970ebee94",
+      "source_graph_sha256": "0c5e1796ca7eb8599850c0e9fc1fad6c46636c82d58a2e500f240e3879ce9e96",
+      "destination_graph_sha256": "cd1206af5d1434044401c90e00518eb848bc41e7f68f3504dfb396b84acb6467"
+    },
+    {
+      "index": 56,
+      "scenario_id": "impostor_068",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "3181d235e25d27415f151ed816e4374a711cf333c5e929ed75db4950a7c4adae",
+      "source_graph_sha256": "14a1e88044a31cde40c131f2610e7c9a0094d1b120ef5fda4e1092d7e77217d2",
+      "destination_graph_sha256": "8ea7b282954055ee91bc7e7ebf4d315dc05cb548f6c10bfc984b00bcdc131fe1"
+    },
+    {
+      "index": 57,
+      "scenario_id": "genuine_023",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "211885489b81b9c231ff9e2fc74fa4cca719cfa57a5c447349a8ef639cd7288f",
+      "source_graph_sha256": "41998bef26dfc01fc254a7fa33cb3e0b377af60e287d1b9cc35949fc1374fe45",
+      "destination_graph_sha256": "daf86e1e1730d004f8203e86afea2e53016c377f45289ccd3b2c43ee2d777c94"
+    },
+    {
+      "index": 58,
+      "scenario_id": "impostor_094",
+      "truth": 0,
+      "reference_decision": 1,
+      "probe_sha256": "49120755f03362bcdbdd06ed9b3a63abe6f3a5bb9b896970657b191b8726e61e",
+      "source_graph_sha256": "2ce22f4695426df908445b018d9d9d1b904bd8497df71e1a5b06bc621cd5b99d",
+      "destination_graph_sha256": "9782dc3e259f9228eaec5b38e4b253e55549ffc7fd2d72663b3e155042ffa6c8"
+    },
+    {
+      "index": 59,
+      "scenario_id": "genuine_031",
+      "truth": 1,
+      "reference_decision": 0,
+      "probe_sha256": "f377eb6042263749fda3fbd08012b7b6e241a781637e013e561048fe9a6bfa50",
+      "source_graph_sha256": "a88018de50393c9e21fd61554fb48385b326a93bbbb609a155e045e12e97f5f4",
+      "destination_graph_sha256": "0cac0ceb9ee3b7d71f55cde2c67a073c8da7c1fb77ece3cb3a1cb85a73e21452"
+    },
+    {
+      "index": 60,
+      "scenario_id": "genuine_054",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "ca58b273e4de411aa4d766bf7108c18c56e6bc2248166d0c6468d941eb4db2c6",
+      "source_graph_sha256": "2960bab5dbd67c9419f39b44a9b5649a7aff787920d2b86637812d00c9d01055",
+      "destination_graph_sha256": "4b0b46e3f4cb0d5992b7dd487981b19a362650204d0da000ba7e1b1ca7ba68ad"
+    },
+    {
+      "index": 61,
+      "scenario_id": "genuine_020",
+      "truth": 1,
+      "reference_decision": 0,
+      "probe_sha256": "4f18f8597baa8947667abdd76fcb475a324e9d411963ab1a42d9351de72511a0",
+      "source_graph_sha256": "9344a1d76795de0147119fadde71486a8e0ba808185f6769971d59717eb10fda",
+      "destination_graph_sha256": "f69320131ca502c0549cb87e7e8a899b27174dcbb12635286550b5bb8ca2316b"
+    },
+    {
+      "index": 62,
+      "scenario_id": "impostor_026",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "1bcacee56b5884e1b713c0a74215ebaa3bb8067a838044df681710acd6b2894b",
+      "source_graph_sha256": "3ac0adeaf8b043445ad10b13347ef7067d5e114d640524bdb3803a1e59dd1564",
+      "destination_graph_sha256": "6cbc35c1838545db6920bc497a2226916122077283a8934463e4272e6b7bd54d"
+    },
+    {
+      "index": 63,
+      "scenario_id": "impostor_029",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "522210515d42081089c4df046cf6669c43fbfe83f6637389d9b5bcf5ea965ed1",
+      "source_graph_sha256": "3d4a31d926d8ec8467615eaa32d2769f673283f2ed5f06affc6c3e582aa2e21f",
+      "destination_graph_sha256": "1418d439cd5fde4edba00331a7f388a5a84ee901c88b2be23bf7a68023e1e7f4"
+    },
+    {
+      "index": 64,
+      "scenario_id": "impostor_085",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "28705a931838fcb7df7fe8a8a50fdbb0a936ec50759353e84ce8278907a5c760",
+      "source_graph_sha256": "18b82df0bbdab99945530cbc2c01995dd1b0c224bedd79fe35db2d5275811585",
+      "destination_graph_sha256": "3add11709bb9f3cbfa561c26e2e57a95cd9a41c74208718227bb058a5e08c4e9"
+    },
+    {
+      "index": 65,
+      "scenario_id": "genuine_070",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "7c561808da8f44334141ea687a9a4a237fb487616d6ed508f9af00771d3e3291",
+      "source_graph_sha256": "e641f767f09d056067b6d3415116ccaa926d156ae530ff919521e2f0e3fa1d60",
+      "destination_graph_sha256": "aa7bda9aaef30d57ba631685d7a1443cc7ee7d9f9b6cec719c1c7b12e0c88aff"
+    },
+    {
+      "index": 66,
+      "scenario_id": "impostor_051",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "e482066d3173413efa00eb418ed31a23fbca696993d1c3e705aa90e621cfc146",
+      "source_graph_sha256": "6a6ba1b4ba6645450189071ff65d8bf0b920eddab1bb9737fc7caddf0791b669",
+      "destination_graph_sha256": "a99569e58a59a4f9a1b2aa4af56de46117d6d12ed5af0ccfa9a429fadad6f156"
+    },
+    {
+      "index": 67,
+      "scenario_id": "impostor_054",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "9a821072014e6be9426d2ce0b59510bd312e8dd28db483b962e637889fe6c535",
+      "source_graph_sha256": "9927c51be3190e78cae048a7c95c3db5e0f1e0a676bcd8e6a4cc99c4e1fc8119",
+      "destination_graph_sha256": "3e91c968a7df0bcb04df34c24373290b7c2c890ca6ed3891e24ad0f366434c6b"
+    },
+    {
+      "index": 68,
+      "scenario_id": "impostor_080",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "25146c0a0cc1523d8a8fd6b3c22399fe4f50001dd5998072cf07eccd9ce6fa18",
+      "source_graph_sha256": "3cac8559c8cd9a94e6fb47853e2c8e4112b49e0f204747c6e5a7def05737874b",
+      "destination_graph_sha256": "ed954842c559b1a4009626b7d62ad4dde41bf4fb41e26601bd688cbe5811ef02"
+    },
+    {
+      "index": 69,
+      "scenario_id": "genuine_062",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "68c0a21baf31951a71921fa18e630a263eeb73c9f1214d83820c5e9aab3e925f",
+      "source_graph_sha256": "1dad6e08b09bdfb27426a5c36c0e257b5e856d99fa3aa014e58c004c038d70b9",
+      "destination_graph_sha256": "2ae39173354bf3e70a7bef63c01390728bac4b61a724cae57bf5407ac912e913"
+    },
+    {
+      "index": 70,
+      "scenario_id": "impostor_066",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "48bf6dfced94340afa3a91996ebb0a7436c6497667954c1302088c8dfa95dd23",
+      "source_graph_sha256": "1e6f9b363b631b30b997814ee940aa7d4ad2cb8c70ccf41b599fda8845c94d9b",
+      "destination_graph_sha256": "c2192fadb03b3454d1b41283bd466eb0383da6b9bd77e70fdc15bf6a214b0ae3"
+    },
+    {
+      "index": 71,
+      "scenario_id": "impostor_033",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "ef340d781e5359e532e9e184ad3fdb00c43df21508a6700c31967573892cc349",
+      "source_graph_sha256": "8542ca6b0bf1b3ada6177ba8d0ebe52539d863b7062f44e5d30e7caff55567dd",
+      "destination_graph_sha256": "e33272a904ad8907265264782125e32b68c47b4bebc34dd4844658af79dd65e5"
+    },
+    {
+      "index": 72,
+      "scenario_id": "impostor_001",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "5177e0814fbf583074fa6015370461191bd77f2e4ecbd58099707aa11342c3f0",
+      "source_graph_sha256": "4a33711a70791790cb2aa916a25e288f230962946be8af3861d0c1875470a2d0",
+      "destination_graph_sha256": "bd0740c03d1b92fe7a22905279450b693ae4f1b33a1855489f857bba3ede79ab"
+    },
+    {
+      "index": 73,
+      "scenario_id": "genuine_042",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "751cce66ea7c16a97868ca71a9d0c38d4aee00b988d4d0ff71b211a6a049b055",
+      "source_graph_sha256": "dbef7782ea8f51edfd44b6ec2e2e2654022e331a72032841b1f4cb0d4f12e32a",
+      "destination_graph_sha256": "4d3f122402096f90a3fd8606ab8697a7f22893637f95fe18873572bef7789e8e"
+    },
+    {
+      "index": 74,
+      "scenario_id": "genuine_002",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "3f133f0b4b3bd461497da9dba1394bc0360f98a4cf29b8c782ba2b7e448b6941",
+      "source_graph_sha256": "e39b5641a19808020755474c5101a5dd7f7b7889aa0da3aee049e19ae4591470",
+      "destination_graph_sha256": "abbd6634c9f9d93dbae0fb047518ec514e2780e17fa2f41b7bd8adff8e4ba114"
+    },
+    {
+      "index": 75,
+      "scenario_id": "impostor_057",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "94a8d76981778decd2908ee2adf266a10b9fc9594dccbf7af9ac67677caa5386",
+      "source_graph_sha256": "dc0a54603a22ababdfdb56e090f726dff4c5e8d096735fd9cede640c1e25d228",
+      "destination_graph_sha256": "b9ace1ea325838a9c0bfb4dbb882f4bfb956f3fe73abc13278e140675e6674ec"
+    },
+    {
+      "index": 76,
+      "scenario_id": "impostor_024",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "94c1caa09832a1998760e8381245bba40350cbc7c9e8ab5575b4c3d2a0261f30",
+      "source_graph_sha256": "19f860f7f99541d2460d9df07a5304a4b1b7e78dd203cddfa1a3b2854d9d3615",
+      "destination_graph_sha256": "b1ce7dbef9a7e5d4a3428818de6b2da4f424800ae7edd2b69e3146e66da5a736"
+    },
+    {
+      "index": 77,
+      "scenario_id": "impostor_081",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "c0ba15e8954982ddfbd089fb451c854d6f8a782beec532b2a9a9823cc606453d",
+      "source_graph_sha256": "a63cf0420fda5bba4852f72c09a3d8a890fb199d99de04bec673823c51ae084f",
+      "destination_graph_sha256": "d1f3f86abd86e9a0913243e97d92250f0d7d88804a2a43f45c40ace90838b5b6"
+    },
+    {
+      "index": 78,
+      "scenario_id": "impostor_075",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "1ffd2eec62d190deb608c51cee035524b75f35e94c181761b5f7919bc0540dee",
+      "source_graph_sha256": "73f5f58d933c641a3367e32f9e13b637dc37e265a6c7afad472aded3925373a6",
+      "destination_graph_sha256": "6dec5ac31070fb9941335c3df740cb7671ab54cd22f95c626ce22bfff8c221e0"
+    },
+    {
+      "index": 79,
+      "scenario_id": "impostor_035",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "9a84de249607e30aed9929fe1eebd34f0f0b02af2e78728030f96fdde01d2f69",
+      "source_graph_sha256": "3a0f7cfed1fd7323fd95634595ffc11f281a2c252659adc625f4712eaeacd83a",
+      "destination_graph_sha256": "002b6e89e85f5522b44d92073d4c526b3157b74d67f2acabea779b36517f41b5"
+    },
+    {
+      "index": 80,
+      "scenario_id": "genuine_098",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "2422f2bf3976373f5d6579a354a45bf0253366669b38f5eac1ae9b9032452826",
+      "source_graph_sha256": "f5074520ff876290e8405e884d0f6ebf8b32e66769490bc08050795519c966ba",
+      "destination_graph_sha256": "43669b7d2e2fc274f0667408578721610b7d3ade9803dc109bc223cbf9bb3e1c"
+    },
+    {
+      "index": 81,
+      "scenario_id": "impostor_011",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "1aab45cdb04e7f2302887d1d6c8e7ff208e1ee526a16e86efe2dfc238cb40605",
+      "source_graph_sha256": "956fdf0eab138e9875b22c69e5e9a01e2dcdd7edf183b9ba7e425d15a0302830",
+      "destination_graph_sha256": "f290cb1ac0a757ede8ebd7fc2a2acbfb4d4cb9052bebc6046934077e0ce442fc"
+    },
+    {
+      "index": 82,
+      "scenario_id": "impostor_017",
+      "truth": 0,
+      "reference_decision": 1,
+      "probe_sha256": "19bef0d81f47279d39d4b4dd9593dce1d26d6c1ddbc95b9d756079700887e6c2",
+      "source_graph_sha256": "e53c91a1ba11809020379a48cd0d6bfc90856c0a8f1d8940c65a1bf7313c13dd",
+      "destination_graph_sha256": "452ff785fd4683c0b97c316cdddf7ba776a99b1ecf05c1bc5bee02c5449f22b9"
+    },
+    {
+      "index": 83,
+      "scenario_id": "impostor_055",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "059572546287d4cbe5b5823f812ee0ae955d6369fe08430929bfb7a60fa9f8aa",
+      "source_graph_sha256": "951043e76f9d3f88b01df8323309b51b4550ed51acf984e9b8cbe93c799de22c",
+      "destination_graph_sha256": "9f7af06b09356a541cf33f45c97278efe05611089f7a6fbd5fb52bdc01666065"
+    },
+    {
+      "index": 84,
+      "scenario_id": "impostor_058",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "80407ff0d460a69c39fe1c4069d30edc604327062727f4f093938c5cecd35416",
+      "source_graph_sha256": "28846386a3defc856c1067b2094f8a35e971d2a9f1209a2ea62009ad8a105c62",
+      "destination_graph_sha256": "03b511645e7b4a16e190bab4a8953055699c7d073b8c670cc280cd85e8258818"
+    },
+    {
+      "index": 85,
+      "scenario_id": "genuine_028",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "7a8392cf28114c17ac3967291fd5ac2309ca4a760e7bb95fee0176e8520d3e35",
+      "source_graph_sha256": "a3e8a1b3477abcf7db92a541ae2989c3f02e252f25691db28595aed19ab5b23b",
+      "destination_graph_sha256": "355e3abcf72669ccdb9fca558e41010e433036e3de5db29bfb528e2ba7fe465a"
+    },
+    {
+      "index": 86,
+      "scenario_id": "genuine_068",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "28fa29f04725255ced1908e66aa4b26526caf4f85cc59c3d7d9bfda9c914cdac",
+      "source_graph_sha256": "1f6c3fbce03bf1045a2b676a12b5597d0394f282ab0cdb7788fbcad1b0b065b5",
+      "destination_graph_sha256": "a38d7757ea2c66580889c901b23e28e41f4c1f5928458b158f28d2a5778b2be6"
+    },
+    {
+      "index": 87,
+      "scenario_id": "genuine_037",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "c4d1cb96e81bed98a37e66c90f210e3e2c8d448034a2600335e8bb9ca471ccf7",
+      "source_graph_sha256": "c13204081ff001d575371400175538181966400ed330d17da8313b00096985fa",
+      "destination_graph_sha256": "99cd8129524d317732e843c2e78bbbcef01d223afda3bd6a4e88e6f2535ecd5e"
+    },
+    {
+      "index": 88,
+      "scenario_id": "impostor_032",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "bf39f52f0ab99e778080a7f950f56bb67643ed0d9a3ecab26ede07a49dc084dc",
+      "source_graph_sha256": "08db05313ee7fcb44d53bd8dd8b19285a1e703025981e04358e7e727a93adad8",
+      "destination_graph_sha256": "54d590adb6bbc3460b86d3cd0589f1122df15cb6e4bc4e606bc929222c8ee0f3"
+    },
+    {
+      "index": 89,
+      "scenario_id": "genuine_056",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "56888b1660744827629e252cc4f6445c597348fc4306e5e3e8ddb420be444ec3",
+      "source_graph_sha256": "606114b814058a71aa00e73d21df529b4a0f69033ab026aea4195878c17da46b",
+      "destination_graph_sha256": "41c475af58cde1f970457c4df8b88e093e8d9764d3b7f9b7cd4a6b2aa537289e"
+    },
+    {
+      "index": 90,
+      "scenario_id": "impostor_095",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "509b1621b1e962ae859bf8c626a3c99a65006d26d3da7cc64b678510251255ba",
+      "source_graph_sha256": "dcbacb8eb23d33809246e51bc5436b50584d98c5ca0e584e3472b0f9d4db8073",
+      "destination_graph_sha256": "a336b304456768c133e89c051c92d06b0fab1d78942cec69da001ba795bdace4"
+    },
+    {
+      "index": 91,
+      "scenario_id": "impostor_090",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "24727a4dfa8420ec41bfefec5d7c70d09fd69ad75af931f2e1e8c0f90b369874",
+      "source_graph_sha256": "054bf59e0231dbc24d123c7a44cfba3fd464f58f755ba3ba6bc01c97d9eabc0b",
+      "destination_graph_sha256": "74ff599f3a27bc22ee71c16327e99b2fb8c44b8526ccfa28be390dff02fd7598"
+    },
+    {
+      "index": 92,
+      "scenario_id": "impostor_022",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "8f91e0e0d8459efec32ce0e2c607edd4ca7a47ff6229f6228fdbeac57cfb0a4e",
+      "source_graph_sha256": "7cb4a74f046b5cce48165bea475b44132cfdb741a88c26054ed675ff44ab7c8f",
+      "destination_graph_sha256": "c0e72d9cf074dc9388e4e003d0a61ddbb264e24b65b7324b80760fed9193d8e0"
+    },
+    {
+      "index": 93,
+      "scenario_id": "genuine_040",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "f6c6fc3acbf2f78ed84403738b5f9a99d9fc263c70eb66dead0346bfa4f54f90",
+      "source_graph_sha256": "2fc372051c5c58bea4309a00f5046926fd02ed24143981d58b62516f4c111b12",
+      "destination_graph_sha256": "d7295e7638791f150b7e1b25e425a68a5d336ff67c015ad71ab56f6a117ee19e"
+    },
+    {
+      "index": 94,
+      "scenario_id": "impostor_047",
+      "truth": 0,
+      "reference_decision": 0,
+      "probe_sha256": "56cf7dc0d6b0f1715a602a11caa03f55bd62139557f0a1b2e5f6e42e7421a78b",
+      "source_graph_sha256": "69cc4627db2a3ad3bf11d625d2e9c69c9d213fb89e294cf90aeaa31579a9e015",
+      "destination_graph_sha256": "277a79a9a099db123bba91079a86865fcbbee7e5ef1fe760ff2db353f59f5b60"
+    },
+    {
+      "index": 95,
+      "scenario_id": "genuine_084",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "db510b02a2a359a693bf78eb035fb87d4b7bfc9e1ed3f5013d7c8b173116ff37",
+      "source_graph_sha256": "9ddc9484e9a5cad1ca0b6d6cc18fd0c0bde657b4fbb2555b3afcad19733eecc2",
+      "destination_graph_sha256": "326805a2930c8a8231e2ac48dce0ddeb2f133587dcdc0024f92eb4db1f7236da"
+    },
+    {
+      "index": 96,
+      "scenario_id": "genuine_091",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "b4496039ef777aaf68403261e7e5c0ac90f7e2fbb7003ccb066a251aae0dd608",
+      "source_graph_sha256": "553ce94b7a323d53ec790ac5f0be8b8aaa22094ab483fb351572e45f80537ef2",
+      "destination_graph_sha256": "40635a078550608432043537a7ea491643264afb8c2a746211dd919403933ff4"
+    },
+    {
+      "index": 97,
+      "scenario_id": "genuine_073",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "41c567d8d0da13dadf6c84426c6b705802f6846ab99677cc8724f8b42d90d2e0",
+      "source_graph_sha256": "ff1c9a80c6c7521d523498a229307a01e6a7aa3b370da9d332f87b2e0e586a97",
+      "destination_graph_sha256": "d764887357108a2ac348c7000ce625e44a73adf1da0c035b39cd94809d926a77"
+    },
+    {
+      "index": 98,
+      "scenario_id": "impostor_084",
+      "truth": 0,
+      "reference_decision": 1,
+      "probe_sha256": "34742eed29d34466b64024b1506fa6a4e36fb99c99ba9237cd7310885e0ea79b",
+      "source_graph_sha256": "2df16fcb4693861868c2d009c20e85a8f79bc8cbe225787c75b0626de652220c",
+      "destination_graph_sha256": "9be1eb5e17eaf06cf99d1af03e3b3c94feabc97f2aeddc91957631b686291358"
+    },
+    {
+      "index": 99,
+      "scenario_id": "genuine_047",
+      "truth": 1,
+      "reference_decision": 1,
+      "probe_sha256": "e18cdf295ef01dbe20cbb22a904ba4252172c494e9866fda0341808c98c41124",
+      "source_graph_sha256": "e39f348f805b41195a14a8757a5f3e856a55ec815ff8452765c3b64981537fbf",
+      "destination_graph_sha256": "3b33ae6bc3b6c4d2d12d60caa6a648aebcbefde4da482724abf3f278082fb96c"
+    }
+  ]
+}

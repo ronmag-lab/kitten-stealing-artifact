@@ -1,0 +1,11 @@
+{
+  "id": "06_face_gpu_zip",
+  "title": "Face end-to-end with GPU.zip on AMD/Linux",
+  "paper": "Author Response: additional scenario",
+  "inputs": "Released per-case outcomes and timing records.",
+  "environment": "Python 3.11 standard library.",
+  "expected": "88/100 valid unique cases, 101 attempts retained; reported 61.3 s. Archive-derived wall median stays separately labeled.",
+  "replay_kind": "recorded-trials",
+  "replay_scripts": [],
+  "live": {}
+}

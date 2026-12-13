@@ -1,0 +1,14 @@
+{
+  "cases": 100,
+  "verified_original_files": 101,
+  "saved_correct": 97,
+  "rounded_csv_correct": 99,
+  "rounded_vs_saved_differences": [
+    "frame0_rep3",
+    "frame0_rep6"
+  ],
+  "launch_to_page_summary_median_s": 63.4695,
+  "launch_to_driver_done_median_s": 69.0,
+  "official_reported_e2e_s": 68,
+  "notes": "Original 4-decimal CSVs can round near-zero contrasts into ties. Saved in-page summaries retain full precision. Timing boundaries above differ; neither silently replaces the official 68-second report. Log timestamps have one-second resolution; UTC+03 alignment is explicit."
+}

@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE",
+  "attempted": 80,
+  "population_requested": 80,
+  "original_bank_size": 100,
+  "correct": 57,
+  "wrong": 20,
+  "unknown": 1,
+  "errors": 2,
+  "unlabelled": 0,
+  "metric": "End-to-end semantic code recovery against external labels; detector and timing errors are not separately identified without a local oracle",
+  "oracle_required": false,
+  "raw_csv_replayed": true,
+  "native_dpr": 1.25,
+  "agreement_with_prior_svg_readout": 77,
+  "preflight_filter_semantic_correct": 74,
+  "preflight_filter_total": 100,
+  "inter_view_pause_seconds": 120,
+  "geometry": "reference_600x800_x640",
+  "perfect_run_equals": 74,
+  "comparison_scope": "Prior same-model SVG readout agreement (74/100 filter); semantic accuracy remains separate"
+}

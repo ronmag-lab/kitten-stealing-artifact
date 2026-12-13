@@ -1,0 +1,9 @@
+{
+  "vocabulary_size": 512,
+  "threshold_count": 512,
+  "kernel_count": 512,
+  "threshold_protocol": "unchanged SOTA font-only synthetic calibration",
+  "deployment_guards": "letter-adaptive kerning margins from frozen font probes",
+  "kernel_decomposition": "bounded four-strip 7x9 reconstruction",
+  "document_calibration": false
+}

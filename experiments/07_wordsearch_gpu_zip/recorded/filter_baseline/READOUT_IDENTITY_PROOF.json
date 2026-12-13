@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "actual_cnn_sha256": "1cf5ee46e94ca167435ecb01104f2f13564ff101494329ef6eef57fd2534960d",
+  "wrapper_sha256": "8e89cea46ef3ea9f350735e0e1dd3dd8558d7fb1a9ebc102310afacc30e46c87",
+  "branches": [
+    {
+      "bit": 0,
+      "original_filter_sha256": "b73a0d74b8ffe7fe79279c544019e7612a447d91225963a5e5f25905e26072e1",
+      "restored_branch_sha256": "b73a0d74b8ffe7fe79279c544019e7612a447d91225963a5e5f25905e26072e1",
+      "exact_primitive_identity": true,
+      "only_local_references_renamed": true
+    },
+    {
+      "bit": 1,
+      "original_filter_sha256": "7a845fd0533e206912dbe9576703d9756983086d3372d3bd94a1f1ca3d2e3d41",
+      "restored_branch_sha256": "7a845fd0533e206912dbe9576703d9756983086d3372d3bd94a1f1ca3d2e3d41",
+      "exact_primitive_identity": true,
+      "only_local_references_renamed": true
+    },
+    {
+      "bit": 2,
+      "original_filter_sha256": "b7ca27fe1ec4276eba90ad237302969e6cdcdad81e4a79f9f373ea3609ff9259",
+      "restored_branch_sha256": "b7ca27fe1ec4276eba90ad237302969e6cdcdad81e4a79f9f373ea3609ff9259",
+      "exact_primitive_identity": true,
+      "only_local_references_renamed": true
+    },
+    {
+      "bit": 3,
+      "original_filter_sha256": "fd32c1a92bcaf00cebe71e6364a91a3e246afeee7e8444a11e429ad787a90591",
+      "restored_branch_sha256": "fd32c1a92bcaf00cebe71e6364a91a3e246afeee7e8444a11e429ad787a90591",
+      "exact_primitive_identity": true,
+      "only_local_references_renamed": true
+    },
+    {
+      "bit": 4,
+      "original_filter_sha256": "403f9c428624bbaa2de0f41e9d2b2c19ab44afd5eadbd4f2128666d6e73d8b31",
+      "restored_branch_sha256": "403f9c428624bbaa2de0f41e9d2b2c19ab44afd5eadbd4f2128666d6e73d8b31",
+      "exact_primitive_identity": true,
+      "only_local_references_renamed": true
+    },
+    {
+      "bit": 5,
+      "original_filter_sha256": "72e1c5d1032202aa4d494762bac5cb6c64139f07c95cff47be529b601b3472bd",
+      "restored_branch_sha256": "72e1c5d1032202aa4d494762bac5cb6c64139f07c95cff47be529b601b3472bd",
+      "exact_primitive_identity": true,
+      "only_local_references_renamed": true
+    },
+    {
+      "bit": 6,
+      "original_filter_sha256": "2fecc75807bf099e478761d9ac96ea642c0542f18ae32ac3184037490aa8b744",
+      "restored_branch_sha256": "2fecc75807bf099e478761d9ac96ea642c0542f18ae32ac3184037490aa8b744",
+      "exact_primitive_identity": true,
+      "only_local_references_renamed": true
+    }
+  ],
+  "bands_physical": [
+    0,
+    114,
+    229,
+    343,
+    457,
+    571,
+    686,
+    800
+  ],
+  "source_input_crop": false,
+  "kernels_changed": false,
+  "thresholds_changed": false,
+  "gain_changed": false,
+  "timing_shell_modified": false,
+  "scope": "Diagnostic-only wrapper; output masks AFTER complete original bit branches"
+}

@@ -1,0 +1,23 @@
+{
+  "planned": 100,
+  "attempted": 100,
+  "missing": 0,
+  "confusion": {
+    "tp": 43,
+    "tn": 43,
+    "fp": 6,
+    "fn": 6,
+    "unknown_or_failed": 2
+  },
+  "end_to_end_correct": 86,
+  "denominator_attempted": 100,
+  "side_channel_correct": 0,
+  "side_channel_denominator": 0,
+  "oracle_valid": 0,
+  "perfect_read_correct": 0,
+  "svg_torch_agreement": 0,
+  "median_wall_seconds_per_attempt": 83.92174480005633,
+  "complete": false,
+  "attack_valid": 98,
+  "note": "Wall time includes browser navigation, readiness, polarity settling and timing; excludes browser launch and inter-trial gaps. One semantic bit per trial. Unknowns/failures stay in the denominator. Oracle is a separate privileged evaluation pass."
+}

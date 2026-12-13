@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "protocol_zip": "_FACE-VERIFICATION\\face_fixed_fpr_results_1e-1_86% TPR.zip",
+  "target_fpr": 0.1,
+  "raw_decision_threshold": 0.5232866603757361,
+  "arm": "cross-origin",
+  "structure": "single",
+  "requested_scenarios": 200,
+  "valid_scenarios": 200,
+  "invalid_nonuniform_tiles": 0,
+  "utility": {
+    "successful_validations": 86,
+    "n": 100,
+    "rate": 0.86
+  },
+  "attack": {
+    "successful_bypasses": 11,
+    "n": 100,
+    "asr": 0.11
+  },
+  "svg_torch_decision_agreement": 0.975
+}

@@ -1,0 +1,88 @@
+ATTRIBUTES:
+  color:
+    - red
+    - blue
+    - green
+    - black
+    - white
+    - brown
+    - grey
+    - yellow
+    - silver
+    - transparent
+    - unknown
+    - orange
+    - purple
+    - pink
+
+  material:
+    - plastic
+    - metal
+    - glass
+    - ceramic
+    - fabric
+    - leather
+    - rubber
+    - paper
+    - wood
+    - nylon
+    - unknown
+
+  pattern:
+    - plain
+    - striped
+    - dotted
+    - patterned
+    - textured
+    - unknown
+
+  condition:
+    - new
+    - old
+    - used
+    - unknown
+
+  features:
+    cup:
+      - with_handle
+      - without_handle
+      - unknown
+    water_bottle:
+      - with_cap
+      - with_sipper
+      - without_cap
+      - unknown
+    pen:
+      - with_cap
+      - without_cap
+      - unknown
+    comb:
+      - hairbrush
+      - round
+      - general
+      - unknown
+    earphones:
+      - wired
+      - wireless
+      - unknown
+    wrist_watch:
+      - analog
+      - digital
+      - smart
+      - unknown
+    sneakers:
+      - with_laces
+      - without_laces
+      - unknown
+    backpack:
+      - with_pockets
+      - without_pockets
+      - unknown
+    suitcase:
+      - with_wheels
+      - without_wheels
+      - unknown
+    wallet:
+      - with_chain
+      - without_chain
+      - unknown

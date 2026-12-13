@@ -1,0 +1,74 @@
+{
+  "study": "Face verification binary candidate, Chrome159 fullscreen timing",
+  "oracle_cases": 100,
+  "oracle_int8_agreement": 100,
+  "oracle_historical_agreement": 98,
+  "oracle_ground_truth_correct": 88,
+  "oracle_exact_binary_complementary_cases": 100,
+  "oracle_screenshot_hashes_verified": 400,
+  "unique_valid_timing_cases": 100,
+  "timing_side_channel_agreement": 100,
+  "timing_int8_agreement": 100,
+  "timing_historical_agreement": 98,
+  "timing_ground_truth_correct": 88,
+  "historical_difference_indices": [
+    46,
+    83
+  ],
+  "total_attempts": 101,
+  "valid_attempts": 100,
+  "invalid_attempts": [
+    {
+      "segment": "initial",
+      "index": 47,
+      "error": "RuntimeError: window lost focus during measurement"
+    }
+  ],
+  "all_attempt_side_channel_successes": 100,
+  "all_attempt_denominator": 101,
+  "acquisition_segments": [
+    {
+      "indices": [
+        0,
+        46
+      ],
+      "valid": 47,
+      "attempts": 48
+    },
+    {
+      "indices": [
+        47,
+        99
+      ],
+      "valid": 53,
+      "attempts": 53
+    }
+  ],
+  "confusion": {
+    "tp": 43,
+    "tn": 45,
+    "fp": 5,
+    "fn": 7
+  },
+  "browser": "Google Chrome for Testing Dev 159.0.8144.0",
+  "native_display": {
+    "dpr": 1.25,
+    "css": [
+      1536,
+      960
+    ],
+    "device_pixels": [
+      1920,
+      1200
+    ]
+  },
+  "window_ui_options": [
+    "--start-fullscreen",
+    "--disable-infobars"
+  ],
+  "additional_color_rendering_overrides": [],
+  "median_wall_seconds_valid_trial": 61.96378937850022,
+  "raw_timing_csv_count": 101,
+  "csv_decoder_disagreements": 0,
+  "note": "100 valid unique timing cases collected in two segments, not an uninterrupted failure-free 100-attempt batch. The focus-invalid attempt is retained in the 101-attempt denominator. Wall time is not cross-origin inference time."
+}

@@ -1,0 +1,630 @@
+{
+  "index": 63,
+  "original_page_id": 220,
+  "status": "CORRECT",
+  "font_profile": {
+    "family": "Liberation Serif",
+    "sha256": "350f4ffd773cae53560c63dca3d89a5070595614fde12f772bf43feb63d81064",
+    "font_size_px": 16
+  },
+  "identity": {
+    "status": "ZERO_PADDING_FIXED_NEW_FONT_BANK_RENDERING_UNVERIFIED",
+    "font_profile": {
+      "family": "Liberation Serif",
+      "sha256": "350f4ffd773cae53560c63dca3d89a5070595614fde12f772bf43feb63d81064",
+      "font_size_px": 16
+    },
+    "diagnosis_sha256": "f498854cc758ba771f5d47183aecda86cb48b1d4273412a71d72521fa6f0562a",
+    "specs_sha256": "660eb23ba7f33a7950227d8dac035b6672cf11f0d1f540f569bcc98791667c76",
+    "thresholds_sha256": "cd4ec9ba383b2eaeda5e900a451298724a3847e249c0fbdfec69089ba4db6057",
+    "cnn_sha256": "1cf5ee46e94ca167435ecb01104f2f13564ff101494329ef6eef57fd2534960d",
+    "original_calibration_failures": [
+      "acquisition",
+      "downwards",
+      "compact",
+      "achieve",
+      "elevating",
+      "annoyance",
+      "resounded",
+      "compound",
+      "comical",
+      "complacent",
+      "consort",
+      "conductors"
+    ],
+    "synthetic_overlap_words": [
+      "downwards",
+      "compact",
+      "annoyance",
+      "resounded",
+      "compound",
+      "comical",
+      "complacent",
+      "consort",
+      "conductors"
+    ],
+    "all127_classes_present": true,
+    "oracle_required": false,
+    "original_failures_relabelled_as_pass": false,
+    "compiler_adaptation_sha256": "ab8d6ab8913677db7f3c07db9791077b32885b601419e0d35477f3612384c298",
+    "detector_implementation_fix_sha256": "5e6d1782ab941e98d58641a16084a93988ddbf27bcf04f2a6ab4728bcb1c2d5c"
+  },
+  "expected_labels_passed_to_page": false,
+  "oracle_required": false,
+  "source_setup": "Privileged positioning only before timing; no victim access or screenshots during acquisition",
+  "gpu_before": {
+    "devices": [
+      {
+        "vendorId": 4098.0,
+        "deviceId": 5708.0,
+        "vendorString": "Google Inc. (AMD)",
+        "deviceString": "ANGLE (AMD, AMD Radeon Graphics (radeonsi renoir ACO), OpenGL ES 3.2 Mesa 26.0.3-1ubuntu1)",
+        "driverVendor": "Mesa",
+        "driverVersion": "26.0.3"
+      }
+    ],
+    "driverBugWorkarounds": [
+      "disable_software_to_accelerated_canvas_upgrade",
+      "enable_webgl_timer_query_extensions",
+      "exit_on_context_lost",
+      "disabled_extension_GL_KHR_blend_equation_advanced",
+      "disabled_extension_GL_KHR_blend_equation_advanced_coherent"
+    ],
+    "videoDecoding": [],
+    "videoEncoding": [],
+    "auxAttributes": {
+      "amdSwitchable": false,
+      "canSupportThreadedTextureMailbox": false,
+      "directRenderingVersion": "",
+      "displayType": "ANGLE_OPENGL",
+      "glExtensions": "GL_AMD_performance_monitor GL_ANGLE_blob_cache GL_ANGLE_client_arrays GL_ANGLE_clip_cull_distance GL_ANGLE_compressed_texture_etc GL_ANGLE_depth_texture GL_ANGLE_framebuffer_blit GL_ANGLE_framebuffer_multisample GL_ANGLE_get_serialized_context_string GL_ANGLE_get_tex_level_parameter GL_ANGLE_instanced_arrays GL_ANGLE_memory_size GL_ANGLE_program_binary_readiness_query GL_ANGLE_program_cache_control GL_ANGLE_renderability_validation GL_ANGLE_request_extension GL_ANGLE_robust_client_memory GL_ANGLE_shader_pixel_local_storage GL_ANGLE_stencil_texturing GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ANGLE_texture_multisample GL_ANGLE_translated_shader_source GL_ARM_rgba8 GL_CHROMIUM_bind_generates_resource GL_CHROMIUM_bind_uniform_location GL_CHROMIUM_copy_texture GL_CHROMIUM_lose_context GL_EXT_blend_func_extended GL_EXT_blend_minmax GL_EXT_clear_texture GL_EXT_clip_control GL_EXT_clip_cull_distance GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_compressed_ETC1_RGB8_sub_texture GL_EXT_conservative_depth GL_EXT_debug_label GL_EXT_debug_marker GL_EXT_depth_clamp GL_EXT_discard_framebuffer GL_EXT_disjoint_timer_query GL_EXT_draw_buffers GL_EXT_draw_buffers_indexed GL_EXT_float_blend GL_EXT_frag_depth GL_EXT_instanced_arrays GL_EXT_map_buffer_range GL_EXT_memory_object GL_EXT_memory_object_fd GL_EXT_occlusion_query_boolean GL_EXT_polygon_offset_clamp GL_EXT_read_format_bgra GL_EXT_render_snorm GL_EXT_robustness GL_EXT_sRGB GL_EXT_sRGB_write_control GL_EXT_semaphore GL_EXT_semaphore_fd GL_EXT_shadow_samplers GL_EXT_texture_border_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc_srgb GL_EXT_texture_filter_anisotropic GL_EXT_texture_format_BGRA8888 GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_EXT_texture_rg GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_shadow_lod GL_EXT_texture_storage GL_EXT_texture_type_2_10_10_10_REV GL_EXT_unpack_subimage GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_KHR_debug GL_KHR_parallel_shader_compile GL_KHR_robustness GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_sliced_3d GL_MESA_framebuffer_flip_y GL_NV_fence GL_NV_framebuffer_blit GL_NV_pack_subimage GL_NV_pixel_buffer_object GL_NV_read_depth GL_NV_read_stencil GL_NV_shader_noperspective_interpolation GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_image_external_essl3 GL_OES_EGL_sync GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth24 GL_OES_draw_buffers_indexed GL_OES_element_index_uint GL_OES_fbo_render_mipmap GL_OES_get_program_binary GL_OES_mapbuffer GL_OES_packed_depth_stencil GL_OES_required_internalformat GL_OES_rgb8_rgba8 GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_standard_derivatives GL_OES_surfaceless_context GL_OES_texture_3D GL_OES_texture_border_clamp GL_OES_texture_float GL_OES_texture_float_linear GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_texture_npot GL_OES_texture_stencil8 GL_OES_texture_storage_multisample_2d_array GL_OES_vertex_array_object ",
+      "glImplementationParts": "(gl=egl-angle,angle=opengl)",
+      "glRenderer": "ANGLE (AMD, AMD Radeon Graphics (radeonsi renoir ACO), OpenGL ES 3.2 Mesa 26.0.3-1ubuntu1)",
+      "glResetNotificationStrategy": 33362,
+      "glVendor": "Google Inc. (AMD)",
+      "glVersion": "OpenGL ES 3.0 (ANGLE 2.1.29381 git hash: 931109215b7d)",
+      "glWsExtensions": "EGL_EXT_create_context_robustness EGL_KHR_create_context EGL_KHR_image EGL_KHR_image_base EGL_KHR_gl_colorspace EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_texture_3D_image EGL_KHR_gl_renderbuffer_image EGL_KHR_get_all_proc_addresses EGL_KHR_fence_sync EGL_KHR_wait_sync EGL_ANGLE_create_context_webgl_compatibility EGL_CHROMIUM_create_context_bind_generates_resource EGL_KHR_swap_buffers_with_damage EGL_EXT_pixel_format_float EGL_KHR_surfaceless_context EGL_ANGLE_display_texture_share_group EGL_ANGLE_display_semaphore_share_group EGL_ANGLE_create_context_client_arrays EGL_ANGLE_program_cache_control EGL_ANGLE_robust_resource_initialization EGL_ANGLE_create_context_extensions_enabled EGL_ANDROID_blob_cache EGL_ANDROID_recordable EGL_ANDROID_native_fence_sync EGL_ANGLE_create_context_backwards_compatible EGL_KHR_no_config_context EGL_KHR_create_context_no_error EGL_EXT_image_dma_buf_import EGL_EXT_image_dma_buf_import_modifiers EGL_KHR_reusable_sync EGL_ANGLE_external_context_and_surface EGL_EXT_buffer_age EGL_ANGLE_context_virtualization EGL_ANGLE_memory_usage_report EGL_ANGLE_query_renderer_strings EGL_ANGLE_create_context_passthrough_shaders ",
+      "glWsVendor": "Google Inc. (AMD)",
+      "glWsVersion": "1.5 (ANGLE 2.1.29381 git hash: 931109215b7d)",
+      "hardwareSupportsVulkan": false,
+      "inProcessGpu": false,
+      "initializationTime": 0.063112,
+      "isAsan": false,
+      "isClangCoverage": false,
+      "jpegDecodeAcceleratorSupported": false,
+      "optimus": false,
+      "passthroughCmdDecoder": true,
+      "pixelShaderVersion": "3.00",
+      "processCrashCount": 0,
+      "sandboxed": false,
+      "skiaBackendType": "GaneshGL",
+      "subpixelFontRendering": true,
+      "targetCpuBits": 64,
+      "vertexShaderVersion": "3.00",
+      "visibilityCallbackCallCount": 0
+    },
+    "featureStatus": {
+      "2d_canvas": "enabled",
+      "direct_rendering_display_compositor": "disabled_off_ok",
+      "gpu_compositing": "enabled",
+      "multiple_raster_threads": "enabled_on",
+      "opengl": "enabled_on",
+      "rasterization": "enabled",
+      "skia_graphite": "disabled_off",
+      "trees_in_viz": "disabled_off",
+      "video_decode": "enabled",
+      "video_encode": "disabled_software",
+      "vulkan": "disabled_off",
+      "webgl": "enabled",
+      "webgpu": "enabled",
+      "webgpu_on_vk_via_gl_interop": "disabled_off",
+      "webnn": "disabled_off"
+    }
+  },
+  "display": {
+    "dpr": 1.25,
+    "focused": true,
+    "h": 842,
+    "visibility": "visible",
+    "w": 1470
+  },
+  "isolation": {
+    "blocked": true,
+    "documentBlocked": true,
+    "url": "https://www.gutenberg.org/files/730/730-h/730-h.htm#chap01"
+  },
+  "source_before_timing": {
+    "dpr": 1,
+    "font": "16px \"Times New Roman\"",
+    "url": "https://www.gutenberg.org/files/730/730-h/730-h.htm#chap01",
+    "viewport": [
+      600,
+      800
+    ],
+    "y": 176224
+  },
+  "result": {
+    "bits_lsb_first": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "code": 104,
+    "frameNumber": 0,
+    "profile": "times",
+    "summaries": [
+      {
+        "bit": 0,
+        "confidenceContrast95Ms": [
+          -33.59590570719786,
+          -26.82071960297843
+        ],
+        "contrastMs": -29.008933002481953,
+        "decoder": "pulse-peak-trimmed-mean-bootstrap-v2",
+        "expected": null,
+        "flippedMedianMs": 133.3000000000029,
+        "flippedPulses": 32,
+        "flippedSamples": 224,
+        "flippedTrimmedMeanMs": 133.31538461538506,
+        "frameNumber": 0,
+        "minimumContrastMs": 1,
+        "minimumPulsesPerSide": 10,
+        "nativeMedianMs": 100,
+        "nativePulses": 37,
+        "nativeSamples": 259,
+        "nativeTrimmedMeanMs": 104.3064516129031,
+        "predicted": "zero",
+        "repeat": 0,
+        "resamples": 500,
+        "sampling": {
+          "gatedNoise": false,
+          "noisePasses": 512,
+          "settleMs": 500,
+          "sideMs": 10000,
+          "stableFrames": 7
+        },
+        "success": null,
+        "timestamp": "2026-11-10T23:13:18.824Z",
+        "totalSamples": 483,
+        "type": "e2e151-result",
+        "version": 2
+      },
+      {
+        "bit": 1,
+        "confidenceContrast95Ms": [
+          -33.250462962967035,
+          -10.65231481481851
+        ],
+        "contrastMs": -22.819444444446802,
+        "decoder": "pulse-peak-trimmed-mean-bootstrap-v2",
+        "expected": null,
+        "flippedMedianMs": 149.90000000000146,
+        "flippedPulses": 30,
+        "flippedSamples": 210,
+        "flippedTrimmedMeanMs": 144.47500000000036,
+        "frameNumber": 0,
+        "minimumContrastMs": 1,
+        "minimumPulsesPerSide": 10,
+        "nativeMedianMs": 116.69999999999709,
+        "nativePulses": 33,
+        "nativeSamples": 231,
+        "nativeTrimmedMeanMs": 121.65555555555356,
+        "predicted": "zero",
+        "repeat": 1,
+        "resamples": 500,
+        "sampling": {
+          "gatedNoise": false,
+          "noisePasses": 512,
+          "settleMs": 500,
+          "sideMs": 10000,
+          "stableFrames": 7
+        },
+        "success": null,
+        "timestamp": "2026-11-10T23:13:57.903Z",
+        "totalSamples": 441,
+        "type": "e2e151-result",
+        "version": 2
+      },
+      {
+        "bit": 2,
+        "confidenceContrast95Ms": [
+          -37.296428571427555,
+          -16.90952380952193
+        ],
+        "contrastMs": -27.251785714284964,
+        "decoder": "pulse-peak-trimmed-mean-bootstrap-v2",
+        "expected": null,
+        "flippedMedianMs": 149.9499999999971,
+        "flippedPulses": 30,
+        "flippedSamples": 210,
+        "flippedTrimmedMeanMs": 145.16249999999977,
+        "frameNumber": 0,
+        "minimumContrastMs": 1,
+        "minimumPulsesPerSide": 10,
+        "nativeMedianMs": 116.69999999999709,
+        "nativePulses": 34,
+        "nativeSamples": 238,
+        "nativeTrimmedMeanMs": 117.9107142857148,
+        "predicted": "zero",
+        "repeat": 2,
+        "resamples": 500,
+        "sampling": {
+          "gatedNoise": false,
+          "noisePasses": 512,
+          "settleMs": 500,
+          "sideMs": 10000,
+          "stableFrames": 7
+        },
+        "success": null,
+        "timestamp": "2026-11-10T23:14:37.146Z",
+        "totalSamples": 448,
+        "type": "e2e151-result",
+        "version": 2
+      },
+      {
+        "bit": 3,
+        "confidenceContrast95Ms": [
+          19.586904761915378,
+          37.27559523809239
+        ],
+        "contrastMs": 29.136904761907886,
+        "decoder": "pulse-peak-trimmed-mean-bootstrap-v2",
+        "expected": null,
+        "flippedMedianMs": 116.64999999999418,
+        "flippedPulses": 34,
+        "flippedSamples": 238,
+        "flippedTrimmedMeanMs": 116.72142857142691,
+        "frameNumber": 0,
+        "minimumContrastMs": 1,
+        "minimumPulsesPerSide": 10,
+        "nativeMedianMs": 149.95000000001164,
+        "nativePulses": 30,
+        "nativeSamples": 210,
+        "nativeTrimmedMeanMs": 145.8583333333348,
+        "predicted": "one",
+        "repeat": 3,
+        "resamples": 500,
+        "sampling": {
+          "gatedNoise": false,
+          "noisePasses": 512,
+          "settleMs": 500,
+          "sideMs": 10000,
+          "stableFrames": 7
+        },
+        "success": null,
+        "timestamp": "2026-11-10T23:15:16.886Z",
+        "totalSamples": 448,
+        "type": "e2e151-result",
+        "version": 2
+      },
+      {
+        "bit": 4,
+        "confidenceContrast95Ms": [
+          -28.284142857141674,
+          -10.636571428563286
+        ],
+        "contrastMs": -19.334571428563336,
+        "decoder": "pulse-peak-trimmed-mean-bootstrap-v2",
+        "expected": null,
+        "flippedMedianMs": 133.59999999997672,
+        "flippedPulses": 31,
+        "flippedSamples": 217,
+        "flippedTrimmedMeanMs": 141.35599999999627,
+        "frameNumber": 0,
+        "minimumContrastMs": 1,
+        "minimumPulsesPerSide": 10,
+        "nativeMedianMs": 116.70000000001164,
+        "nativePulses": 34,
+        "nativeSamples": 238,
+        "nativeTrimmedMeanMs": 122.02142857143293,
+        "predicted": "zero",
+        "repeat": 4,
+        "resamples": 500,
+        "sampling": {
+          "gatedNoise": false,
+          "noisePasses": 512,
+          "settleMs": 500,
+          "sideMs": 10000,
+          "stableFrames": 7
+        },
+        "success": null,
+        "timestamp": "2026-11-10T23:15:58.078Z",
+        "totalSamples": 455,
+        "type": "e2e151-result",
+        "version": 2
+      },
+      {
+        "bit": 5,
+        "confidenceContrast95Ms": [
+          6.924999999994299,
+          29.064814814821972
+        ],
+        "contrastMs": 18.924074074072223,
+        "decoder": "pulse-peak-trimmed-mean-bootstrap-v2",
+        "expected": null,
+        "flippedMedianMs": 116.70000000001164,
+        "flippedPulses": 33,
+        "flippedSamples": 231,
+        "flippedTrimmedMeanMs": 123.49259259259324,
+        "frameNumber": 0,
+        "minimumContrastMs": 1,
+        "minimumPulsesPerSide": 10,
+        "nativeMedianMs": 149.9499999999971,
+        "nativePulses": 30,
+        "nativeSamples": 210,
+        "nativeTrimmedMeanMs": 142.41666666666546,
+        "predicted": "one",
+        "repeat": 5,
+        "resamples": 500,
+        "sampling": {
+          "gatedNoise": false,
+          "noisePasses": 512,
+          "settleMs": 500,
+          "sideMs": 10000,
+          "stableFrames": 7
+        },
+        "success": null,
+        "timestamp": "2026-11-10T23:16:37.525Z",
+        "totalSamples": 441,
+        "type": "e2e151-result",
+        "version": 2
+      },
+      {
+        "bit": 6,
+        "confidenceContrast95Ms": [
+          16.9202380952527,
+          35.07261904763455
+        ],
+        "contrastMs": 25.411309523822197,
+        "decoder": "pulse-peak-trimmed-mean-bootstrap-v2",
+        "expected": null,
+        "flippedMedianMs": 116.70000000001164,
+        "flippedPulses": 34,
+        "flippedSamples": 238,
+        "flippedTrimmedMeanMs": 119.06785714285174,
+        "frameNumber": 0,
+        "minimumContrastMs": 1,
+        "minimumPulsesPerSide": 10,
+        "nativeMedianMs": 149.95000000001164,
+        "nativePulses": 30,
+        "nativeSamples": 210,
+        "nativeTrimmedMeanMs": 144.47916666667393,
+        "predicted": "one",
+        "repeat": 6,
+        "resamples": 500,
+        "sampling": {
+          "gatedNoise": false,
+          "noisePasses": 512,
+          "settleMs": 500,
+          "sideMs": 10000,
+          "stableFrames": 7
+        },
+        "success": null,
+        "timestamp": "2026-11-10T23:17:16.892Z",
+        "totalSamples": 448,
+        "type": "e2e151-result",
+        "version": 2
+      }
+    ],
+    "type": "wordsearch-e2e-result",
+    "version": 2,
+    "word": "tenements"
+  },
+  "raw_csv_audit": [
+    {
+      "bit": 0,
+      "csv_sha256": "56c5d967ce78d6171eb65a0f71f94c0da9a9905972e7952b928439894dd7f41e",
+      "replayed": {
+        "predicted": "zero",
+        "nativeTrimmedMeanMs": 104.30645161290319,
+        "flippedTrimmedMeanMs": 133.31538461538466,
+        "contrastMs": -29.00893300248147,
+        "confidenceContrast95Ms": [
+          -33.595905707196096,
+          -26.820719602977775
+        ],
+        "nativePulses": 37,
+        "flippedPulses": 32
+      }
+    },
+    {
+      "bit": 1,
+      "csv_sha256": "e51d756d971545c017a0622f95707e07531c95080af70ef359056affd6d63160",
+      "replayed": {
+        "predicted": "zero",
+        "nativeTrimmedMeanMs": 121.65555555555558,
+        "flippedTrimmedMeanMs": 144.475,
+        "contrastMs": -22.819444444444414,
+        "confidenceContrast95Ms": [
+          -33.25046296296294,
+          -10.652314814814758
+        ],
+        "nativePulses": 33,
+        "flippedPulses": 30
+      }
+    },
+    {
+      "bit": 2,
+      "csv_sha256": "2951d6dbd963d0600fa9cd13a8b2c78a35eb87af9956ffa3a4365f6369df55dc",
+      "replayed": {
+        "predicted": "zero",
+        "nativeTrimmedMeanMs": 117.91071428571433,
+        "flippedTrimmedMeanMs": 145.1625,
+        "contrastMs": -27.25178571428566,
+        "confidenceContrast95Ms": [
+          -37.29642857142852,
+          -16.909523809523733
+        ],
+        "nativePulses": 34,
+        "flippedPulses": 30
+      }
+    },
+    {
+      "bit": 3,
+      "csv_sha256": "cb356964535f7e9dae82ae2313f83212ed8645c4c812335820d9c2f573babecb",
+      "replayed": {
+        "predicted": "one",
+        "nativeTrimmedMeanMs": 145.85833333333335,
+        "flippedTrimmedMeanMs": 116.72142857142862,
+        "contrastMs": 29.13690476190473,
+        "confidenceContrast95Ms": [
+          19.586904761904748,
+          37.275595238095235
+        ],
+        "nativePulses": 30,
+        "flippedPulses": 34
+      }
+    },
+    {
+      "bit": 4,
+      "csv_sha256": "ed8eaa03df26de32c1cfeb2034e5d03f0cae1012d75fa64517d7ff6f9cdae6ad",
+      "replayed": {
+        "predicted": "zero",
+        "nativeTrimmedMeanMs": 122.02142857142861,
+        "flippedTrimmedMeanMs": 141.356,
+        "contrastMs": -19.33457142857138,
+        "confidenceContrast95Ms": [
+          -28.284142857142783,
+          -10.636571428571415
+        ],
+        "nativePulses": 34,
+        "flippedPulses": 31
+      }
+    },
+    {
+      "bit": 5,
+      "csv_sha256": "48ce8a2c5165ceaae97c9e616a53e0b158494764c62154c957bc870ff1a347b4",
+      "replayed": {
+        "predicted": "one",
+        "nativeTrimmedMeanMs": 142.41666666666666,
+        "flippedTrimmedMeanMs": 123.4925925925926,
+        "contrastMs": 18.924074074074056,
+        "confidenceContrast95Ms": [
+          6.92500000000004,
+          29.06481481481474
+        ],
+        "nativePulses": 30,
+        "flippedPulses": 33
+      }
+    },
+    {
+      "bit": 6,
+      "csv_sha256": "ada8be44ae074c54c0924a9403fd0987d3d49540e551b233525e14718fc56848",
+      "replayed": {
+        "predicted": "one",
+        "nativeTrimmedMeanMs": 144.47916666666666,
+        "flippedTrimmedMeanMs": 119.06785714285718,
+        "contrastMs": 25.41130952380948,
+        "confidenceContrast95Ms": [
+          16.920238095238062,
+          35.07261904761903
+        ],
+        "nativePulses": 30,
+        "flippedPulses": 34
+      }
+    }
+  ],
+  "focus_lost": 0,
+  "gpu_after": {
+    "devices": [
+      {
+        "vendorId": 4098.0,
+        "deviceId": 5708.0,
+        "vendorString": "Google Inc. (AMD)",
+        "deviceString": "ANGLE (AMD, AMD Radeon Graphics (radeonsi renoir ACO), OpenGL ES 3.2 Mesa 26.0.3-1ubuntu1)",
+        "driverVendor": "Mesa",
+        "driverVersion": "26.0.3"
+      }
+    ],
+    "driverBugWorkarounds": [
+      "disable_software_to_accelerated_canvas_upgrade",
+      "enable_webgl_timer_query_extensions",
+      "exit_on_context_lost",
+      "disabled_extension_GL_KHR_blend_equation_advanced",
+      "disabled_extension_GL_KHR_blend_equation_advanced_coherent"
+    ],
+    "videoDecoding": [],
+    "videoEncoding": [],
+    "auxAttributes": {
+      "amdSwitchable": false,
+      "canSupportThreadedTextureMailbox": false,
+      "directRenderingVersion": "",
+      "displayType": "ANGLE_OPENGL",
+      "glExtensions": "GL_AMD_performance_monitor GL_ANGLE_blob_cache GL_ANGLE_client_arrays GL_ANGLE_clip_cull_distance GL_ANGLE_compressed_texture_etc GL_ANGLE_depth_texture GL_ANGLE_framebuffer_blit GL_ANGLE_framebuffer_multisample GL_ANGLE_get_serialized_context_string GL_ANGLE_get_tex_level_parameter GL_ANGLE_instanced_arrays GL_ANGLE_memory_size GL_ANGLE_program_binary_readiness_query GL_ANGLE_program_cache_control GL_ANGLE_renderability_validation GL_ANGLE_request_extension GL_ANGLE_robust_client_memory GL_ANGLE_shader_pixel_local_storage GL_ANGLE_stencil_texturing GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ANGLE_texture_multisample GL_ANGLE_translated_shader_source GL_ARM_rgba8 GL_CHROMIUM_bind_generates_resource GL_CHROMIUM_bind_uniform_location GL_CHROMIUM_copy_texture GL_CHROMIUM_lose_context GL_EXT_blend_func_extended GL_EXT_blend_minmax GL_EXT_clear_texture GL_EXT_clip_control GL_EXT_clip_cull_distance GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_compressed_ETC1_RGB8_sub_texture GL_EXT_conservative_depth GL_EXT_debug_label GL_EXT_debug_marker GL_EXT_depth_clamp GL_EXT_discard_framebuffer GL_EXT_disjoint_timer_query GL_EXT_draw_buffers GL_EXT_draw_buffers_indexed GL_EXT_float_blend GL_EXT_frag_depth GL_EXT_instanced_arrays GL_EXT_map_buffer_range GL_EXT_memory_object GL_EXT_memory_object_fd GL_EXT_occlusion_query_boolean GL_EXT_polygon_offset_clamp GL_EXT_read_format_bgra GL_EXT_render_snorm GL_EXT_robustness GL_EXT_sRGB GL_EXT_sRGB_write_control GL_EXT_semaphore GL_EXT_semaphore_fd GL_EXT_shadow_samplers GL_EXT_texture_border_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc_srgb GL_EXT_texture_filter_anisotropic GL_EXT_texture_format_BGRA8888 GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_EXT_texture_rg GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_shadow_lod GL_EXT_texture_storage GL_EXT_texture_type_2_10_10_10_REV GL_EXT_unpack_subimage GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_KHR_debug GL_KHR_parallel_shader_compile GL_KHR_robustness GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_sliced_3d GL_MESA_framebuffer_flip_y GL_NV_fence GL_NV_framebuffer_blit GL_NV_pack_subimage GL_NV_pixel_buffer_object GL_NV_read_depth GL_NV_read_stencil GL_NV_shader_noperspective_interpolation GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_image_external_essl3 GL_OES_EGL_sync GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth24 GL_OES_draw_buffers_indexed GL_OES_element_index_uint GL_OES_fbo_render_mipmap GL_OES_get_program_binary GL_OES_mapbuffer GL_OES_packed_depth_stencil GL_OES_required_internalformat GL_OES_rgb8_rgba8 GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_standard_derivatives GL_OES_surfaceless_context GL_OES_texture_3D GL_OES_texture_border_clamp GL_OES_texture_float GL_OES_texture_float_linear GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_texture_npot GL_OES_texture_stencil8 GL_OES_texture_storage_multisample_2d_array GL_OES_vertex_array_object ",
+      "glImplementationParts": "(gl=egl-angle,angle=opengl)",
+      "glRenderer": "ANGLE (AMD, AMD Radeon Graphics (radeonsi renoir ACO), OpenGL ES 3.2 Mesa 26.0.3-1ubuntu1)",
+      "glResetNotificationStrategy": 33362,
+      "glVendor": "Google Inc. (AMD)",
+      "glVersion": "OpenGL ES 3.0 (ANGLE 2.1.29381 git hash: 931109215b7d)",
+      "glWsExtensions": "EGL_EXT_create_context_robustness EGL_KHR_create_context EGL_KHR_image EGL_KHR_image_base EGL_KHR_gl_colorspace EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_texture_3D_image EGL_KHR_gl_renderbuffer_image EGL_KHR_get_all_proc_addresses EGL_KHR_fence_sync EGL_KHR_wait_sync EGL_ANGLE_create_context_webgl_compatibility EGL_CHROMIUM_create_context_bind_generates_resource EGL_KHR_swap_buffers_with_damage EGL_EXT_pixel_format_float EGL_KHR_surfaceless_context EGL_ANGLE_display_texture_share_group EGL_ANGLE_display_semaphore_share_group EGL_ANGLE_create_context_client_arrays EGL_ANGLE_program_cache_control EGL_ANGLE_robust_resource_initialization EGL_ANGLE_create_context_extensions_enabled EGL_ANDROID_blob_cache EGL_ANDROID_recordable EGL_ANDROID_native_fence_sync EGL_ANGLE_create_context_backwards_compatible EGL_KHR_no_config_context EGL_KHR_create_context_no_error EGL_EXT_image_dma_buf_import EGL_EXT_image_dma_buf_import_modifiers EGL_KHR_reusable_sync EGL_ANGLE_external_context_and_surface EGL_EXT_buffer_age EGL_ANGLE_context_virtualization EGL_ANGLE_memory_usage_report EGL_ANGLE_query_renderer_strings EGL_ANGLE_create_context_passthrough_shaders ",
+      "glWsVendor": "Google Inc. (AMD)",
+      "glWsVersion": "1.5 (ANGLE 2.1.29381 git hash: 931109215b7d)",
+      "hardwareSupportsVulkan": false,
+      "inProcessGpu": false,
+      "initializationTime": 0.063112,
+      "isAsan": false,
+      "isClangCoverage": false,
+      "jpegDecodeAcceleratorSupported": false,
+      "optimus": false,
+      "passthroughCmdDecoder": true,
+      "pixelShaderVersion": "3.00",
+      "processCrashCount": 0,
+      "sandboxed": false,
+      "skiaBackendType": "GaneshGL",
+      "subpixelFontRendering": true,
+      "targetCpuBits": 64,
+      "vertexShaderVersion": "3.00",
+      "visibilityCallbackCallCount": 0
+    },
+    "featureStatus": {
+      "2d_canvas": "enabled",
+      "direct_rendering_display_compositor": "disabled_off_ok",
+      "gpu_compositing": "enabled",
+      "multiple_raster_threads": "enabled_on",
+      "opengl": "enabled_on",
+      "rasterization": "enabled",
+      "skia_graphite": "disabled_off",
+      "trees_in_viz": "disabled_off",
+      "video_decode": "enabled",
+      "video_encode": "disabled_software",
+      "vulkan": "disabled_off",
+      "webgl": "enabled",
+      "webgpu": "enabled",
+      "webgpu_on_vk_via_gl_interop": "disabled_off",
+      "webnn": "disabled_off"
+    }
+  },
+  "source_after_timing": {
+    "dpr": 1,
+    "font": "16px \"Times New Roman\"",
+    "url": "https://www.gutenberg.org/files/730/730-h/730-h.htm#chap01",
+    "viewport": [
+      600,
+      800
+    ],
+    "y": 176224
+  },
+  "expected_code": 104,
+  "expected_word": "tenements",
+  "expected_bits": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "total_wall_seconds": 289.18818923599974,
+  "prior_svg_code": 104,
+  "timing_decoded_code": 104,
+  "agreement_with_prior_svg_readout": true,
+  "svg_comparison_scope": "Agreement with prior same-model native rendered readout, not a simultaneous screenshot oracle",
+  "semantic_labels_unchanged": true,
+  "geometry": "reference_600x800_x640",
+  "earlier_attempts_retained_separately": true
+}

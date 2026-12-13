@@ -1,0 +1,22 @@
+{
+  "status": "ZERO_PADDING_FIXED_NEW_FONT_BANK_RENDERING_UNVERIFIED",
+  "baseline": "/home/gm/Desktop/GutenbergLinux125Timing/runs/author_response_20261110_typography/runtime_compiled",
+  "before_cnn_sha256": "97a0e4b44d171fc2e2c3fca73cce6a5d894075780b9b6d8a7b386dd01f16806c",
+  "after_cnn_sha256": "1cf5ee46e94ca167435ecb01104f2f13564ff101494329ef6eef57fd2534960d",
+  "compiler_source_sha256": "84c8dfb584f488f67a84b3b6f2f9cd82174dba12e6c4f196313e4cfa355c363d",
+  "synthetic_proof_sha256": "854857417eb5719d22bc1ef8b498fcd32cd51a322f06084b486c529ae451210d",
+  "synthetic_proof_scope": "Reference-bank implementation regression; new bank still requires mentioning smoke",
+  "filters": 7,
+  "padded_alignments": 795,
+  "reason": "Transparent aligned samples were ignored by SVG darken alpha compositing; CPU minimum requires zero-valued missing samples",
+  "change": "Composite shifted block responses over opaque zero across the unchanged full600x800 output domain",
+  "kernels_changed": false,
+  "thresholds_changed": false,
+  "source_input_crop": false,
+  "source_font_style_changed": false,
+  "architecture_changed": false,
+  "gain_changed": false,
+  "timing_shell_changed": false,
+  "decoder_changed": false,
+  "book_data_used_to_fit_or_select": false
+}

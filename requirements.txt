@@ -1,0 +1,20 @@
+# Runtime and paper-result reproduction. Python 3.11.
+# For a CPU-only reviewer environment, install torch/torchvision from:
+# https://download.pytorch.org/whl/cpu
+torch==2.6.0
+torchvision==0.21.0
+numpy==2.2.6
+pillow==12.0.0
+scipy==1.17.0
+playwright==1.58.0
+selenium==4.46.0
+psutil==7.2.1
+opencv-python==4.12.0.88
+networkx==3.6.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+wordfreq==3.1.1
+requests==2.32.5
+tqdm==4.67.3
+
+fonttools==4.68.0

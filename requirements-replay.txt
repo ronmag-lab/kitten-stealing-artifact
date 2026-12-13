@@ -1,0 +1,3 @@
+# Offline raw-record checks only. No browser, GPU or PyTorch required.
+numpy==2.2.6
+pillow==12.0.0

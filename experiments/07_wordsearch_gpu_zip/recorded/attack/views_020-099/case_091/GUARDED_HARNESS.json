@@ -1,0 +1,5 @@
+{
+  "source_sha256": "18cca015a3659424b5bae1fa2b224d68cabfe3a5118afe62b6f3397127b022cd",
+  "imported_run_sha256": "9b5b82754474eb54143cd9f118d8361d6260ebf6e67392e06c3ce6e4b2592402",
+  "policy": "Focus restoration only before acquisition; source health checks only before/after acquisition; filesystem-only acquisition polling unchanged"
+}

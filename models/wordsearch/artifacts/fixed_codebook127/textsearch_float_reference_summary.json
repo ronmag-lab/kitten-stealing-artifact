@@ -1,0 +1,61 @@
+{
+  "n_pages": 8,
+  "ref_exact_correct": 2,
+  "ref_exact_accuracy": 0.25,
+  "device": "cuda",
+  "browser_results": "_TEXT-STEALING\\artifacts\\fixed_codebook127\\n329_full28_results.json",
+  "paired_pages": 8,
+  "float_filter_code_agreement": 0.25,
+  "float_filter_code_agree": 2,
+  "float_filter_bit_agreement": 0.6607142857142857,
+  "disagreements": [
+    {
+      "page_id": 0,
+      "browser_code": 62,
+      "ref_code": 0,
+      "expected_code": 62,
+      "top_word": "mentioning",
+      "top_margin": -0.01612
+    },
+    {
+      "page_id": 3,
+      "browser_code": 32,
+      "ref_code": 0,
+      "expected_code": 32,
+      "top_word": "implanted",
+      "top_margin": -0.01622
+    },
+    {
+      "page_id": 4,
+      "browser_code": 70,
+      "ref_code": 0,
+      "expected_code": 70,
+      "top_word": "complacent",
+      "top_margin": -0.01553
+    },
+    {
+      "page_id": 5,
+      "browser_code": 62,
+      "ref_code": 0,
+      "expected_code": 62,
+      "top_word": "lessen",
+      "top_margin": -0.03838
+    },
+    {
+      "page_id": 6,
+      "browser_code": 20,
+      "ref_code": 0,
+      "expected_code": 20,
+      "top_word": "childish",
+      "top_margin": -0.1488
+    },
+    {
+      "page_id": 7,
+      "browser_code": 52,
+      "ref_code": 0,
+      "expected_code": 52,
+      "top_word": "fortunately",
+      "top_margin": -0.14301
+    }
+  ]
+}

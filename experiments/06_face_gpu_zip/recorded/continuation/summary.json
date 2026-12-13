@@ -1,0 +1,41 @@
+{
+  "planned": 53,
+  "attempted": 53,
+  "missing": 0,
+  "complete": true,
+  "continuation_indices": [
+    47,
+    99
+  ],
+  "prior_validated_cases": 47,
+  "prior_focus_invalid_attempts": 1,
+  "combined_total_attempts": 101,
+  "combined_unique_cases_validated": 100,
+  "combined_total_failed_attempts": 1,
+  "combined_side_channel_correct": 100,
+  "combined_attempt_denominator": 101,
+  "valid_timing_trials": 53,
+  "failed": 0,
+  "unknown": 0,
+  "side_channel_correct": 53,
+  "side_channel_denominator": 53,
+  "int8_agreement": 53,
+  "historical_agreement": 52,
+  "ground_truth_correct": 47,
+  "confusion": {
+    "tp": 21,
+    "tn": 26,
+    "fp": 4,
+    "fn": 2,
+    "unknown_or_failed": 0
+  },
+  "csv_decoder_disagreements": [],
+  "failed_indices": [],
+  "incorrect_side_channel_indices": [],
+  "oracle_population": 100,
+  "oracle_int8_agreement": 100,
+  "oracle_historical_agreement": 98,
+  "oracle_ground_truth_correct": 88,
+  "median_wall_seconds_per_attempt": 61.966711355998996,
+  "note": "Fixed frozen timing rule. Unknowns and failures remain in denominator. Wall time includes navigation/settling/measurement; excludes browser launch and inter-trial gaps. User-authorized continuation47..99; original0..46 remain valid, original47 focus-invalid attempt retained separately. Combined all-attempt denominator includes the invalid attempt; this is not one uninterrupted 100-case run."
+}

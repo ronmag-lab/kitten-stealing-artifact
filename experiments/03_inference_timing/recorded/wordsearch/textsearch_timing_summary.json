@@ -1,0 +1,26 @@
+{
+  "sameorigin": {
+    "arm": "same-origin",
+    "n": 100,
+    "inference_ms_median": 349.8,
+    "inference_ms_p25": 349.7,
+    "inference_ms_p75": 366.5,
+    "inference_ms_min": 33.1,
+    "inference_ms_max": 416.4,
+    "processing_rate_px_per_s": 1372213,
+    "pixels_processed": 480000,
+    "method": "first RAF frame slower than 1.5x idle period (inference stall); robust to warm-GPU frame-drop noise that inflates last-slow-frame"
+  },
+  "xo": {
+    "arm": "cross-origin",
+    "n": 100,
+    "inference_ms_median": 349.9,
+    "inference_ms_p25": 349.7,
+    "inference_ms_p75": 366.4,
+    "inference_ms_min": 33.1,
+    "inference_ms_max": 433.3,
+    "processing_rate_px_per_s": 1371821,
+    "pixels_processed": 480000,
+    "method": "first RAF frame slower than 1.5x idle period (inference stall); robust to warm-GPU frame-drop noise that inflates last-slow-frame"
+  }
+}

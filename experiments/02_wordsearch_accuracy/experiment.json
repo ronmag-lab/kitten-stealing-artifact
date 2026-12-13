@@ -1,0 +1,34 @@
+{
+  "id": "02_wordsearch_accuracy",
+  "title": "Single-word and seven-bit Word Search accuracy",
+  "paper": "tab:classification-accuracy / Word Search",
+  "inputs": "Fitted codebook, kernels, thresholds and 329 frozen 600x800 rasters.",
+  "environment": "Historical text accuracy harness; its documented Chrome settings are separate from headed timing/E2E.",
+  "expected": "41783 single-word decisions; 329 dense page codes. Current replay gives 99.88% and 86.02%, retaining the recorded one-page bit discrepancy.",
+  "replay_kind": "tables",
+  "replay_scripts": [
+    "compute_wordsearch_accuracy.py"
+  ],
+  "live": {
+    "dense": {
+      "command": [
+        "{python}",
+        "experiments/_shared/wordsearch/run_fixed_codebook_accuracy.py",
+        "--limit",
+        "329",
+        "--kernel-mode",
+        "full28"
+      ],
+      "cwd": ".",
+      "writes": true
+    },
+    "single-word": {
+      "command": [
+        "{python}",
+        "experiments/_shared/wordsearch/run_codebook_singleword_accuracy.py"
+      ],
+      "cwd": ".",
+      "writes": true
+    }
+  }
+}

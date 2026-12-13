@@ -1,0 +1,45 @@
+{
+  "cases": 400,
+  "studies": 4,
+  "fp32_threshold": -1.2014864504866918,
+  "fp32_policy": "Pooled FP32 impostor FPR=0.1 threshold, identical to compute_table4.py; matched by probe and target, checked labels and probe hashes.",
+  "interpretation": "Descriptive paired outcomes, not causal attribution. Each model arm has its own operating point. The matched records leave both 2H2B filter stages unobserved. Table 5(b) stage counts use the shared Face SVG reference. Text has no learned FP32/INT8 model. Wrong-to-correct transitions are retained. The original Cats/Dogs E2E population is separate and has no linked model-stage observations in this figure.",
+  "table5b_stage_counts": {
+    "gpu_face_linux": {
+      "inputs": 100,
+      "fp32_correct": 93,
+      "int8_correct": 88,
+      "svg_correct": 88,
+      "readout_correct": 88,
+      "svg_source": "gpu_face_linux",
+      "svg_measured_in_this_run": true
+    },
+    "gpu_text_linux": {
+      "inputs": 100,
+      "fp32_correct": null,
+      "int8_correct": null,
+      "svg_correct": 74,
+      "readout_correct": 72,
+      "svg_source": "gpu_text_linux",
+      "svg_measured_in_this_run": true
+    },
+    "2h2b_amd": {
+      "inputs": 100,
+      "fp32_correct": 93,
+      "int8_correct": 88,
+      "svg_correct": 88,
+      "readout_correct": 82,
+      "svg_source": "gpu_face_linux",
+      "svg_measured_in_this_run": false
+    },
+    "2h2b_intel": {
+      "inputs": 100,
+      "fp32_correct": 93,
+      "int8_correct": 88,
+      "svg_correct": 88,
+      "readout_correct": 86,
+      "svg_source": "gpu_face_linux",
+      "svg_measured_in_this_run": false
+    }
+  }
+}

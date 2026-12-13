@@ -1,0 +1,50 @@
+[
+  {
+    "label": "face_xo_rebuilt",
+    "artifact": "..\\_FACE-VERIFICATION\\demo_faces_100\\_xo_face.html",
+    "svg_nodes": 4809,
+    "svg_payload_kib": 966.9,
+    "n_primitives": 4354,
+    "primitives_by_type": {
+      "feBlend": 961,
+      "feColorMatrix": 1377,
+      "feComponentTransfer": 3,
+      "feComposite": 197,
+      "feConvolveMatrix": 582,
+      "feDisplacementMap": 113,
+      "feFlood": 2,
+      "feImage": 4,
+      "feMerge": 8,
+      "feOffset": 1106,
+      "feTile": 1
+    },
+    "pixels_processed": 1231895848,
+    "pixels_processed_mpx": 1231.9,
+    "pixels_declared": 48627641,
+    "pixels_declared_mpx": 48.63,
+    "raster_area": 1903572,
+    "primitives_defaulting_to_filter_region": 16,
+    "primitives_declaring_subregion": 4338,
+    "nodes_by_tag": {
+      "defs": 1,
+      "feBlend": 961,
+      "feColorMatrix": 1377,
+      "feComponentTransfer": 3,
+      "feComposite": 197,
+      "feConvolveMatrix": 582,
+      "feDisplacementMap": 113,
+      "feFlood": 2,
+      "feFuncB": 3,
+      "feFuncG": 3,
+      "feFuncR": 3,
+      "feImage": 4,
+      "feMerge": 8,
+      "feMergeNode": 436,
+      "feOffset": 1106,
+      "feTile": 1,
+      "filter": 8,
+      "svg": 1
+    },
+    "page_kib": 975.1
+  }
+]

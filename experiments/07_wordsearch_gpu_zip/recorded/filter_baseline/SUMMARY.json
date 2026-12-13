@@ -1,0 +1,16 @@
+{
+  "scope": "User-requested rendered diagnostics only; not timing accuracy",
+  "attempted": 100,
+  "requested": 100,
+  "counts": {
+    "CORRECT": 74,
+    "WRONG": 26,
+    "UNKNOWN": 0,
+    "ERROR": 0
+  },
+  "model_unchanged": true,
+  "thresholds_unchanged": true,
+  "original100_unchanged": true,
+  "records_used_for_training": false,
+  "complete": true
+}

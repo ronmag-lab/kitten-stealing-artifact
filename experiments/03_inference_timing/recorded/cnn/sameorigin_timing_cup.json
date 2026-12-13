@@ -1,0 +1,44 @@
+{
+  "model": "cup",
+  "n_probes": 100,
+  "n_measurements": 366,
+  "sop_ms": {
+    "median": 690.95,
+    "q1": 677.98,
+    "q3": 705.12,
+    "min": 644.7,
+    "max": 1091.9
+  },
+  "decode_ms": {
+    "median": 32.0,
+    "q1": 27.8,
+    "q3": 41.12,
+    "min": 25.6,
+    "max": 72.1
+  },
+  "draw_ms": {
+    "median": 4.8,
+    "q1": 4.5,
+    "q3": 5.0,
+    "min": 3.8,
+    "max": 9.8
+  },
+  "readback_ms": {
+    "median": 650.95,
+    "q1": 640.27,
+    "q3": 665.23,
+    "min": 614.6,
+    "max": 1034.7
+  },
+  "decode_path": "img",
+  "decision_agreement": "360/366",
+  "metric": "performance.now() around decode -> drawImage -> getImageData; same span as SOP_DEMO/index.html:classify(). Chrome cannot decode an SVG blob with createImageBitmap, so the decode is the HTMLImageElement path -- see decode_path.",
+  "env": {
+    "dpr": 1,
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (Intel)",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+    "hw_concurrency": 8,
+    "screen": "800x800"
+  }
+}

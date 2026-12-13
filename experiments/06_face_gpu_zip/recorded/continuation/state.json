@@ -1,0 +1,31 @@
+{
+  "phase": "complete",
+  "output": "/home/gm/Desktop/face_binary_candidate/results/timing159_fullscreen_continue47_20261107_171119_457901",
+  "oracle_reference": "/home/gm/Desktop/face_binary_candidate/results/linux159_oracle100_20261107_133524_120719/validation.json",
+  "oracle_sha256": "f11da17c0ca3c0aacf0d85861010b7206671caa62fb3e8dd3fc545f1d4b5b951",
+  "browser": "159.0.8144.0",
+  "additional_rendering_flags": [],
+  "native_dpr": 1.25,
+  "planned_batch": 53,
+  "gap_seconds": 30,
+  "original_timing_protocol_unchanged": true,
+  "attack_screenshots": false,
+  "window_mode": "verified full-display content",
+  "window_ui_options": [
+    "--start-fullscreen",
+    "--disable-infobars"
+  ],
+  "geometry_experiment": "User-requested fullscreen; preserve non-fullscreen trials separately",
+  "adapter_sha256": "1ba32b1fbe33230ab8a499bcac164160ee65dbd2c933b6890613c1bbcc99d14c",
+  "orchestrator_sha256": "a3488a6c97cdd57ba75e2454105909e17a9b8b34ef57558c906b85fa2d192980",
+  "started_unix": 1794064279.6904523,
+  "os": "Linux-7.0.0-31-generic-x86_64-with-glibc2.43",
+  "attempted": 53,
+  "continuation_from": "results/timing159_full_display_20261107_154755_312201",
+  "prior_validated_indices": [
+    0,
+    46
+  ],
+  "preserved_invalid_index47": true,
+  "ended_unix": 1794069182.3074982
+}
